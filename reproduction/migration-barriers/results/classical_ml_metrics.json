@@ -1,0 +1,138 @@
+{
+  "n_features": 69,
+  "features": [
+    "ini_cn",
+    "n_verts_ini",
+    "MagpieData mean Electronegativity",
+    "avg_ini_solid_angle",
+    "range local difference in NsValence",
+    "MagpieData minimum NUnfilled",
+    "MagpieData mode CovalentRadius",
+    "MagpieData maximum Electronegativity",
+    "MagpieData minimum CovalentRadius",
+    "MagpieData mode GSvolume_pa",
+    "MagpieData mode Electronegativity",
+    "maximum local difference in Electronegativity",
+    "MagpieData mode Row",
+    "minimum local difference in MeltingT",
+    "maximum local difference in CovalentRadius",
+    "avg_dev local difference in Electronegativity",
+    "mean local difference in MeltingT",
+    "MagpieData mean CovalentRadius",
+    "MagpieData minimum GSvolume_pa",
+    "avg_dev local difference in NsValence",
+    "MagpieData mean GSvolume_pa",
+    "range local difference in Electronegativity",
+    "MagpieData avg_dev MendeleevNumber",
+    "mean ordering parameter shell 1",
+    "MagpieData avg_dev MeltingT",
+    "minimum local difference in Row",
+    "maximum local difference in MeltingT",
+    "path_distance",
+    "MagpieData mean MendeleevNumber",
+    "MagpieData avg_dev Column",
+    "MagpieData avg_dev Row",
+    "MagpieData mean Column",
+    "MagpieData mode AtomicWeight",
+    "MagpieData avg_dev NValence",
+    "range local difference in CovalentRadius",
+    "mean ordering parameter shell 2",
+    "MagpieData avg_dev CovalentRadius",
+    "maximum local difference in Row",
+    "MagpieData avg_dev NpUnfilled",
+    "mean local difference in Row",
+    "maximum neighbor distance variation",
+    "maximum local difference in NValence",
+    "avg_dev local difference in CovalentRadius",
+    "MagpieData mode NUnfilled",
+    "MagpieData mode NpUnfilled",
+    "MagpieData avg_dev NsUnfilled",
+    "MagpieData mean NUnfilled",
+    "max relative bond length",
+    "mean local difference in Column",
+    "MagpieData maximum MeltingT",
+    "MagpieData mean NpValence",
+    "maximum local difference in NpUnfilled",
+    "range local difference in NValence",
+    "avg_dev local difference in NValence",
+    "maximum local difference in NpValence",
+    "avg_dev local difference in NpValence",
+    "avg_dev local difference in MeltingT",
+    "MagpieData minimum Row",
+    "MagpieData mode NdValence",
+    "avg_dev local difference in NdValence",
+    "mean neighbor distance variation",
+    "MagpieData minimum NValence",
+    "mean local difference in CovalentRadius",
+    "MagpieData minimum MendeleevNumber",
+    "MagpieData range Row",
+    "minimum local difference in NValence",
+    "MagpieData range NValence",
+    "range local difference in MeltingT",
+    "range local difference in NdValence"
+  ],
+  "models": {
+    "RFR": {
+      "train": {
+        "r2": 0.9108330574341263,
+        "r2_std": 0.010057943947388948,
+        "mae": 0.1356498124674637,
+        "mae_std": 0.009087412712019453,
+        "rmse": 0.25076005681064095
+      },
+      "test": {
+        "r2": 0.2172876505197021,
+        "r2_std": 0.4406940140047554,
+        "mae": 0.33712427407407386,
+        "mae_std": 0.06238048535404037,
+        "rmse": 0.6038139540971661
+      },
+      "classifier_test": {
+        "threshold_eV": 0.65,
+        "accuracy": 0.8333333333333334,
+        "precision": 0.92,
+        "recall": 0.7419354838709677,
+        "tp": 23,
+        "fp": 2,
+        "tn": 27,
+        "fn": 8,
+        "n_good_true": 31
+      },
+      "paper_test": {
+        "r2": 0.396,
+        "mae": 0.318
+      }
+    },
+    "GBR": {
+      "train": {
+        "r2": 0.9446862406715726,
+        "r2_std": 0.011862823127602853,
+        "mae": 0.14893891651313532,
+        "mae_std": 0.005726655499420074,
+        "rmse": 0.19750268753957848
+      },
+      "test": {
+        "r2": 0.06570707391078656,
+        "r2_std": 0.643101711207685,
+        "mae": 0.3368302819186106,
+        "mae_std": 0.07122313238856448,
+        "rmse": 0.6596955926128778
+      },
+      "classifier_test": {
+        "threshold_eV": 0.65,
+        "accuracy": 0.8,
+        "precision": 0.8064516129032258,
+        "recall": 0.8064516129032258,
+        "tp": 25,
+        "fp": 6,
+        "tn": 23,
+        "fn": 6,
+        "n_good_true": 31
+      },
+      "paper_test": {
+        "r2": 0.097,
+        "mae": 0.299
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+# CPU environment used for this reproduction (Python 3.11)
+torch==2.2.1
+dgl==2.1.0
+torchdata==0.7.1
+alignn
+pymatgen
+jarvis-tools
+matminer
+pydantic<2
+pydantic-settings
+pytorch-ignite
+scikit-learn
+pandas
+numpy<2
+matplotlib
