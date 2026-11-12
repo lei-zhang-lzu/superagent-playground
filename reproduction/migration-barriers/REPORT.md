@@ -2,7 +2,7 @@
 
 **Paper:** R. Devi, K. T. Butler, G. Sai Gautam, *Leveraging transfer learning for accurate estimation of ionic migration barriers in solids*, npj Comput. Mater. **12**, 88 (2026), doi:10.1038/s41524-026-01972-8
 
-Generated 2026-11-11 08:12 UTC on Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43 (CPU-only).
+Generated 2026-11-11 09:48 UTC on Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43 (CPU-only).
 
 ## 1. Summary
 
@@ -61,12 +61,12 @@ Paper states MODEL-3 improves on MACE-RELAX by 280% in test R² and 23.24% in te
 
 ## 6. Classical ML baselines
 
-Feature set: 69 selected features (paper: 75).
+Feature set: 67 selected features (paper: 75).
 
 | model | train R² | train MAE | test R² | test MAE | paper test R² / MAE |
 |---|---|---|---|---|---|
-| RFR | 0.911 | 0.136 | 0.217 ± 0.441 | 0.337 ± 0.062 | 0.396 / 0.318 |
-| GBR | 0.945 | 0.149 | 0.066 ± 0.643 | 0.337 ± 0.071 | 0.097 / 0.299 |
+| RFR | 0.910 | 0.135 | 0.234 ± 0.450 | 0.329 ± 0.062 | 0.396 / 0.318 |
+| GBR | 0.944 | 0.151 | -0.217 ± 0.912 | 0.356 ± 0.083 | 0.097 / 0.299 |
 
 The feature table is not released, so these baselines are an independent rebuild rather than an exact replication: the ranking (RFR > GBR, both clearly below MODEL-3) and the MAE scale are consistent with the paper, while RFR's test R² is lower than the published 0.396.  Two of the 75 published features (chemical ordering) are omitted because of their cost on 600-atom cells.
 
@@ -86,5 +86,5 @@ The feature table is not released, so these baselines are an independent rebuild
 - **Checkpoint selection.** MODEL-3's `checkpoint_500.pt.bz2` matches the released per-datapoint test predictions (r = 0.999); `best_model.pt.bz2` is slightly worse (r = 0.983), so the epoch-500 checkpoint is used.
 - **Target scaling.** The released checkpoints regress min-max normalised targets in [-1, 1] (training E_m range 0.0035–8.77 eV); this transform was inferred from the released predictions and verified per architecture.
 - **Space-group / structural-group counts** quoted in the paper (58 and 27) could not be reproduced from the raw dataset labels (67 symbols and 36 crystal classes); the paper most likely normalises space-group settings and merges structural sub-classes.
-- **Classical feature set.** The exact 277 features are not released; our rebuild keeps 69 features after the same correlation filter, so RFR/GBR scores are indicative rather than exact.
+- **Classical feature set.** The exact 277 features are not released; our rebuild keeps 67 features after the same correlation filter, so RFR/GBR scores are indicative rather than exact.
 - **MACE-NEB** calculations were not re-run (MACE-MP-0 on 60 NEB paths is a large GPU workload); the baseline numbers are re-derived from the released table instead.

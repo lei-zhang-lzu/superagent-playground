@@ -1908,9 +1908,9 @@
     },
     "train_vs_tabulated": {
       "n_compared": 559,
-      "corr": 0.013644186081748664,
-      "mean_abs_diff_eV": 0.6995749368804184,
-      "max_abs_diff_eV": 7.8032061816256295
+      "corr": 0.9996648061693636,
+      "mean_abs_diff_eV": 0.015274086876830784,
+      "max_abs_diff_eV": 0.13633050628445087
     }
   }
 ]
