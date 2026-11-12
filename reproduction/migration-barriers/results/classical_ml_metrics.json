@@ -1,5 +1,5 @@
 {
-  "n_features": 69,
+  "n_features": 67,
   "features": [
     "ini_cn",
     "n_verts_ini",
@@ -24,7 +24,6 @@
     "MagpieData mean GSvolume_pa",
     "range local difference in Electronegativity",
     "MagpieData avg_dev MendeleevNumber",
-    "mean ordering parameter shell 1",
     "MagpieData avg_dev MeltingT",
     "minimum local difference in Row",
     "maximum local difference in MeltingT",
@@ -36,7 +35,6 @@
     "MagpieData mode AtomicWeight",
     "MagpieData avg_dev NValence",
     "range local difference in CovalentRadius",
-    "mean ordering parameter shell 2",
     "MagpieData avg_dev CovalentRadius",
     "maximum local difference in Row",
     "MagpieData avg_dev NpUnfilled",
@@ -74,28 +72,28 @@
   "models": {
     "RFR": {
       "train": {
-        "r2": 0.9108330574341263,
-        "r2_std": 0.010057943947388948,
-        "mae": 0.1356498124674637,
-        "mae_std": 0.009087412712019453,
-        "rmse": 0.25076005681064095
+        "r2": 0.9099665620947853,
+        "r2_std": 0.010948984158614134,
+        "mae": 0.1351305913242658,
+        "mae_std": 0.008995869136462262,
+        "rmse": 0.2519755134231206
       },
       "test": {
-        "r2": 0.2172876505197021,
-        "r2_std": 0.4406940140047554,
-        "mae": 0.33712427407407386,
-        "mae_std": 0.06238048535404037,
-        "rmse": 0.6038139540971661
+        "r2": 0.2343411977108213,
+        "r2_std": 0.4503291131613656,
+        "mae": 0.32869972857142843,
+        "mae_std": 0.06201038826350314,
+        "rmse": 0.5971998529563037
       },
       "classifier_test": {
         "threshold_eV": 0.65,
-        "accuracy": 0.8333333333333334,
-        "precision": 0.92,
-        "recall": 0.7419354838709677,
-        "tp": 23,
+        "accuracy": 0.8166666666666667,
+        "precision": 0.9166666666666666,
+        "recall": 0.7096774193548387,
+        "tp": 22,
         "fp": 2,
         "tn": 27,
-        "fn": 8,
+        "fn": 9,
         "n_good_true": 31
       },
       "paper_test": {
@@ -105,28 +103,28 @@
     },
     "GBR": {
       "train": {
-        "r2": 0.9446862406715726,
-        "r2_std": 0.011862823127602853,
-        "mae": 0.14893891651313532,
-        "mae_std": 0.005726655499420074,
-        "rmse": 0.19750268753957848
+        "r2": 0.9436006318788162,
+        "r2_std": 0.012198535868037316,
+        "mae": 0.15121126349546038,
+        "mae_std": 0.00581442867803517,
+        "rmse": 0.19943140138409476
       },
       "test": {
-        "r2": 0.06570707391078656,
-        "r2_std": 0.643101711207685,
-        "mae": 0.3368302819186106,
-        "mae_std": 0.07122313238856448,
-        "rmse": 0.6596955926128778
+        "r2": -0.21687580916710902,
+        "r2_std": 0.9116604565292596,
+        "mae": 0.3558143915169814,
+        "mae_std": 0.08306848895926025,
+        "rmse": 0.7528789957262162
       },
       "classifier_test": {
         "threshold_eV": 0.65,
-        "accuracy": 0.8,
-        "precision": 0.8064516129032258,
-        "recall": 0.8064516129032258,
-        "tp": 25,
-        "fp": 6,
-        "tn": 23,
-        "fn": 6,
+        "accuracy": 0.75,
+        "precision": 0.7666666666666667,
+        "recall": 0.7419354838709677,
+        "tp": 23,
+        "fp": 7,
+        "tn": 22,
+        "fn": 8,
         "n_good_true": 31
       },
       "paper_test": {

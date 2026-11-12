@@ -107,10 +107,10 @@ def verify() -> None:
 
 
 def main() -> int:
+    global DATA_DIR
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", type=Path, default=DATA_DIR)
     args = parser.parse_args()
-    global DATA_DIR
     DATA_DIR = args.data_dir
     ensure_dirs()
     clone_dataset()
