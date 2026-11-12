@@ -1,0 +1,16 @@
+{
+  "model": "mace-mpa-0-medium",
+  "relaxed": true,
+  "n_recipes": 9,
+  "reference": "isostructural fluorite AO2 / AO1.5, oxide-cation referenced",
+  "yb_endmember_warning": "Yb fluorite AO1.5 is 5.5 eV/cation above median RE; Yb-containing E_mix is biased more negative.",
+  "note": "Negative E_mix ranks disordered SQS inside the locked ZrHfCe+RE basin. Does not replace n_F or XRD. Electronic/vacancy transport still needs HEO DFT or AIMD.",
+  "lowest_Emix": {
+    "formula": "(ZrHfCeTmYbLu)O2-d",
+    "E_mix_meV_per_atom": -189.7065080614404
+  },
+  "lowest_Emix_no_Yb": {
+    "formula": "(ZrHfCeHoTmLu)O2-d",
+    "E_mix_meV_per_atom": -127.87193719270644
+  }
+}

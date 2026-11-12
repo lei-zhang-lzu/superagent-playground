@@ -1,0 +1,35 @@
+{
+  "start": "empty",
+  "pool": [
+    "Zr",
+    "Hf",
+    "Ce",
+    "Y",
+    "La",
+    "Sm",
+    "Gd",
+    "Dy",
+    "Ho",
+    "Er",
+    "Tm",
+    "Yb",
+    "Lu",
+    "Nb",
+    "Mo",
+    "W"
+  ],
+  "greedy_score0": [
+    "Y",
+    "Dy",
+    "Ho",
+    "Er",
+    "Tm",
+    "STOP"
+  ],
+  "greedy_metals": "Y-Dy-Ho-Er-Tm",
+  "greedy_n": 5,
+  "greedy_n_F": 0,
+  "V_empty": 0.9557789279675032,
+  "n_library": 12376,
+  "n_max": 6
+}

@@ -1,0 +1,104 @@
+{
+  "O2": {
+    "energy_eV": -9.381694595332648,
+    "n_atoms": 2
+  },
+  "Ce": {
+    "ok": true,
+    "energy_eV": -26.192770914158416,
+    "n_cations": 1,
+    "n_oxygen": 2,
+    "eps_AO2_eV_per_cation": -26.192770914158416
+  },
+  "Dy": {
+    "ok": true,
+    "energy_eV": -336.2858252901847,
+    "n_cations": 16,
+    "n_oxygen": 24,
+    "eps_AO2_eV_per_cation": -18.67244043180338
+  },
+  "Er": {
+    "ok": true,
+    "energy_eV": -337.79584545388343,
+    "n_cations": 16,
+    "n_oxygen": 24,
+    "eps_AO2_eV_per_cation": -18.766816692034553
+  },
+  "Gd": {
+    "ok": true,
+    "energy_eV": -483.3672572524923,
+    "n_cations": 16,
+    "n_oxygen": 24,
+    "eps_AO2_eV_per_cation": -27.86502992944761
+  },
+  "Hf": {
+    "ok": true,
+    "energy_eV": -122.12211019899765,
+    "n_cations": 4,
+    "n_oxygen": 8,
+    "eps_AO2_eV_per_cation": -30.53052754974941
+  },
+  "Ho": {
+    "ok": true,
+    "energy_eV": -337.035324868495,
+    "n_cations": 16,
+    "n_oxygen": 24,
+    "eps_AO2_eV_per_cation": -18.719284155447777
+  },
+  "La": {
+    "ok": true,
+    "energy_eV": -41.90851178093921,
+    "n_cations": 2,
+    "n_oxygen": 3,
+    "eps_AO2_eV_per_cation": -18.608832241636442
+  },
+  "Lu": {
+    "ok": true,
+    "energy_eV": -339.5416636395076,
+    "n_cations": 16,
+    "n_oxygen": 24,
+    "eps_AO2_eV_per_cation": -18.875930328636063
+  },
+  "Sm": {
+    "ok": true,
+    "energy_eV": -332.23703847803097,
+    "n_cations": 16,
+    "n_oxygen": 24,
+    "eps_AO2_eV_per_cation": -18.419391256043774
+  },
+  "Sn": {
+    "ok": true,
+    "energy_eV": -37.70134612841666,
+    "n_cations": 2,
+    "n_oxygen": 4,
+    "eps_AO2_eV_per_cation": -18.85067306420833
+  },
+  "Ti": {
+    "ok": true,
+    "energy_eV": -53.61435261920753,
+    "n_cations": 2,
+    "n_oxygen": 4,
+    "eps_AO2_eV_per_cation": -26.807176309603765
+  },
+  "Y": {
+    "ok": true,
+    "energy_eV": -364.47883455796574,
+    "n_cations": 16,
+    "n_oxygen": 24,
+    "eps_AO2_eV_per_cation": -20.434503511039697
+  },
+  "Yb": {
+    "ok": true,
+    "energy_eV": -234.86197352164714,
+    "n_cations": 16,
+    "n_oxygen": 24,
+    "eps_AO2_eV_per_cation": -12.333449696269785
+  },
+  "Zr": {
+    "ok": true,
+    "energy_eV": -114.00315476427629,
+    "n_cations": 4,
+    "n_oxygen": 8,
+    "eps_AO2_eV_per_cation": -28.500788691069072
+  }
+}

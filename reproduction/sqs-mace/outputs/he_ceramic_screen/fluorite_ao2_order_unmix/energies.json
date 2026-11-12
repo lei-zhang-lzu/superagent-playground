@@ -1,0 +1,566 @@
+{
+  "sqs|Zr-Hf-Ce-Y-Yb": {
+    "energy_eV": -504.06916142463785,
+    "e_per_cation_eV": -25.203458071231893,
+    "n_cations": 20,
+    "source": "fluorite_sqs_ao2",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_sqs_ao2/cifs/ZrHfCeYYb_sqs_relaxed.cif"
+  },
+  "ordered|Zr-Hf-Ce-Y-Yb": {
+    "energy_eV": -503.9642486701645,
+    "e_per_cation_eV": -25.198212433508225,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrHfCeYYb_ordered_relaxed.cif"
+  },
+  "frag|host|Zr-Hf-Ce": {
+    "energy_eV": -338.0047648857158,
+    "e_per_cation_eV": -28.16706374047632,
+    "n_cations": 12,
+    "n_atoms_relaxed": 36,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrHfCe_host_relaxed.cif",
+    "sqs_pair_mismatch": 0.6666666666666673
+  },
+  "frag|re|Y-Yb": {
+    "energy_eV": -20.539754475615148,
+    "e_per_cation_eV": -20.539754475615148,
+    "n_cations": 2,
+    "relaxed": true,
+    "source": "pitike_binary"
+  },
+  "sqs|Zr-Hf-Ce-Y-Er": {
+    "energy_eV": -527.9072889959334,
+    "e_per_cation_eV": -26.39536444979667,
+    "n_cations": 20,
+    "source": "fluorite_sqs_ao2",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_sqs_ao2/cifs/ZrHfCeYEr_sqs_relaxed.cif"
+  },
+  "ordered|Zr-Hf-Ce-Y-Er": {
+    "energy_eV": -527.4224483022988,
+    "e_per_cation_eV": -26.37112241511494,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrHfCeYEr_ordered_relaxed.cif"
+  },
+  "frag|re|Y-Er": {
+    "energy_eV": -23.57501493857518,
+    "e_per_cation_eV": -23.57501493857518,
+    "n_cations": 2,
+    "relaxed": true,
+    "source": "pitike_binary"
+  },
+  "sqs|Zr-Hf-Ce-Y-Dy": {
+    "energy_eV": -527.047406771786,
+    "e_per_cation_eV": -26.3523703385893,
+    "n_cations": 20,
+    "source": "fluorite_sqs_ao2",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_sqs_ao2/cifs/ZrHfCeYDy_sqs_relaxed.cif"
+  },
+  "ordered|Zr-Hf-Ce-Y-Dy": {
+    "energy_eV": -527.0027621532369,
+    "e_per_cation_eV": -26.35013810766184,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrHfCeYDy_ordered_relaxed.cif"
+  },
+  "frag|re|Y-Dy": {
+    "energy_eV": -23.546175138898786,
+    "e_per_cation_eV": -23.546175138898786,
+    "n_cations": 2,
+    "relaxed": true,
+    "source": "pitike_binary"
+  },
+  "sqs|Zr-Hf-Ce-Y-Gd": {
+    "energy_eV": -564.397531731776,
+    "e_per_cation_eV": -28.2198765865888,
+    "n_cations": 20,
+    "source": "fluorite_sqs_ao2",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_sqs_ao2/cifs/ZrHfCeYGd_sqs_relaxed.cif"
+  },
+  "ordered|Zr-Hf-Ce-Y-Gd": {
+    "energy_eV": -564.2981427725526,
+    "e_per_cation_eV": -28.21490713862763,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrHfCeYGd_ordered_relaxed.cif"
+  },
+  "frag|re|Y-Gd": {
+    "energy_eV": -28.227229415538105,
+    "e_per_cation_eV": -28.227229415538105,
+    "n_cations": 2,
+    "relaxed": true,
+    "source": "pitike_binary"
+  },
+  "sqs|Zr-Hf-Ce-Y-Sm": {
+    "energy_eV": -526.3789539157639,
+    "e_per_cation_eV": -26.318947695788193,
+    "n_cations": 20,
+    "source": "fluorite_sqs_ao2",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_sqs_ao2/cifs/ZrHfCeYSm_sqs_relaxed.cif"
+  },
+  "ordered|Zr-Hf-Ce-Y-Sm": {
+    "energy_eV": -526.2536715948279,
+    "e_per_cation_eV": -26.312683579741396,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrHfCeYSm_ordered_relaxed.cif"
+  },
+  "frag|re|Y-Sm": {
+    "energy_eV": -23.49018731084968,
+    "e_per_cation_eV": -23.49018731084968,
+    "n_cations": 2,
+    "relaxed": true,
+    "source": "pitike_binary"
+  },
+  "sqs|Zr-Hf-Ce-Y-La": {
+    "energy_eV": -526.9854623114524,
+    "e_per_cation_eV": -26.34927311557262,
+    "n_cations": 20,
+    "source": "fluorite_sqs_ao2",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_sqs_ao2/cifs/ZrHfCeYLa_sqs_relaxed.cif"
+  },
+  "ordered|Zr-Hf-Ce-Y-La": {
+    "energy_eV": -526.6968420704873,
+    "e_per_cation_eV": -26.334842103524362,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrHfCeYLa_ordered_relaxed.cif"
+  },
+  "frag|re|Y-La": {
+    "energy_eV": -23.632690693447582,
+    "e_per_cation_eV": -23.632690693447582,
+    "n_cations": 2,
+    "relaxed": true,
+    "source": "pitike_binary"
+  },
+  "sqs|Zr-Hf-Ce-Y-Lu": {
+    "energy_eV": -527.3629863996678,
+    "e_per_cation_eV": -26.368149319983388,
+    "n_cations": 20,
+    "source": "fluorite_sqs_ao2",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_sqs_ao2/cifs/ZrHfCeYLu_sqs_relaxed.cif"
+  },
+  "ordered|Zr-Hf-Ce-Y-Lu": {
+    "energy_eV": -527.6224530630469,
+    "e_per_cation_eV": -26.381122653152346,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrHfCeYLu_ordered_relaxed.cif"
+  },
+  "frag|re|Y-Lu": {
+    "energy_eV": -23.556206702810627,
+    "e_per_cation_eV": -23.556206702810627,
+    "n_cations": 2,
+    "relaxed": true,
+    "source": "pitike_binary"
+  },
+  "sqs|Zr-Hf-Ce-Y-Tm": {
+    "energy_eV": -527.5435602901905,
+    "e_per_cation_eV": -26.377178014509525,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrHfCeYTm_sqs_relaxed.cif"
+  },
+  "ordered|Zr-Hf-Ce-Y-Tm": {
+    "energy_eV": -527.3386587898642,
+    "e_per_cation_eV": -26.36693293949321,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrHfCeYTm_ordered_relaxed.cif"
+  },
+  "frag|re|Y-Tm": {
+    "energy_eV": -23.557955324692912,
+    "e_per_cation_eV": -23.557955324692912,
+    "n_cations": 2,
+    "relaxed": true,
+    "source": "pitike_binary"
+  },
+  "sqs|Zr-Ce-Y-Yb-Lu": {
+    "energy_eV": -474.21581416645176,
+    "e_per_cation_eV": -23.710790708322588,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYYbLu_sqs_relaxed.cif"
+  },
+  "ordered|Zr-Ce-Y-Yb-Lu": {
+    "energy_eV": -474.5381267986212,
+    "e_per_cation_eV": -23.72690633993106,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYYbLu_ordered_relaxed.cif"
+  },
+  "frag|host|Zr-Ce": {
+    "energy_eV": -27.169536439798446,
+    "e_per_cation_eV": -27.169536439798446,
+    "n_cations": 2,
+    "relaxed": true,
+    "source": "pitike_binary"
+  },
+  "frag|re|Y-Yb-Lu": {
+    "energy_eV": -255.77258747523985,
+    "e_per_cation_eV": -21.31438228960332,
+    "n_cations": 12,
+    "n_atoms_relaxed": 36,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/YYbLu_re_relaxed.cif",
+    "sqs_pair_mismatch": 0.6666666666666673
+  },
+  "sqs|Zr-Hf-Ce-Y-Ho": {
+    "energy_eV": -527.6078391244353,
+    "e_per_cation_eV": -26.380391956221764,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrHfCeYHo_sqs_relaxed.cif"
+  },
+  "ordered|Zr-Hf-Ce-Y-Ho": {
+    "energy_eV": -527.0246506547403,
+    "e_per_cation_eV": -26.351232532737015,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrHfCeYHo_ordered_relaxed.cif"
+  },
+  "frag|re|Y-Ho": {
+    "energy_eV": -23.56445716233525,
+    "e_per_cation_eV": -23.56445716233525,
+    "n_cations": 2,
+    "relaxed": true,
+    "source": "pitike_binary"
+  },
+  "sqs|Zr-Ce-Y-Tm-Lu": {
+    "energy_eV": -497.81067106635794,
+    "e_per_cation_eV": -24.890533553317898,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYTmLu_sqs_relaxed.cif"
+  },
+  "ordered|Zr-Ce-Y-Tm-Lu": {
+    "energy_eV": -497.9222175233743,
+    "e_per_cation_eV": -24.896110876168713,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYTmLu_ordered_relaxed.cif"
+  },
+  "frag|re|Y-Tm-Lu": {
+    "energy_eV": -279.75924922536456,
+    "e_per_cation_eV": -23.31327076878038,
+    "n_cations": 12,
+    "n_atoms_relaxed": 36,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/YTmLu_re_relaxed.cif",
+    "sqs_pair_mismatch": 0.6666666666666673
+  },
+  "sqs|Zr-Ce-Y-Er-Lu": {
+    "energy_eV": -497.73915157753805,
+    "e_per_cation_eV": -24.886957578876903,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYErLu_sqs_relaxed.cif"
+  },
+  "ordered|Zr-Ce-Y-Er-Lu": {
+    "energy_eV": -497.9666401632586,
+    "e_per_cation_eV": -24.89833200816293,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYErLu_ordered_relaxed.cif"
+  },
+  "frag|re|Y-Er-Lu": {
+    "energy_eV": -279.4144523724042,
+    "e_per_cation_eV": -23.284537697700348,
+    "n_cations": 12,
+    "n_atoms_relaxed": 36,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/YErLu_re_relaxed.cif",
+    "sqs_pair_mismatch": 0.6666666666666673
+  },
+  "sqs|Zr-Ce-Y-Tm-Yb": {
+    "energy_eV": -473.8389635915244,
+    "e_per_cation_eV": -23.691948179576222,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYTmYb_sqs_relaxed.cif"
+  },
+  "ordered|Zr-Ce-Y-Tm-Yb": {
+    "energy_eV": -474.0565462276968,
+    "e_per_cation_eV": -23.70282731138484,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYTmYb_ordered_relaxed.cif"
+  },
+  "frag|re|Y-Tm-Yb": {
+    "energy_eV": -255.43829934511825,
+    "e_per_cation_eV": -21.28652494542652,
+    "n_cations": 12,
+    "n_atoms_relaxed": 36,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/YTmYb_re_relaxed.cif",
+    "sqs_pair_mismatch": 0.6666666666666673
+  },
+  "sqs|Zr-Ce-Y-Ho-Lu": {
+    "energy_eV": -497.70229668140973,
+    "e_per_cation_eV": -24.885114834070485,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYHoLu_sqs_relaxed.cif"
+  },
+  "ordered|Zr-Ce-Y-Ho-Lu": {
+    "energy_eV": -497.8830002344539,
+    "e_per_cation_eV": -24.894150011722694,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYHoLu_ordered_relaxed.cif"
+  },
+  "frag|re|Y-Ho-Lu": {
+    "energy_eV": -279.48757811727205,
+    "e_per_cation_eV": -23.29063150977267,
+    "n_cations": 12,
+    "n_atoms_relaxed": 36,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/YHoLu_re_relaxed.cif",
+    "sqs_pair_mismatch": 0.6666666666666673
+  },
+  "sqs|Zr-Ce-Y-Er-Yb": {
+    "energy_eV": -474.2319864589418,
+    "e_per_cation_eV": -23.711599322947087,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYErYb_sqs_relaxed.cif"
+  },
+  "ordered|Zr-Ce-Y-Er-Yb": {
+    "energy_eV": -474.15009958569294,
+    "e_per_cation_eV": -23.707504979284646,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYErYb_ordered_relaxed.cif"
+  },
+  "frag|re|Y-Er-Yb": {
+    "energy_eV": -255.5184527419746,
+    "e_per_cation_eV": -21.29320439516455,
+    "n_cations": 12,
+    "n_atoms_relaxed": 36,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/YErYb_re_relaxed.cif",
+    "sqs_pair_mismatch": 0.6666666666666673
+  },
+  "sqs|Zr-Ce-Y-Dy-Lu": {
+    "energy_eV": -497.7988935799733,
+    "e_per_cation_eV": -24.889944678998667,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYDyLu_sqs_relaxed.cif"
+  },
+  "ordered|Zr-Ce-Y-Dy-Lu": {
+    "energy_eV": -497.7024748322713,
+    "e_per_cation_eV": -24.885123741613565,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYDyLu_ordered_relaxed.cif"
+  },
+  "frag|re|Y-Dy-Lu": {
+    "energy_eV": -279.29439517419866,
+    "e_per_cation_eV": -23.27453293118322,
+    "n_cations": 12,
+    "n_atoms_relaxed": 36,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/YDyLu_re_relaxed.cif",
+    "sqs_pair_mismatch": 0.6666666666666673
+  },
+  "sqs|Zr-Ce-Y-Ho-Yb": {
+    "energy_eV": -474.12723851515585,
+    "e_per_cation_eV": -23.706361925757793,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYHoYb_sqs_relaxed.cif"
+  },
+  "ordered|Zr-Ce-Y-Ho-Yb": {
+    "energy_eV": -474.1935671819145,
+    "e_per_cation_eV": -23.709678359095726,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYHoYb_ordered_relaxed.cif"
+  },
+  "frag|re|Y-Ho-Yb": {
+    "energy_eV": -255.37927827592947,
+    "e_per_cation_eV": -21.28160652299412,
+    "n_cations": 12,
+    "n_atoms_relaxed": 36,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/YHoYb_re_relaxed.cif",
+    "sqs_pair_mismatch": 0.6666666666666673
+  },
+  "sqs|Zr-Ce-Y-Dy-Yb": {
+    "energy_eV": -473.7871296690663,
+    "e_per_cation_eV": -23.689356483453317,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYDyYb_sqs_relaxed.cif"
+  },
+  "ordered|Zr-Ce-Y-Dy-Yb": {
+    "energy_eV": -473.9656451385761,
+    "e_per_cation_eV": -23.698282256928806,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYDyYb_ordered_relaxed.cif"
+  },
+  "frag|re|Y-Dy-Yb": {
+    "energy_eV": -255.10093344658816,
+    "e_per_cation_eV": -21.258411120549013,
+    "n_cations": 12,
+    "n_atoms_relaxed": 36,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/YDyYb_re_relaxed.cif",
+    "sqs_pair_mismatch": 0.6666666666666673
+  },
+  "sqs|Zr-Ce-Y-Er-Tm": {
+    "energy_eV": -498.1584774210125,
+    "e_per_cation_eV": -24.907923871050624,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYErTm_sqs_relaxed.cif"
+  },
+  "ordered|Zr-Ce-Y-Er-Tm": {
+    "energy_eV": -497.6961793877995,
+    "e_per_cation_eV": -24.884808969389972,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYErTm_ordered_relaxed.cif"
+  },
+  "frag|re|Y-Er-Tm": {
+    "energy_eV": -279.3857869816834,
+    "e_per_cation_eV": -23.282148915140283,
+    "n_cations": 12,
+    "n_atoms_relaxed": 36,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/YErTm_re_relaxed.cif",
+    "sqs_pair_mismatch": 0.6666666666666673
+  },
+  "sqs|Zr-Ce-Y-Gd-Lu": {
+    "energy_eV": -534.8495376424123,
+    "e_per_cation_eV": -26.742476882120616,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYGdLu_sqs_relaxed.cif"
+  },
+  "ordered|Zr-Ce-Y-Gd-Lu": {
+    "energy_eV": -534.6856318274058,
+    "e_per_cation_eV": -26.73428159137029,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYGdLu_ordered_relaxed.cif"
+  },
+  "frag|re|Y-Gd-Lu": {
+    "energy_eV": -316.58375982992175,
+    "e_per_cation_eV": -26.381979985826813,
+    "n_cations": 12,
+    "n_atoms_relaxed": 36,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/YGdLu_re_relaxed.cif",
+    "sqs_pair_mismatch": 0.6666666666666673
+  },
+  "sqs|Zr-Ce-Y-Ho-Tm": {
+    "energy_eV": -497.5191546910905,
+    "e_per_cation_eV": -24.875957734554525,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYHoTm_sqs_relaxed.cif"
+  },
+  "ordered|Zr-Ce-Y-Ho-Tm": {
+    "energy_eV": -497.5601592404069,
+    "e_per_cation_eV": -24.878007962020344,
+    "n_cations": 20,
+    "n_atoms_relaxed": 60,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/ZrCeYHoTm_ordered_relaxed.cif"
+  },
+  "frag|re|Y-Ho-Tm": {
+    "energy_eV": -279.3602876249088,
+    "e_per_cation_eV": -23.280023968742398,
+    "n_cations": 12,
+    "n_atoms_relaxed": 36,
+    "relaxed": true,
+    "source": "mace",
+    "cif_relaxed": "outputs/he_ceramic_screen/fluorite_ao2_order_unmix/cifs/YHoTm_re_relaxed.cif",
+    "sqs_pair_mismatch": 0.6666666666666673
+  }
+}

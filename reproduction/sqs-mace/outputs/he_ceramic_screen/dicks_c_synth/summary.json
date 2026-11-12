@@ -1,0 +1,50 @@
+{
+  "pool": [
+    "Ce",
+    "Dy",
+    "Er",
+    "Gd",
+    "Hf",
+    "Ho",
+    "La",
+    "Sm",
+    "Y",
+    "Yb",
+    "Zr"
+  ],
+  "n_pool_pass_gate": 210,
+  "n_with_sigma": 205,
+  "n_with_dH": 205,
+  "n_rho_eligible": 205,
+  "n_F": {
+    "1": 70,
+    "2": 112,
+    "3": 28
+  },
+  "kT_meV": 109.71157842699908,
+  "w_sigma_meV": 85.74299351491364,
+  "w_sigma_median_meV": 58.0829429587311,
+  "w_H_meV": 219.42315685399817,
+  "n_mix": 5,
+  "metro_kT_mult": 2.0,
+  "rho_anchor_metals": "Zr-Hf-Ce-Y-Gd",
+  "rho_anchor_sigma_Ei_meV": 82.52621305020473,
+  "rho_anchor_dH_meV": 227.35729110398495,
+  "w_source": "w_sigma_from_Zr-Hf-Ce-Y-Gd_rho1 + 2kT_metro_1000C",
+  "n_rho_le_1": 129,
+  "n_pass_C": 129,
+  "n_force_pass_C": 0,
+  "force_pass_C": [],
+  "n_F_pass_C": {
+    "1": 24,
+    "2": 78,
+    "3": 27
+  },
+  "dH_gs_median_meV": 227.04822791143187,
+  "shortlist_n": 15,
+  "w_note": "No competing lattice. ρ_C is Dicks eq. 9 with signed ΔH_HEO (eq. 1; binaries aligned to AO2 per cation by eq. 8). No hinge. Weights are not copied from (Hf,Sn,Ti,Zr)O2. w_H = 2 k_B T at 1000 C (Metropolis P=e^{-2}≈0.14). w_σ solved so literature-synthesizable ZrHfCeYGd (Gild HEFO7B / Wright) has ρ_C=1; pool-median σ is recorded only as a diagnostic. Anchor is synthesizability literature, not an in-house single-phase claim. Screen cut: pass_C = pass_gate and rho_C <= 1 (ellipse including the anchor). Does not rewrite pass_gate. XRD labels are hold-out. Yb stays in the ρ_C rank. MACE Yb GS ε is high, so |ΔH| looks too small; has_Yb flags that. radius_SD_A is a size diagnostic: among all 210 it prefers n_F=1 RE mixes, which is not defect-fluorite likelihood.",
+  "rank": "Screen: pass_C (rho_C <= 1). Rank passers by ρ_C ascending (Yb included). radius_SD_A is a parallel diagnostic, not the pick list.",
+  "not_rewriting_pass_gate": true,
+  "no_compete": true,
+  "xrd_holdout": true
+}

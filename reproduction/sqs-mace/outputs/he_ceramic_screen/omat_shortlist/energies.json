@@ -1,0 +1,297 @@
+{
+  "phi_fluorite": {
+    "Ce": {
+      "e_fluorite_eV_per_cation": -26.17996806498968,
+      "energy_eV": -104.71987225995872,
+      "n_cations": 4,
+      "relaxed": true
+    },
+    "Dy": {
+      "e_fluorite_eV_per_cation": -23.01178046687844,
+      "energy_eV": -92.04712186751377,
+      "n_cations": 4,
+      "relaxed": true
+    },
+    "Er": {
+      "e_fluorite_eV_per_cation": -23.114248451516843,
+      "energy_eV": -92.45699380606737,
+      "n_cations": 4,
+      "relaxed": true
+    },
+    "Gd": {
+      "e_fluorite_eV_per_cation": -32.17598864926315,
+      "energy_eV": -128.7039545970526,
+      "n_cations": 4,
+      "relaxed": true
+    },
+    "Hf": {
+      "e_fluorite_eV_per_cation": -30.35209729787364,
+      "energy_eV": -121.40838919149456,
+      "n_cations": 4,
+      "relaxed": true
+    },
+    "Ho": {
+      "e_fluorite_eV_per_cation": -22.98279206458365,
+      "energy_eV": -91.9311682583346,
+      "n_cations": 4,
+      "relaxed": true
+    },
+    "La": {
+      "e_fluorite_eV_per_cation": -23.041397025198133,
+      "energy_eV": -92.16558810079253,
+      "n_cations": 4,
+      "relaxed": true
+    },
+    "Lu": {
+      "e_fluorite_eV_per_cation": -22.753788816527937,
+      "energy_eV": -91.01515526611175,
+      "n_cations": 4,
+      "relaxed": true
+    },
+    "Nb": {
+      "e_fluorite_eV_per_cation": -26.811820778951578,
+      "energy_eV": -107.24728311580631,
+      "n_cations": 4,
+      "relaxed": true
+    },
+    "Sm": {
+      "e_fluorite_eV_per_cation": -22.85450552554346,
+      "energy_eV": -91.41802210217384,
+      "n_cations": 4,
+      "relaxed": true
+    },
+    "Tm": {
+      "e_fluorite_eV_per_cation": -23.029551175936845,
+      "energy_eV": -92.11820470374738,
+      "n_cations": 4,
+      "relaxed": true
+    },
+    "Y": {
+      "e_fluorite_eV_per_cation": -24.68626776645112,
+      "energy_eV": -98.74507106580448,
+      "n_cations": 4,
+      "relaxed": true
+    },
+    "Yb": {
+      "e_fluorite_eV_per_cation": -22.650401546924424,
+      "energy_eV": -90.6016061876977,
+      "n_cations": 4,
+      "relaxed": true
+    },
+    "Zr": {
+      "e_fluorite_eV_per_cation": -28.613506383960285,
+      "energy_eV": -114.45402553584114,
+      "n_cations": 4,
+      "relaxed": true
+    }
+  },
+  "sqs:Zr-Hf-Ce-Y-Nb": {
+    "n_cations": 20,
+    "energy_eV": -552.7548448290336,
+    "e_ref_eV": -546.5746411689053,
+    "E_mix_omat_meV_per_cation": -309.0101830064157,
+    "pass_emix_omat": true,
+    "relaxed": true,
+    "cif_omat": "outputs/he_ceramic_screen/omat_shortlist/cifs/ZrHfCeYNb_sqs_omat.cif",
+    "model": "medium-omat-0",
+    "delta_omat_minus_mpa_meV": 52.685475116794635
+  },
+  "sqs:Zr-Ce-Y-Lu-Nb": {
+    "n_cations": 20,
+    "energy_eV": -525.4273043918611,
+    "e_ref_eV": -516.1814072435225,
+    "E_mix_omat_meV_per_cation": -462.29485741693,
+    "pass_emix_omat": true,
+    "relaxed": true,
+    "cif_omat": "outputs/he_ceramic_screen/omat_shortlist/cifs/ZrCeYLuNb_sqs_omat.cif",
+    "model": "medium-omat-0",
+    "delta_omat_minus_mpa_meV": 23.82779260119605
+  },
+  "sqs:Zr-Hf-Ce-Y-Lu": {
+    "n_cations": 20,
+    "energy_eV": -529.8136051130407,
+    "e_ref_eV": -530.3425133192106,
+    "E_mix_omat_meV_per_cation": 26.44541030849723,
+    "pass_emix_omat": true,
+    "relaxed": true,
+    "cif_omat": "outputs/he_ceramic_screen/omat_shortlist/cifs/ZrHfCeYLu_sqs_omat.cif",
+    "model": "medium-omat-0",
+    "delta_omat_minus_mpa_meV": 5.214215696622659
+  },
+  "sqs:Zr-Ce-Y-Yb-Nb": {
+    "n_cations": 20,
+    "energy_eV": -525.3593254359732,
+    "e_ref_eV": -515.7678581651084,
+    "E_mix_omat_meV_per_cation": -479.57336354324417,
+    "pass_emix_omat": true,
+    "relaxed": true,
+    "cif_omat": "outputs/he_ceramic_screen/omat_shortlist/cifs/ZrCeYYbNb_sqs_omat.cif",
+    "model": "medium-omat-0",
+    "delta_omat_minus_mpa_meV": 43.013908244290576
+  },
+  "sqs:Zr-Hf-Ce-Y-Yb": {
+    "n_cations": 20,
+    "energy_eV": -529.3850018815962,
+    "e_ref_eV": -529.9289642407966,
+    "E_mix_omat_meV_per_cation": 27.198117960023183,
+    "pass_emix_omat": true,
+    "relaxed": true,
+    "cif_omat": "outputs/he_ceramic_screen/omat_shortlist/cifs/ZrHfCeYYb_sqs_omat.cif",
+    "model": "medium-omat-0",
+    "delta_omat_minus_mpa_meV": 72.63718799462993
+  },
+  "sqs:Hf-Ce-Y-Lu-Nb": {
+    "n_cations": 20,
+    "energy_eV": -531.9177263308768,
+    "e_ref_eV": -523.1357708991759,
+    "E_mix_omat_meV_per_cation": -439.0977715850454,
+    "pass_emix_omat": true,
+    "relaxed": true,
+    "cif_omat": "outputs/he_ceramic_screen/omat_shortlist/cifs/HfCeYLuNb_sqs_omat.cif",
+    "model": "medium-omat-0",
+    "delta_omat_minus_mpa_meV": 22.6859058713614
+  },
+  "sqs:Hf-Ce-Y-Yb-Nb": {
+    "n_cations": 20,
+    "energy_eV": -531.9460189891148,
+    "e_ref_eV": -522.7222218207618,
+    "E_mix_omat_meV_per_cation": -461.1898584176515,
+    "pass_emix_omat": true,
+    "relaxed": true,
+    "cif_omat": "outputs/he_ceramic_screen/omat_shortlist/cifs/HfCeYYbNb_sqs_omat.cif",
+    "model": "medium-omat-0",
+    "delta_omat_minus_mpa_meV": 47.428076133843376
+  },
+  "sqs:Zr-Hf-Ce-Y-Tm": {
+    "n_cations": 20,
+    "energy_eV": -529.9839232602749,
+    "e_ref_eV": -531.4455627568464,
+    "E_mix_omat_meV_per_cation": 73.08197482857395,
+    "pass_emix_omat": true,
+    "relaxed": true,
+    "cif_omat": "outputs/he_ceramic_screen/omat_shortlist/cifs/ZrHfCeYTm_sqs_omat.cif",
+    "model": "medium-omat-0",
+    "delta_omat_minus_mpa_meV": 67.46348323210896
+  },
+  "sqs:Zr-Ce-Y-Yb-Lu": {
+    "n_cations": 20,
+    "energy_eV": -499.8022011264407,
+    "e_ref_eV": -499.53573031541384,
+    "E_mix_omat_meV_per_cation": -13.323540551343172,
+    "pass_emix_omat": true,
+    "relaxed": true,
+    "cif_omat": "outputs/he_ceramic_screen/omat_shortlist/cifs/ZrCeYYbLu_sqs_omat.cif",
+    "model": "medium-omat-0",
+    "delta_omat_minus_mpa_meV": 55.81517288414091
+  },
+  "sqs:Zr-Hf-Ce-Y-Er": {
+    "n_cations": 20,
+    "energy_eV": -530.0111884047903,
+    "e_ref_eV": -531.7843518591662,
+    "E_mix_omat_meV_per_cation": 88.6581727187945,
+    "pass_emix_omat": true,
+    "relaxed": true,
+    "cif_omat": "outputs/he_ceramic_screen/omat_shortlist/cifs/ZrHfCeYEr_sqs_omat.cif",
+    "model": "medium-omat-0",
+    "delta_omat_minus_mpa_meV": 96.14528764886927
+  },
+  "sqs:Zr-Hf-Ce-Y-Dy": {
+    "n_cations": 20,
+    "energy_eV": -529.6194336145629,
+    "e_ref_eV": -531.3744799206127,
+    "E_mix_omat_meV_per_cation": 87.75231530248675,
+    "pass_emix_omat": true,
+    "relaxed": true,
+    "cif_omat": "outputs/he_ceramic_screen/omat_shortlist/cifs/ZrHfCeYDy_sqs_omat.cif",
+    "model": "medium-omat-0",
+    "delta_omat_minus_mpa_meV": 64.94356804074641
+  },
+  "sqs:Zr-Hf-Ce-Y-Gd": {
+    "n_cations": 20,
+    "energy_eV": -566.8980455305347,
+    "e_ref_eV": -568.0313126501514,
+    "E_mix_omat_meV_per_cation": 56.66335598083947,
+    "pass_emix_omat": true,
+    "relaxed": true,
+    "cif_omat": "outputs/he_ceramic_screen/omat_shortlist/cifs/ZrHfCeYGd_sqs_omat.cif",
+    "model": "medium-omat-0",
+    "delta_omat_minus_mpa_meV": 26.01479911577371
+  },
+  "sqs:Zr-Hf-Ce-Y-Sm": {
+    "n_cations": 20,
+    "energy_eV": -528.4489718009288,
+    "e_ref_eV": -530.7453801552728,
+    "E_mix_omat_meV_per_cation": 114.82041771719764,
+    "pass_emix_omat": true,
+    "relaxed": true,
+    "cif_omat": "outputs/he_ceramic_screen/omat_shortlist/cifs/ZrHfCeYSm_sqs_omat.cif",
+    "model": "medium-omat-0",
+    "delta_omat_minus_mpa_meV": 79.49464217689979
+  },
+  "sqs:Zr-Hf-Ce-Y-La": {
+    "n_cations": 20,
+    "energy_eV": -528.4696751112784,
+    "e_ref_eV": -531.4929461538915,
+    "E_mix_omat_meV_per_cation": 151.16355213065162,
+    "pass_emix_omat": true,
+    "relaxed": true,
+    "cif_omat": "outputs/he_ceramic_screen/omat_shortlist/cifs/ZrHfCeYLa_sqs_omat.cif",
+    "model": "medium-omat-0",
+    "delta_omat_minus_mpa_meV": 82.7832549525624
+  },
+  "sqs:Ce-Dy-Ho-Yb-Nb": {
+    "n_cations": 20,
+    "energy_eV": -495.0474166571925,
+    "e_ref_eV": -486.54705168931116,
+    "E_mix_omat_meV_per_cation": -425.01824839406765,
+    "pass_emix_omat": true,
+    "relaxed": true,
+    "cif_omat": "outputs/he_ceramic_screen/omat_shortlist/cifs/CeDyHoYbNb_sqs_omat.cif",
+    "model": "medium-omat-0",
+    "delta_omat_minus_mpa_meV": 160.8502112473957
+  },
+  "sqs:Ce-Sm-Er-Yb-Nb": {
+    "n_cations": 20,
+    "energy_eV": -493.8436001151399,
+    "e_ref_eV": -486.4437774717039,
+    "E_mix_omat_meV_per_cation": -369.9911321717991,
+    "pass_emix_omat": true,
+    "relaxed": true,
+    "cif_omat": "outputs/he_ceramic_screen/omat_shortlist/cifs/CeSmErYbNb_sqs_omat.cif",
+    "model": "medium-omat-0",
+    "delta_omat_minus_mpa_meV": 214.22479816395423
+  },
+  "sqs:Ce-Dy-Yb-Lu-Nb": {
+    "n_cations": 20,
+    "energy_eV": -494.851324942781,
+    "e_ref_eV": -485.63103869708823,
+    "E_mix_omat_meV_per_cation": -461.0143122846381,
+    "pass_emix_omat": true,
+    "relaxed": true,
+    "cif_omat": "outputs/he_ceramic_screen/omat_shortlist/cifs/CeDyYbLuNb_sqs_omat.cif",
+    "model": "medium-omat-0",
+    "delta_omat_minus_mpa_meV": 116.5149584228459
+  },
+  "sqs:Ce-Y-Gd-Yb-Nb": {
+    "n_cations": 20,
+    "energy_eV": -539.9179307036633,
+    "e_ref_eV": -530.0177872263198,
+    "E_mix_omat_meV_per_cation": -495.0071738671739,
+    "pass_emix_omat": true,
+    "relaxed": true,
+    "cif_omat": "outputs/he_ceramic_screen/omat_shortlist/cifs/CeYGdYbNb_sqs_omat.cif",
+    "model": "medium-omat-0",
+    "delta_omat_minus_mpa_meV": 81.79157461224514
+  },
+  "sqs:Ce-Dy-Tm-Yb-Nb": {
+    "n_cations": 20,
+    "energy_eV": -494.733649363689,
+    "e_ref_eV": -486.73408813472395,
+    "E_mix_omat_meV_per_cation": -399.97806144825176,
+    "pass_emix_omat": true,
+    "relaxed": true,
+    "cif_omat": "outputs/he_ceramic_screen/omat_shortlist/cifs/CeDyTmYbNb_sqs_omat.cif",
+    "model": "medium-omat-0",
+    "delta_omat_minus_mpa_meV": 176.62808825330103
+  }
+}

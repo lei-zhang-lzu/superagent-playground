@@ -1,0 +1,82 @@
+{
+  "Ce_cn8": {
+    "energy_eV": -104.77202853272823,
+    "n_cations": 4,
+    "n_atoms": 12,
+    "e_per_cation_eV": -26.193007133182057,
+    "relaxed": true,
+    "valence": 4
+  },
+  "Hf_cn8": {
+    "energy_eV": -121.25400324349052,
+    "n_cations": 4,
+    "n_atoms": 12,
+    "e_per_cation_eV": -30.31350081087263,
+    "relaxed": true,
+    "valence": 4
+  },
+  "Lu_cn8": {
+    "energy_eV": -79.59180822686662,
+    "n_cations": 4,
+    "n_atoms": 10,
+    "e_per_cation_eV": -19.897952056716655,
+    "relaxed": true,
+    "valence": 3
+  },
+  "Tm_cn8": {
+    "energy_eV": -79.58244921024507,
+    "n_cations": 4,
+    "n_atoms": 10,
+    "e_per_cation_eV": -19.89561230256127,
+    "relaxed": true,
+    "valence": 3
+  },
+  "Yb_cn8": {
+    "energy_eV": -57.67372731031416,
+    "n_cations": 4,
+    "n_atoms": 10,
+    "e_per_cation_eV": -14.41843182757854,
+    "relaxed": true,
+    "valence": 3
+  },
+  "Zr_cn8": {
+    "energy_eV": -113.13352030773723,
+    "n_cations": 4,
+    "n_atoms": 12,
+    "e_per_cation_eV": -28.283380076934307,
+    "relaxed": true,
+    "valence": 4
+  },
+  "Er_cn8": {
+    "energy_eV": -79.45711193267678,
+    "n_cations": 4,
+    "n_atoms": 10,
+    "e_per_cation_eV": -19.864277983169195,
+    "relaxed": true,
+    "valence": 3
+  },
+  "Ho_cn8": {
+    "energy_eV": -79.5857743403864,
+    "n_cations": 4,
+    "n_atoms": 10,
+    "e_per_cation_eV": -19.8964435850966,
+    "relaxed": true,
+    "valence": 3
+  },
+  "Sm_cn8": {
+    "energy_eV": -78.73366954312283,
+    "n_cations": 4,
+    "n_atoms": 10,
+    "e_per_cation_eV": -19.683417385780707,
+    "relaxed": true,
+    "valence": 3
+  },
+  "Y_cn8": {
+    "energy_eV": -86.2110900505488,
+    "n_cations": 4,
+    "n_atoms": 10,
+    "e_per_cation_eV": -21.5527725126372,
+    "relaxed": true,
+    "valence": 3
+  }
+}

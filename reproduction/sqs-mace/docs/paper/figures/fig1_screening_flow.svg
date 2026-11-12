@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="518.74pt" height="248pt" viewBox="0 0 518.74 248">
+  <defs>
+    <marker id="mk-main" markerUnits="userSpaceOnUse" markerWidth="7" markerHeight="7" refX="6.2" refY="3.5" orient="auto">
+      <path d="M0 0 L7 3.5 L0 7 Z" fill="#0F4D92"/>
+    </marker>
+    <marker id="mk-side" markerUnits="userSpaceOnUse" markerWidth="6" markerHeight="6" refX="5.2" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#3E4C59"/>
+    </marker>
+  </defs>
+<rect id="c:canvas" x="0" y="0" width="518.74" height="248" fill="#FFFFFF"/>
+<text x="10" y="16" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="7" text-anchor="start">满氧立方萤石 AO<tspan font-size="5.5" dy="1.7">2</tspan><tspan dy="-1.7">，Fm-3m</tspan></text>
+<text x="508.74" y="16" fill="#3E4C59" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="end">1773 K · k<tspan font-size="5.5" dy="1.7">B</tspan><tspan dy="-1.7">T ≈ 153 meV</tspan></text>
+<line x1="10" y1="22" x2="508.74" y2="22" stroke="#C5CDD6" stroke-width="0.6"/>
+<g id="e:to-gate"><line x1="122.0" y1="158.0" x2="136.0" y2="158.0" fill="none" stroke="#0F4D92" stroke-width="1.35" marker-end="url(#mk-main)"/></g>
+<g id="e:to-energy"><line x1="264.0" y1="158.0" x2="278.0" y2="158.0" fill="none" stroke="#0F4D92" stroke-width="1.35" marker-end="url(#mk-main)"/></g>
+<g id="e:to-rank"><line x1="402.0" y1="158.0" x2="416.0" y2="158.0" fill="none" stroke="#0F4D92" stroke-width="1.35" marker-end="url(#mk-main)"/></g>
+<g id="e:to-xrd"><line x1="462.37" y1="166" x2="462.37" y2="176" fill="none" stroke="#3E4C59" stroke-width="0.9" stroke-dasharray="2.2 1.5" marker-end="url(#mk-side)"/></g>
+<rect x="10.0" y="30.0" width="112.0" height="136.0" fill="#FFFFFF" stroke="#C5CDD6" stroke-width="0.6"/>
+<rect x="136.0" y="30.0" width="128.0" height="136.0" fill="#FFFFFF" stroke="#C5CDD6" stroke-width="0.6"/>
+<rect x="278.0" y="30.0" width="124.0" height="136.0" fill="#FFFFFF" stroke="#C5CDD6" stroke-width="0.6"/>
+<rect x="416.0" y="30.0" width="92.74" height="136.0" fill="#FFFFFF" stroke="#C5CDD6" stroke-width="0.6"/>
+<g id="n:search">
+<rect x="10.0" y="30.0" width="112.0" height="16.0" fill="#F4F6F8" stroke="#C5CDD6" stroke-width="0.6"/>
+<text x="18.0" y="41.2" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="7" text-anchor="start">1</text>
+<text x="28.0" y="41.2" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="7" text-anchor="start">搜索空间</text>
+<text x="18.0" y="58" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="start">Zr Hf Ce Y La Sm Gd</text>
+<text x="18.0" y="70" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="start">Dy Ho Er Tm Yb Lu Mo W</text>
+<text x="18.0" y="82" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="start">等摩尔五元</text>
+<text x="18.0" y="96" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="start">C(15,5) = 3003</text>
+<text x="18.0" y="108" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="start">目标相 AO<tspan font-size="5.5" dy="1.7">2</tspan><tspan dy="-1.7">，Fm-3m</tspan></text>
+<text x="18.0" y="120" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="start">Shannon CN = 8</text>
+<text x="18.0" y="132" fill="#3E4C59" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="5.5" text-anchor="start">Nb 不进枚举池</text>
+<rect x="10.0" y="150.0" width="112.0" height="16.0" fill="#F4F6F8" stroke="#C5CDD6" stroke-width="0.6"/>
+<text x="66.0" y="161.2" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="middle">3003</text>
+</g>
+<g id="n:hard-gate">
+<rect x="136.0" y="30.0" width="128.0" height="16.0" fill="#0F4D92" stroke="#0F4D92" stroke-width="0.6"/>
+<text x="144.0" y="41.2" fill="#FFFFFF" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="7" text-anchor="start">2</text>
+<text x="154.0" y="41.2" fill="#FFFFFF" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="7" text-anchor="start">硬门</text>
+<text x="144.0" y="58" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="start">结构族：非金红石主导</text>
+<text x="144.0" y="70" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="start">3003 全过</text>
+<text x="144.0" y="82" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="start">CN = 8 可评价 → 1287</text>
+<text x="144.0" y="96" fill="#3E4C59" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="5.5" text-anchor="start">Mo/W 缺半径，仍在池中</text>
+<text x="144.0" y="108" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="start">含 Ce，μ<tspan font-size="5.5" dy="1.7">mix</tspan><tspan dy="-1.7"> ≤ k</tspan><tspan font-size="5.5" dy="1.7">B</tspan><tspan dy="-1.7">T</tspan></text>
+<text x="144.0" y="120" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="start">过门 495</text>
+<text x="144.0" y="132" fill="#3E4C59" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="5.5" text-anchor="start">n<tspan font-size="5.5" dy="1.7">F</tspan><tspan dy="-1.7"> = 1/2/3：210/240/45</tspan>，不是门</text>
+<rect x="136.0" y="150.0" width="128.0" height="16.0" fill="#0F4D92" stroke="#0F4D92" stroke-width="0.6"/>
+<text x="200.0" y="161.2" fill="#FFFFFF" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="middle">495</text>
+</g>
+<g id="n:energy">
+<rect x="278.0" y="30.0" width="124.0" height="16.0" fill="#F4F6F8" stroke="#C5CDD6" stroke-width="0.6"/>
+<text x="286.0" y="41.2" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="7" text-anchor="start">3</text>
+<text x="296.0" y="41.2" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="7" text-anchor="start">同格子能量</text>
+<text x="286.0" y="58" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="start">满氧萤石</text>
+<text x="286.0" y="70" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="5.5" text-anchor="start">E<tspan font-size="5.5" dy="1.7">mix</tspan><tspan dy="-1.7"> = E(SQS) − Σ n</tspan><tspan font-size="5.5" dy="1.7">i</tspan><tspan dy="-1.7"> Φ</tspan><tspan font-size="5.5" dy="1.7">i</tspan><tspan dy="-1.7">ᶠ</tspan></text>
+<text x="286.0" y="82" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="start">495 条全部 ≤ k<tspan font-size="5.5" dy="1.7">B</tspan><tspan dy="-1.7">T</tspan></text>
+<line x1="286.0" y1="90" x2="394.0" y2="90" stroke="#D5DCE3" stroke-width="0.5"/>
+<text x="286.0" y="96" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="start">补偿空位</text>
+<text x="286.0" y="108" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="5.5" text-anchor="start">δ = ½(n − n<tspan font-size="5.5" dy="1.7">F</tspan><tspan dy="-1.7">)/n</tspan></text>
+<text x="286.0" y="120" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="start">ΔE<tspan font-size="5.5" dy="1.7">order</tspan><tspan dy="-1.7">、ΔE</tspan><tspan font-size="5.5" dy="1.7">unmix</tspan></text>
+<text x="286.0" y="132" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="start">179 条两项同时 ≤ k<tspan font-size="5.5" dy="1.7">B</tspan><tspan dy="-1.7">T</tspan></text>
+<rect x="278.0" y="150.0" width="124.0" height="16.0" fill="#F4F6F8" stroke="#C5CDD6" stroke-width="0.6"/>
+<text x="340.0" y="161.2" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="middle">495</text>
+</g>
+<g id="n:gamma">
+<rect x="416.0" y="30.0" width="92.74" height="16.0" fill="#F4F6F8" stroke="#C5CDD6" stroke-width="0.6"/>
+<text x="424.0" y="41.2" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="7" text-anchor="start">4</text>
+<text x="434.0" y="41.2" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="7" text-anchor="start">Γ<tspan font-size="5.5" dy="1.7">M</tspan><tspan dy="-1.7"> 降序</tspan></text>
+<text x="424.0" y="58" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="5.5" text-anchor="start">Γ<tspan font-size="5.5" dy="1.7">M</tspan><tspan dy="-1.7"> = Σ x</tspan><tspan font-size="5.5" dy="1.7">i</tspan><tspan dy="-1.7">(1 − M</tspan><tspan font-size="5.5" dy="1.7">i</tspan><tspan dy="-1.7">/M̄)</tspan><tspan dy="-1.7">²</tspan></text>
+<text x="424.0" y="82" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="start">对象：硬门 495 条</text>
+<text x="424.0" y="96" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="start">n<tspan font-size="5.5" dy="1.7">F</tspan><tspan dy="-1.7"> 不分割名次</tspan></text>
+<text x="424.0" y="120" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="start">队首 ZrHfCeYLu</text>
+<text x="424.0" y="132" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="start">Γ<tspan font-size="5.5" dy="1.7">M</tspan><tspan dy="-1.7"> = 0.083</tspan></text>
+<rect x="416.0" y="150.0" width="92.74" height="16.0" fill="#F4F6F8" stroke="#C5CDD6" stroke-width="0.6"/>
+<text x="462.37" y="161.2" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="middle">0.083</text>
+</g>
+<g id="n:xrd">
+<rect x="416.0" y="178" width="92.74" height="60" fill="#FFFFFF" stroke="#C5CDD6" stroke-width="0.6"/>
+<text x="424.0" y="190" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="6" text-anchor="start">烧结 XRD</text>
+<text x="424.0" y="201" fill="#3E4C59" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="5.5" text-anchor="start">排序之后验证</text>
+<text x="424.0" y="211" fill="#3E4C59" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="5.5" text-anchor="start">不回写硬门与名次</text>
+<text x="424.0" y="222" fill="#142033" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="5.5" text-anchor="start">单相 YYb YEr YDy YSm</text>
+<text x="424.0" y="232" fill="#3E4C59" stroke="none" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="5.5" text-anchor="start">次相 YGd；文献 YLa</text>
+</g>
+</svg>

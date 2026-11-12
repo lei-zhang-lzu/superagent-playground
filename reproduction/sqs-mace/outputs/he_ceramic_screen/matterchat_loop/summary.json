@@ -1,0 +1,57 @@
+{
+  "track": "B_from_empty_matterchat",
+  "start": "empty",
+  "composition_reward": "Score0 (no n_F, no XRD)",
+  "structure": "existing fluorite SQS relaxed CIF",
+  "feedback": "RAG neighbor family vs fluorite AO2 target",
+  "not_in_reward": [
+    "gibbs_per_atom",
+    "melting_point",
+    "CHGNet_E",
+    "XRD_labels"
+  ],
+  "from_empty": {
+    "start": "empty",
+    "pool": [
+      "Zr",
+      "Hf",
+      "Ce",
+      "Y",
+      "La",
+      "Sm",
+      "Gd",
+      "Dy",
+      "Ho",
+      "Er",
+      "Tm",
+      "Yb",
+      "Lu",
+      "Nb",
+      "Mo",
+      "W"
+    ],
+    "greedy_score0": [
+      "Y",
+      "Dy",
+      "Ho",
+      "Er",
+      "Tm",
+      "STOP"
+    ],
+    "greedy_metals": "Y-Dy-Ho-Er-Tm",
+    "greedy_n": 5,
+    "greedy_n_F": 0,
+    "V_empty": 0.9557789279675032,
+    "n_library": 12376,
+    "n_max": 6
+  },
+  "n_uploaded": 3,
+  "ranked_metals": [
+    "Zr-Hf-Ce-Tm-Lu",
+    "Zr-Hf-Ce-Ho-Tm-Lu",
+    "Y-Dy-Ho-Er-Tm"
+  ],
+  "closest_to_fluorite_target": "Zr-Hf-Ce-Tm-Lu",
+  "note": "CIF geometry is already fluorite SQS, so space group is not discovery. RAG neighbors are the only non-tautological check. Do not write Gibbs/E_mix into the composition MDP.",
+  "rag_neighbor_note": "RE-only -> perovskite REO3; ZrHfCe -> pyrochlore A2B2O7 (fluorite-related). Relaxed cells are P1/P2 not cubic."
+}

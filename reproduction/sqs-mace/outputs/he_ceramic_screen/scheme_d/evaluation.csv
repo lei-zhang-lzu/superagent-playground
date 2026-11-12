@@ -1,0 +1,130 @@
+metals,formula,verdict_informed,verdict_blind,evidence_overlap_n,evidence_source,evidence_doi,s_thermal_barrier,s_thermoelectric,hold_out_YGd
+Zr-Hf-Ce-Y-Yb,(ZrHfCeYYb)O2-d,support,low_control,5,in-campaign XRD single_phase,,0.4894457138821089,0.2141496456207001,False
+Zr-Hf-Ce-Y-Er,(ZrHfCeYEr)O2-d,support,low_control,5,in-campaign XRD single_phase,,0.47416240569576706,0.2071341788493691,False
+Zr-Ce-Y-Er-Yb,(ZrCeYErYb)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.4723138470423612,0.21603198295717813,False
+Zr-Hf-Ce-Y-Ho,(ZrHfCeYHo)O2-d,support,low_control,4,Gild HEFO7B / Wright equimolar HEFO,,0.46703690802894854,0.20387305402858805,False
+Zr-Ce-Y-Ho-Yb,(ZrCeYHoYb)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.4650351776335129,0.21285212713839888,False
+Zr-Hf-Ce-Er-Yb,(ZrHfCeErYb)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.4646396438396245,0.24072162211582995,False
+Zr-Ce-Y-Dy-Yb,(ZrCeYDyYb)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.45952767904014696,0.21484136303470422,False
+Zr-Hf-Ce-Y-Dy,(ZrHfCeYDy)O2-d,support,low_control,5,in-campaign XRD single_phase,,0.45910992088870844,0.2049733175585914,False
+Zr-Ce-Y-Gd-Yb,(ZrCeYGdYb)O2-d,support,low_control,4,Gild HEFO7B / Wright equimolar HEFO,,0.4569653980403673,0.19916476814486675,False
+Zr-Ce-Y-La-Yb,(ZrCeYLaYb)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.4569010036979921,0.19297902904811312,False
+Zr-Hf-Ce-Ho-Yb,(ZrHfCeHoYb)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.4562138647099117,0.23741450111787912,False
+Zr-Hf-Ce-Y-Gd,(ZrHfCeYGd)O2-d,support,low_control,5,Gild HEFO7B / Wright equimolar HEFO,,0.45486586851052485,0.18840117790421196,True
+Zr-Hf-Ce-Y-La,(ZrHfCeYLa)O2-d,support,low_control,5,in-campaign XRD multi_phase,,0.45446122739559336,0.18195520197923,False
+Hf-Ce-Y-Er-Yb,(HfCeYErYb)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.45444091582965684,0.2022539386696378,False
+Zr-Hf-Ce-Y-Sm,(ZrHfCeYSm)O2-d,support,low_control,5,in-campaign XRD single_phase,,0.4526616751431526,0.1923767386669817,False
+Zr-Ce-Y-Sm-Yb,(ZrCeYSmYb)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.45142302175975096,0.20168670970577832,False
+Zr-Hf-Ce-Dy-Yb,(ZrHfCeDyYb)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.44981434498243594,0.2389377742646626,False
+Zr-Hf-Ce-Gd-Yb,(ZrHfCeGdYb)O2-d,support,low_control,4,Gild HEFO7B / Wright equimolar HEFO,,0.44962292482023963,0.22346048095494234,False
+Zr-Hf-Ce-La-Yb,(ZrHfCeLaYb)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.44843250744364244,0.21647097352004135,False
+Hf-Ce-Y-Ho-Yb,(HfCeYHoYb)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.4483403515920978,0.19951281871791093,False
+Zr-Ce-Y-Dy-Er,(ZrCeYDyEr)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.44415415708344985,0.2078379723574594,False
+Zr-Hf-Ce-Sm-Yb,(ZrHfCeSmYb)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.44326871165578335,0.22598230721342125,False
+Hf-Ce-Y-Dy-Yb,(HfCeYDyYb)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.4421454593067901,0.2010864037593061,False
+Zr-Hf-Ce-Ho-Er,(ZrHfCeHoEr)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.4409245050566863,0.23059052248349401,False
+Hf-Ce-Y-La-Yb,(HfCeYLaYb)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.4405220709895842,0.18039735090302997,False
+Hf-Ce-Y-Gd-Yb,(HfCeYGdYb)O2-d,support,low_control,4,Gild HEFO7B / Wright equimolar HEFO,,0.4403438309951882,0.18629205169596394,False
+Zr-Ce-Ho-Er-Yb,(ZrCeHoErYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.4373628729310686,0.23772780039537197,False
+Zr-Ce-Y-Sm-Er,(ZrCeYSmEr)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.4371000223283762,0.19512151208993267,False
+Hf-Ce-Y-Sm-Yb,(HfCeYSmYb)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.4360820825001944,0.18918050847126988,False
+Zr-Ce-Y-Dy-Ho,(ZrCeYDyHo)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.43466482360454284,0.20370002915699228,False
+Zr-Ce-Y-La-Ho,(ZrCeYLaHo)O2-d,support,low_control,4,in-campaign XRD multi_phase,,0.4337962554388497,0.18228995476715926,False
+Zr-Ce-La-Er-Yb,(ZrCeLaErYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.4336827913851568,0.21913797540538477,False
+Zr-Hf-Ce-La-Er,(ZrHfCeLaEr)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.4329820029569988,0.2094662716773242,False
+Zr-Ce-Gd-Er-Yb,(ZrCeGdErYb)O2-d,weak_support,low_control,3,Gild HEFO7B / Wright equimolar HEFO,,0.4327637902859267,0.22492714741955044,False
+Zr-Hf-Ce-Dy-Er,(ZrHfCeDyEr)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.43268469050947905,0.23114624935744177,False
+Zr-Hf-Ce-Gd-Er,(ZrHfCeGdEr)O2-d,support,low_control,4,Gild HEFO7B / Wright equimolar HEFO,,0.43235394112996106,0.2155783599686287,False
+Zr-Ce-Dy-Er-Yb,(ZrCeDyErYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.4315671382832244,0.2393585145143296,False
+Ce-Y-Ho-Er-Yb,(CeYHoErYb)O2-d,support,low_control,4,"New class of high-entropy defect fluorite oxides RE2(Ce0.2Zr0.2Hf0.2Sn0.2Ti0.2)2O7 (RE = Y, Ho, Er, or Yb) as promising thermal barrier coatings",10.1016/j.jeurceramsoc.2021.05.044,0.4291477648039365,0.19995594683348733,False
+Zr-Ce-Y-Sm-Ho,(ZrCeYSmHo)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.4286677540952729,0.19134961900372824,False
+Zr-Ce-Y-La-Dy,(ZrCeYLaDy)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.42729047424540584,0.18394522231047977,False
+Zr-Hf-Ce-Sm-Er,(ZrHfCeSmEr)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.4272274534885036,0.2187349026230203,False
+Zr-Ce-Y-Gd-Dy,(ZrCeYGdDy)O2-d,support,low_control,4,Gild HEFO7B / Wright equimolar HEFO,,0.4259379269545939,0.18955074640941222,False
+Hf-Ce-Y-La-Er,(HfCeYLaEr)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.42550478361998045,0.1734858195925594,False
+Ce-Y-La-Er-Yb,(CeYLaErYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.4249627213942315,0.18270345615418632,False
+Zr-Ce-Gd-Ho-Yb,(ZrCeGdHoYb)O2-d,weak_support,low_control,3,Gild HEFO7B / Wright equimolar HEFO,,0.42493561701297017,0.22191222258835755,False
+Zr-Hf-Ce-Gd-Ho,(ZrHfCeGdHo)O2-d,support,low_control,4,Gild HEFO7B / Wright equimolar HEFO,,0.4246101030815107,0.2124847433564041,False
+Zr-Ce-Y-La-Gd,(ZrCeYLaGd)O2-d,support,low_control,4,Gild HEFO7B / Wright equimolar HEFO,,0.42438736607871635,0.16846849991908316,False
+Zr-Ce-La-Ho-Yb,(ZrCeLaHoYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.4231856643975206,0.21467538614293102,False
+Ce-Y-Gd-Er-Yb,(CeYGdErYb)O2-d,weak_support,low_control,3,Gild HEFO7B / Wright equimolar HEFO,,0.423105845515254,0.18770906525058792,False
+Zr-Hf-Ce-La-Ho,(ZrHfCeLaHo)O2-d,support,low_control,4,in-campaign XRD multi_phase,,0.4224338347894791,0.20490797406374425,False
+Zr-Hf-Ce-Dy-Ho,(ZrHfCeDyHo)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.4219452500495122,0.22671013191315748,False
+Zr-Ce-Dy-Ho-Yb,(ZrCeDyHoYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.420898081734874,0.23499989801244844,False
+Hf-Ce-Y-Sm-Er,(HfCeYSmEr)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.4205463615194278,0.1820693580100672,False
+Zr-Ce-Y-Sm-Dy,(ZrCeYSmDy)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.419405054379049,0.19167351098861582,False
+Zr-Ce-Y-Sm-Gd,(ZrCeYSmGd)O2-d,support,low_control,4,Gild HEFO7B / Wright equimolar HEFO,,0.4187862297057443,0.17697750102564697,False
+Zr-Ce-La-Gd-Yb,(ZrCeLaGdYb)O2-d,weak_support,low_control,3,Gild HEFO7B / Wright equimolar HEFO,,0.4187122195541983,0.20218210307074433,False
+Hf-Ce-Ho-Er-Yb,(HfCeHoErYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.4182800487550612,0.22183439245901113,False
+Zr-Ce-La-Dy-Yb,(ZrCeLaDyYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.4180195399749554,0.2167366228380246,False
+Zr-Hf-Ce-Sm-Ho,(ZrHfCeSmHo)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.4176129078360298,0.21478270525257281,False
+Hf-Ce-Y-Dy-Ho,(HfCeYDyHo)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.41749143730979676,0.18995258663198467,False
+Zr-Ce-Gd-Dy-Yb,(ZrCeGdDyYb)O2-d,weak_support,low_control,3,Gild HEFO7B / Wright equimolar HEFO,,0.4173473358276952,0.22266008373399404,False
+Zr-Ce-Y-La-Sm,(ZrCeYLaSm)O2-d,support,low_control,4,High-entropy pyrochlores with low thermal conductivity for thermal barrier coating materials,10.1007/s40145-019-0342-4,0.41714033240870146,0.17015468641192044,False
+Ce-Y-Dy-Ho-Yb,(CeYDyHoYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.415325480171411,0.1980776054223015,False
+Zr-Ce-Sm-Ho-Yb,(ZrCeSmHoYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.41490298495313416,0.2224655362835751,False
+Zr-Hf-Ce-Gd-Dy,(ZrHfCeGdDy)O2-d,support,low_control,4,Gild HEFO7B / Wright equimolar HEFO,,0.41472536798068627,0.21228912712030976,False
+Hf-Ce-La-Er-Yb,(HfCeLaErYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.4146170303440123,0.2039593447128241,False
+Zr-Hf-Ce-La-Gd,(ZrHfCeLaGd)O2-d,support,low_control,4,Gild HEFO7B / Wright equimolar HEFO,,0.4143822986122966,0.1906434035015659,False
+Hf-Ce-Gd-Er-Yb,(HfCeGdErYb)O2-d,weak_support,low_control,3,Gild HEFO7B / Wright equimolar HEFO,,0.4135819595821843,0.20946236375027666,False
+Hf-Ce-Dy-Er-Yb,(HfCeDyErYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.4119725722964751,0.2230456296585168,False
+Ce-Y-La-Dy-Yb,(CeYLaDyYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.4118039324952759,0.18098951298673435,False
+Ce-Y-La-Gd-Yb,(CeYLaGdYb)O2-d,weak_support,low_control,3,Gild HEFO7B / Wright equimolar HEFO,,0.41097103706623683,0.16708131103244703,False
+Hf-Ce-Y-La-Dy,(HfCeYLaDy)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.41046907750349554,0.1710293861913167,False
+Zr-Ce-Sm-Gd-Yb,(ZrCeSmGdYb)O2-d,weak_support,low_control,3,Gild HEFO7B / Wright equimolar HEFO,,0.41007812557558304,0.20962444685128553,False
+Ce-Y-Sm-Ho-Yb,(CeYSmHoYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.40973620338983874,0.18650941409012725,False
+Zr-Ce-La-Ho-Er,(ZrCeLaHoEr)O2-d,weak_support,low_control,3,Entropy-stabilized single-atom Pd catalysts via high-entropy fluorite oxide supports,10.1038/s41467-020-17738-9,0.4093383179973078,0.20852540389120527,False
+Hf-Ce-Y-Gd-Dy,(HfCeYGdDy)O2-d,support,low_control,4,Gild HEFO7B / Wright equimolar HEFO,,0.4090379664754232,0.17641116815431548,False
+Zr-Hf-Ce-Sm-Gd,(ZrHfCeSmGd)O2-d,support,low_control,4,Gild HEFO7B / Wright equimolar HEFO,,0.40903084391058947,0.19989130244402264,False
+Hf-Ce-Y-La-Gd,(HfCeYLaGd)O2-d,support,low_control,4,Gild HEFO7B / Wright equimolar HEFO,,0.4083563686670657,0.15643680677824176,False
+Zr-Hf-Ce-Sm-Dy,(ZrHfCeSmDy)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.4073733188599084,0.21431906825690505,False
+Zr-Ce-Sm-Dy-Yb,(ZrCeSmDyYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.40709435627027407,0.22300456088265902,False
+Hf-Ce-Sm-Er-Yb,(HfCeSmErYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.40684728226742095,0.21144377749798915,False
+Hf-Ce-Gd-Ho-Yb,(HfCeGdHoYb)O2-d,weak_support,low_control,3,Gild HEFO7B / Wright equimolar HEFO,,0.40683593518626365,0.2068752352946203,False
+Zr-Hf-Ce-La-Sm,(ZrHfCeLaSm)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.4062846194965536,0.192198045133895,False
+Zr-Ce-Dy-Ho-Er,(ZrCeDyHoEr)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.40560700914077413,0.22821921525238925,False
+Hf-Ce-La-Ho-Yb,(HfCeLaHoYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.4055070690818459,0.20010311166627512,False
+Hf-Ce-Y-Sm-Gd,(HfCeYSmGd)O2-d,support,low_control,4,Gild HEFO7B / Wright equimolar HEFO,,0.40371556883615334,0.16495494112214767,False
+Ce-Y-Sm-Gd-Yb,(CeYSmGdYb)O2-d,weak_support,low_control,3,Gild HEFO7B / Wright equimolar HEFO,,0.40353626678244353,0.17426770990637014,False
+Hf-Ce-Dy-Ho-Yb,(HfCeDyHoYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.40270906658130967,0.2193461468881343,False
+Ce-Y-La-Sm-Yb,(CeYLaSmYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.4025751134595693,0.1680587040981902,False
+Hf-Ce-Y-La-Sm,(HfCeYLaSm)O2-d,support,low_control,4,in-campaign XRD single_phase,,0.40243719489392143,0.15848529894956592,False
+Hf-Ce-La-Gd-Yb,(HfCeLaGdYb)O2-d,weak_support,low_control,3,Gild HEFO7B / Wright equimolar HEFO,,0.4009138475962022,0.18801046046194994,False
+Hf-Ce-La-Dy-Yb,(HfCeLaDyYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.3997655508225312,0.20173857915425394,False
+Hf-Ce-Gd-Dy-Yb,(HfCeGdDyYb)O2-d,weak_support,low_control,3,Gild HEFO7B / Wright equimolar HEFO,,0.39895439300651,0.2073622108901381,False
+Hf-Ce-Sm-Ho-Yb,(HfCeSmHoYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.3985048680227786,0.2081220238084377,False
+Zr-Ce-Sm-Gd-Er,(ZrCeSmGdEr)O2-d,weak_support,low_control,3,Gild HEFO7B / Wright equimolar HEFO,,0.3940002886633356,0.20232786989564883,False
+Hf-Ce-Sm-Gd-Yb,(HfCeSmGdYb)O2-d,weak_support,low_control,3,Gild HEFO7B / Wright equimolar HEFO,,0.39357208691037265,0.1956665928384194,False
+Zr-Ce-La-Sm-Er,(ZrCeLaSmEr)O2-d,weak_support,low_control,3,Entropy-stabilized single-atom Pd catalysts via high-entropy fluorite oxide supports,10.1038/s41467-020-17738-9,0.39327313806541386,0.1957201428638785,False
+Zr-Ce-La-Gd-Ho,(ZrCeLaGdHo)O2-d,weak_support,low_control,3,Gild HEFO7B / Wright equimolar HEFO,,0.3932651969822656,0.19086235482911662,False
+Hf-Ce-La-Sm-Yb,(HfCeLaSmYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.39169980712131974,0.188743989553471,False
+Hf-Ce-Sm-Dy-Yb,(HfCeSmDyYb)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.39039655736086387,0.2084113815611746,False
+Zr-Ce-La-Dy-Ho,(ZrCeLaDyHo)O2-d,weak_support,low_control,3,Entropy-stabilized single-atom Pd catalysts via high-entropy fluorite oxide supports,10.1038/s41467-020-17738-9,0.3900698073424169,0.20434195272253408,False
+Ce-La-Ho-Er-Yb,(CeLaHoErYb)O2-d,weak_support,low_control,3,"New class of high-entropy defect fluorite oxides RE2(Ce0.2Zr0.2Hf0.2Sn0.2Ti0.2)2O7 (RE = Y, Ho, Er, or Yb) as promising thermal barrier coatings",10.1016/j.jeurceramsoc.2021.05.044,0.38890100455526055,0.2012274910515576,False
+Ce-Y-La-Sm-Er,(CeYLaSmEr)O2-d,weak_support,low_control,3,High-entropy pyrochlores with low thermal conductivity for thermal barrier coating materials,10.1007/s40145-019-0342-4,0.38848724987980715,0.1615618870074732,False
+Ce-La-Gd-Er-Yb,(CeLaGdErYb)O2-d,ignorance,low_control,2,Gild HEFO7B / Wright equimolar HEFO,,0.38582006737452673,0.19000932259422454,False
+Zr-Ce-Sm-Gd-Ho,(ZrCeSmGdHo)O2-d,weak_support,low_control,3,Gild HEFO7B / Wright equimolar HEFO,,0.3850151605995129,0.19867456872104017,False
+Hf-Ce-La-Gd-Er,(HfCeLaGdEr)O2-d,weak_support,low_control,3,Gild HEFO7B / Wright equimolar HEFO,,0.3843860107344003,0.18045974153453245,False
+Ce-La-Dy-Er-Yb,(CeLaDyErYb)O2-d,ignorance,low_control,2,in-campaign XRD single_phase,,0.3836632381910308,0.2029264356674122,False
+Hf-Ce-La-Dy-Er,(HfCeLaDyEr)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.3833598982360568,0.19424562986756827,False
+Zr-Ce-La-Sm-Ho,(ZrCeLaSmHo)O2-d,weak_support,low_control,3,Entropy-stabilized single-atom Pd catalysts via high-entropy fluorite oxide supports,10.1038/s41467-020-17738-9,0.3818982787833639,0.19078573455889133,False
+Ce-La-Gd-Ho-Yb,(CeLaGdHoYb)O2-d,ignorance,low_control,2,Gild HEFO7B / Wright equimolar HEFO,,0.377258460603192,0.18640947996007692,False
+Zr-Ce-La-Sm-Gd,(ZrCeLaSmGd)O2-d,support,low_control,4,High-entropy pyrochlores with low thermal conductivity for thermal barrier coating materials,10.1007/s40145-019-0342-4,0.3758133934756129,0.1776622668250842,False
+Hf-Ce-La-Gd-Ho,(HfCeLaGdHo)O2-d,weak_support,low_control,3,Gild HEFO7B / Wright equimolar HEFO,,0.3758115974210973,0.17674689726896484,False
+Ce-Sm-Gd-Er-Yb,(CeSmGdErYb)O2-d,ignorance,low_control,2,Gild HEFO7B / Wright equimolar HEFO,,0.37560148929366916,0.1959038545037941,False
+Ce-La-Sm-Er-Yb,(CeLaSmErYb)O2-d,ignorance,low_control,2,in-campaign XRD single_phase,,0.37542318040290984,0.189988979696238,False
+Ce-La-Dy-Ho-Yb,(CeLaDyHoYb)O2-d,ignorance,low_control,2,in-campaign XRD single_phase,,0.3728861760815789,0.19833449681579776,False
+Hf-Ce-Gd-Dy-Ho,(HfCeGdDyHo)O2-d,weak_support,low_control,3,Gild HEFO7B / Wright equimolar HEFO,,0.3724760405756678,0.19565214209761148,False
+Ce-La-Gd-Dy-Yb,(CeLaGdDyYb)O2-d,ignorance,low_control,2,Gild HEFO7B / Wright equimolar HEFO,,0.37063885024671195,0.18747984158170672,False
+Hf-Ce-Sm-Gd-Ho,(HfCeSmGdHo)O2-d,weak_support,low_control,3,Gild HEFO7B / Wright equimolar HEFO,,0.36877977859194483,0.1847086920255497,False
+Ce-Sm-Gd-Ho-Yb,(CeSmGdHoYb)O2-d,ignorance,low_control,2,Gild HEFO7B / Wright equimolar HEFO,,0.36767624646125585,0.19277581024591842,False
+Hf-Ce-La-Gd-Dy,(HfCeLaGdDy)O2-d,weak_support,low_control,3,Gild HEFO7B / Wright equimolar HEFO,,0.3674179769598036,0.17716768626837384,False
+Hf-Ce-La-Sm-Ho,(HfCeLaSmHo)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.3662036026190374,0.17735488274955677,False
+Ce-La-Sm-Ho-Yb,(CeLaSmHoYb)O2-d,ignorance,low_control,2,in-campaign XRD single_phase,,0.365499176939691,0.18575913106700642,False
+Hf-Ce-Sm-Dy-Ho,(HfCeSmDyHo)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.36352828979151786,0.19654305268072972,False
+Ce-Sm-Dy-Ho-Yb,(CeSmDyHoYb)O2-d,ignorance,low_control,2,in-campaign XRD single_phase,,0.3616009107731201,0.20365456688039457,False
+Hf-Ce-La-Sm-Gd,(HfCeLaSmGd)O2-d,weak_support,low_control,3,Gild HEFO7B / Wright equimolar HEFO,,0.36023583788345936,0.16475923784084323,False
+Ce-Sm-Gd-Dy-Yb,(CeSmGdDyYb)O2-d,ignorance,low_control,2,Gild HEFO7B / Wright equimolar HEFO,,0.3591599330681929,0.19267917409477187,False
+Ce-La-Sm-Dy-Yb,(CeLaSmDyYb)O2-d,ignorance,low_control,2,in-campaign XRD single_phase,,0.3588246994057427,0.1866953033795574,False
+Hf-Ce-La-Sm-Dy,(HfCeLaSmDy)O2-d,weak_support,low_control,3,in-campaign XRD single_phase,,0.3577084911585322,0.17762351642584837,False
+Ce-La-Sm-Gd-Dy,(CeLaSmGdDy)O2-d,weak_support,low_control,3,High-entropy pyrochlores with low thermal conductivity for thermal barrier coating materials,10.1007/s40145-019-0342-4,0.32872408519287144,0.16352337019488206,False

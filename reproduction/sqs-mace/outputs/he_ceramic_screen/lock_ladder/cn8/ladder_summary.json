@@ -1,0 +1,62 @@
+[
+  {
+    "stage": "unlocked",
+    "must_contain": "(none)",
+    "n_formulas": 2002,
+    "top1": "(YDyHoErTm)O2-d",
+    "top1_Score0": 0.956341804730531,
+    "top1_delta_r_pct": 1.1447663360798717,
+    "top1_exp": "untested",
+    "top1_extras": "Y-Dy-Ho-Er-Tm",
+    "next_by_Score0": "Y",
+    "next_is_Y": 1
+  },
+  {
+    "stage": "lock_Zr",
+    "must_contain": "Zr",
+    "n_formulas": 715,
+    "top1": "(ZrErTmYbLu)O2-d",
+    "top1_Score0": 0.8356785443448631,
+    "top1_delta_r_pct": 6.320093068055951,
+    "top1_exp": "untested",
+    "top1_extras": "Er-Tm-Yb-Lu",
+    "next_by_Score0": "Er",
+    "next_is_Y": 0
+  },
+  {
+    "stage": "lock_Zr_Hf",
+    "must_contain": "Zr-Hf",
+    "n_formulas": 220,
+    "top1": "(ZrHfCeYbLu)O2-d",
+    "top1_Score0": 0.7955343821258134,
+    "top1_delta_r_pct": 7.6012281410270655,
+    "top1_exp": "untested",
+    "top1_extras": "Ce-Yb-Lu",
+    "next_by_Score0": "Ce",
+    "next_is_Y": 0
+  },
+  {
+    "stage": "lock_Zr_Hf_Ce",
+    "must_contain": "Zr-Hf-Ce",
+    "n_formulas": 55,
+    "top1": "(ZrHfCeYbLu)O2-d",
+    "top1_Score0": 0.7955343821258134,
+    "top1_delta_r_pct": 7.6012281410270655,
+    "top1_exp": "untested",
+    "top1_extras": "Yb-Lu",
+    "next_by_Score0": "Yb",
+    "next_is_Y": 0
+  },
+  {
+    "stage": "lock_Zr_Hf_Ce_Y",
+    "must_contain": "Zr-Hf-Ce-Y",
+    "n_formulas": 10,
+    "top1": "(ZrHfCeYLu)O2-d",
+    "top1_Score0": 0.7860218458037802,
+    "top1_delta_r_pct": 8.324969629431187,
+    "top1_exp": "untested",
+    "top1_extras": "Lu",
+    "next_by_Score0": "Lu",
+    "next_is_Y": 0
+  }
+]

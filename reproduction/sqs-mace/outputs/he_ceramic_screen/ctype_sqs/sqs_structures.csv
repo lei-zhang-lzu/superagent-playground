@@ -1,0 +1,3 @@
+queue_rank,role,formula,metals,n,prototype,a_init_A,cell,supercell,n_cations,n_oxygen,n_vacancy,n_atoms,copies_per_metal,sqs_pair_mismatch,cation_counts,cif_init
+1,cli,(YHoErTm)2O3,Y-Ho-Er-Tm,4,C-type Ia-3,10.573564891304347,conventional,"[1, 1, 1]",32,48,0,80,8,6.0,"{'Y': 8, 'Ho': 8, 'Er': 8, 'Tm': 8}",outputs/he_ceramic_screen/ctype_sqs/cifs/YHoErTm_ctype_sqs_init.cif
+2,cli,(YDyHoErTm)2O3,Y-Dy-Ho-Er-Tm,5,C-type Ia-3,10.591320086956522,primitive,"[5, 1, 1]",80,120,0,200,16,40.799999999999976,"{'Y': 16, 'Dy': 16, 'Ho': 16, 'Er': 16, 'Tm': 16}",outputs/he_ceramic_screen/ctype_sqs/cifs/YDyHoErTm_ctype_sqs_init.cif

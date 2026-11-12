@@ -1,0 +1,1298 @@
+{
+  "version": 2,
+  "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+  "created_at": "2026-11-10T08:46:04.783884+00:00",
+  "source": {
+    "path": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\PDFs\\Anam_2026_AdvancedScience_Record-Low-LTC.pdf",
+    "sha256": "60def647562d111f2349c35090a72e769e6751c5a2c834b0f760715fbae70460",
+    "page_count": 15
+  },
+  "dpi": 240,
+  "selected_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "pages": {
+    "1": {
+      "attempts": 1,
+      "attempt_records": [
+        {
+          "attempt_id": "70559ba3-8282-4745-9df7-4159e9838667",
+          "attempt_number": 1,
+          "purpose": "initial",
+          "state": "recorded",
+          "reserved_at": "2026-11-10T08:46:44.616260+00:00",
+          "prompt": "prompts/70559ba3-8282-4745-9df7-4159e9838667.md",
+          "prompt_sha256": "858343e37f141239a2b0cd7b618dd62f6564755cb3c3db0f136f56a23933eb58",
+          "prompt_source": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans\\generation-prompt.md",
+          "output": "output/page-0001-attempt-1.png",
+          "recorded_at": "2026-11-10T08:58:27.132800+00:00",
+          "output_sha256": "63c3d46308316b5b8676328948d1a150861bca2f975d7e8ac09b19467ec13ee3",
+          "output_dimensions": [
+            864,
+            1152
+          ],
+          "generated_source": "C:\\Users\\lzu\\.cursor\\projects\\f-cursor-project-cursor-project-SQS-MACE\\assets\\page-0001-zh.jpg"
+        }
+      ],
+      "input": "input/page-0001.png",
+      "selected_attempt_id": "70559ba3-8282-4745-9df7-4159e9838667",
+      "selection_confirmed": true,
+      "source_page_size": [
+        595.2760009765625,
+        782.3619995117188
+      ],
+      "input_sha256": "8dbd3a1774325300b28d2c2d25d675fe902edaf77120e12bae904079797887a8",
+      "input_dimensions": [
+        1985,
+        2608
+      ]
+    },
+    "2": {
+      "attempts": 1,
+      "attempt_records": [
+        {
+          "attempt_id": "09065b61-e386-4f1e-a91b-c1265b619245",
+          "attempt_number": 1,
+          "purpose": "initial",
+          "state": "recorded",
+          "reserved_at": "2026-11-10T08:46:44.944638+00:00",
+          "prompt": "prompts/09065b61-e386-4f1e-a91b-c1265b619245.md",
+          "prompt_sha256": "858343e37f141239a2b0cd7b618dd62f6564755cb3c3db0f136f56a23933eb58",
+          "prompt_source": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans\\generation-prompt.md",
+          "output": "output/page-0002-attempt-1.png",
+          "recorded_at": "2026-11-10T08:58:27.477218+00:00",
+          "output_sha256": "96cb1c265e29f29e78099fd1f3c0e42673cccda24977b750d4a253d0c1f668a4",
+          "output_dimensions": [
+            864,
+            1152
+          ],
+          "generated_source": "C:\\Users\\lzu\\.cursor\\projects\\f-cursor-project-cursor-project-SQS-MACE\\assets\\page-0002-zh.jpg"
+        }
+      ],
+      "input": "input/page-0002.png",
+      "selected_attempt_id": "09065b61-e386-4f1e-a91b-c1265b619245",
+      "selection_confirmed": true,
+      "source_page_size": [
+        595.2760009765625,
+        782.3619995117188
+      ],
+      "input_sha256": "93b8c0b5af6ea0527171e131de03920cebcc76f88c47767dd03e980c7fae9529",
+      "input_dimensions": [
+        1985,
+        2608
+      ]
+    },
+    "3": {
+      "attempts": 1,
+      "attempt_records": [
+        {
+          "attempt_id": "fe64eda7-ff81-4e93-a34c-fd3afbab7f03",
+          "attempt_number": 1,
+          "purpose": "initial",
+          "state": "failed",
+          "reserved_at": "2026-11-10T08:46:45.260766+00:00",
+          "prompt": "prompts/fe64eda7-ff81-4e93-a34c-fd3afbab7f03.md",
+          "prompt_sha256": "858343e37f141239a2b0cd7b618dd62f6564755cb3c3db0f136f56a23933eb58",
+          "prompt_source": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans\\generation-prompt.md",
+          "output": "output/page-0003-attempt-1.png",
+          "failed_at": "2026-11-10T08:58:30.149884+00:00",
+          "failure_reason": "image provider returned 504 and no image"
+        }
+      ],
+      "input": "input/page-0003.png",
+      "selected_attempt_id": null,
+      "selection_confirmed": true,
+      "source_page_size": [
+        595.2760009765625,
+        782.3619995117188
+      ],
+      "input_sha256": "29e18ec1c66bfcb3d98de4a0dbf2f8df1e5326da8d5bf190a6fbf3b16c086d23",
+      "input_dimensions": [
+        1985,
+        2608
+      ]
+    },
+    "4": {
+      "attempts": 1,
+      "attempt_records": [
+        {
+          "attempt_id": "a20455e8-3c23-4f15-95a7-c7fb1a528cc3",
+          "attempt_number": 1,
+          "purpose": "initial",
+          "state": "recorded",
+          "reserved_at": "2026-11-10T08:46:45.577717+00:00",
+          "prompt": "prompts/a20455e8-3c23-4f15-95a7-c7fb1a528cc3.md",
+          "prompt_sha256": "858343e37f141239a2b0cd7b618dd62f6564755cb3c3db0f136f56a23933eb58",
+          "prompt_source": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans\\generation-prompt.md",
+          "output": "output/page-0004-attempt-1.png",
+          "recorded_at": "2026-11-10T08:58:27.813441+00:00",
+          "output_sha256": "be1ea8608329a22d6f786466dabbc697b455bb59893ac09fcd594adbd1667245",
+          "output_dimensions": [
+            864,
+            1152
+          ],
+          "generated_source": "C:\\Users\\lzu\\.cursor\\projects\\f-cursor-project-cursor-project-SQS-MACE\\assets\\page-0004-zh.jpg"
+        }
+      ],
+      "input": "input/page-0004.png",
+      "selected_attempt_id": "a20455e8-3c23-4f15-95a7-c7fb1a528cc3",
+      "selection_confirmed": true,
+      "source_page_size": [
+        595.2760009765625,
+        782.3619995117188
+      ],
+      "input_sha256": "aae9cfd7e326d8bf2b66bd9a64eaaa49c10017a7aca9ee4547ee1ebc1ab50e3f",
+      "input_dimensions": [
+        1985,
+        2608
+      ]
+    },
+    "5": {
+      "attempts": 1,
+      "attempt_records": [
+        {
+          "attempt_id": "bef2931b-7bf1-458e-a77a-9b2686111aeb",
+          "attempt_number": 1,
+          "purpose": "initial",
+          "state": "recorded",
+          "reserved_at": "2026-11-10T08:46:45.898284+00:00",
+          "prompt": "prompts/bef2931b-7bf1-458e-a77a-9b2686111aeb.md",
+          "prompt_sha256": "858343e37f141239a2b0cd7b618dd62f6564755cb3c3db0f136f56a23933eb58",
+          "prompt_source": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans\\generation-prompt.md",
+          "output": "output/page-0005-attempt-1.png",
+          "recorded_at": "2026-11-10T08:58:28.159590+00:00",
+          "output_sha256": "36403a4d25cdb0c6474fc48b31ad741811a417d721d14708fb0051fa704dbdb0",
+          "output_dimensions": [
+            864,
+            1152
+          ],
+          "generated_source": "C:\\Users\\lzu\\.cursor\\projects\\f-cursor-project-cursor-project-SQS-MACE\\assets\\page-0005-zh.jpg"
+        }
+      ],
+      "input": "input/page-0005.png",
+      "selected_attempt_id": "bef2931b-7bf1-458e-a77a-9b2686111aeb",
+      "selection_confirmed": true,
+      "source_page_size": [
+        595.2760009765625,
+        782.3619995117188
+      ],
+      "input_sha256": "d98c2bf1115ddd217a09242c06618714989341d77efadefc762fb9758a286a94",
+      "input_dimensions": [
+        1985,
+        2608
+      ]
+    },
+    "6": {
+      "attempts": 1,
+      "attempt_records": [
+        {
+          "attempt_id": "c37bba3d-cb95-4cfb-beff-aaf98521e583",
+          "attempt_number": 1,
+          "purpose": "initial",
+          "state": "recorded",
+          "reserved_at": "2026-11-10T08:46:46.216112+00:00",
+          "prompt": "prompts/c37bba3d-cb95-4cfb-beff-aaf98521e583.md",
+          "prompt_sha256": "858343e37f141239a2b0cd7b618dd62f6564755cb3c3db0f136f56a23933eb58",
+          "prompt_source": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans\\generation-prompt.md",
+          "output": "output/page-0006-attempt-1.png",
+          "recorded_at": "2026-11-10T08:58:28.484442+00:00",
+          "output_sha256": "bc9c8e04430a31097c9ea0d0ae0d04a71017c6a1929d821647bdc273ee588a44",
+          "output_dimensions": [
+            864,
+            1152
+          ],
+          "generated_source": "C:\\Users\\lzu\\.cursor\\projects\\f-cursor-project-cursor-project-SQS-MACE\\assets\\page-0006-zh.jpg"
+        }
+      ],
+      "input": "input/page-0006.png",
+      "selected_attempt_id": "c37bba3d-cb95-4cfb-beff-aaf98521e583",
+      "selection_confirmed": true,
+      "source_page_size": [
+        595.2760009765625,
+        782.3619995117188
+      ],
+      "input_sha256": "f71151c089556571eb079218491b22dbeff4c88f66b30117fa5adb3cba67866b",
+      "input_dimensions": [
+        1985,
+        2608
+      ]
+    },
+    "7": {
+      "attempts": 1,
+      "attempt_records": [
+        {
+          "attempt_id": "c2b3113c-201c-4191-bb0f-6cc76e2dec1f",
+          "attempt_number": 1,
+          "purpose": "initial",
+          "state": "recorded",
+          "reserved_at": "2026-11-10T08:46:46.540371+00:00",
+          "prompt": "prompts/c2b3113c-201c-4191-bb0f-6cc76e2dec1f.md",
+          "prompt_sha256": "858343e37f141239a2b0cd7b618dd62f6564755cb3c3db0f136f56a23933eb58",
+          "prompt_source": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans\\generation-prompt.md",
+          "output": "output/page-0007-attempt-1.png",
+          "recorded_at": "2026-11-10T08:58:28.814984+00:00",
+          "output_sha256": "0ed8ee8124f2ff2e169833803449494966ca23e0487928d889eba59a39fad717",
+          "output_dimensions": [
+            864,
+            1152
+          ],
+          "generated_source": "C:\\Users\\lzu\\.cursor\\projects\\f-cursor-project-cursor-project-SQS-MACE\\assets\\page-0007-zh.jpg"
+        }
+      ],
+      "input": "input/page-0007.png",
+      "selected_attempt_id": "c2b3113c-201c-4191-bb0f-6cc76e2dec1f",
+      "selection_confirmed": true,
+      "source_page_size": [
+        595.2760009765625,
+        782.3619995117188
+      ],
+      "input_sha256": "07c988577449066e1e6f74064937f6b358d8b503b57d3ba8e40e862002b8483a",
+      "input_dimensions": [
+        1985,
+        2608
+      ]
+    },
+    "8": {
+      "attempts": 1,
+      "attempt_records": [
+        {
+          "attempt_id": "8e20354b-e0f8-452b-8ccd-61497704d06b",
+          "attempt_number": 1,
+          "purpose": "initial",
+          "state": "recorded",
+          "reserved_at": "2026-11-10T08:46:46.934364+00:00",
+          "prompt": "prompts/8e20354b-e0f8-452b-8ccd-61497704d06b.md",
+          "prompt_sha256": "858343e37f141239a2b0cd7b618dd62f6564755cb3c3db0f136f56a23933eb58",
+          "prompt_source": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans\\generation-prompt.md",
+          "output": "output/page-0008-attempt-1.png",
+          "recorded_at": "2026-11-10T08:58:29.168128+00:00",
+          "output_sha256": "cb10bbf33a6ac5722badb1e82263b5c1d03ca03f2abbd8e1feff8295b6ec0690",
+          "output_dimensions": [
+            864,
+            1152
+          ],
+          "generated_source": "C:\\Users\\lzu\\.cursor\\projects\\f-cursor-project-cursor-project-SQS-MACE\\assets\\page-0008-zh.jpg"
+        }
+      ],
+      "input": "input/page-0008.png",
+      "selected_attempt_id": "8e20354b-e0f8-452b-8ccd-61497704d06b",
+      "selection_confirmed": true,
+      "source_page_size": [
+        595.2760009765625,
+        782.3619995117188
+      ],
+      "input_sha256": "87647f891b7988b8113787b2c57dd0d05598940f90428555722d5f45337d2164",
+      "input_dimensions": [
+        1985,
+        2608
+      ]
+    },
+    "9": {
+      "attempts": 1,
+      "attempt_records": [
+        {
+          "attempt_id": "1d80202b-b4af-4e1f-9b13-d1c0750745c9",
+          "attempt_number": 1,
+          "purpose": "initial",
+          "state": "recorded",
+          "reserved_at": "2026-11-10T08:46:47.264272+00:00",
+          "prompt": "prompts/1d80202b-b4af-4e1f-9b13-d1c0750745c9.md",
+          "prompt_sha256": "858343e37f141239a2b0cd7b618dd62f6564755cb3c3db0f136f56a23933eb58",
+          "prompt_source": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans\\generation-prompt.md",
+          "output": "output/page-0009-attempt-1.png",
+          "recorded_at": "2026-11-10T08:58:29.507887+00:00",
+          "output_sha256": "e2476e952dc738c561307f097f6c0d450b7ce593b9bf65a96403c481cdd14de6",
+          "output_dimensions": [
+            864,
+            1152
+          ],
+          "generated_source": "C:\\Users\\lzu\\.cursor\\projects\\f-cursor-project-cursor-project-SQS-MACE\\assets\\page-0009-zh.jpg"
+        }
+      ],
+      "input": "input/page-0009.png",
+      "selected_attempt_id": "1d80202b-b4af-4e1f-9b13-d1c0750745c9",
+      "selection_confirmed": true,
+      "source_page_size": [
+        595.2760009765625,
+        782.3619995117188
+      ],
+      "input_sha256": "aaf67648a7e7a3f2643d230004728c0c61aee296b0bf424c0109c1b9dc1f992b",
+      "input_dimensions": [
+        1985,
+        2608
+      ]
+    },
+    "10": {
+      "attempts": 1,
+      "attempt_records": [
+        {
+          "attempt_id": "2d96f9b7-0504-4d44-b82d-2dad06bc9045",
+          "attempt_number": 1,
+          "purpose": "initial",
+          "state": "recorded",
+          "reserved_at": "2026-11-10T08:46:47.604763+00:00",
+          "prompt": "prompts/2d96f9b7-0504-4d44-b82d-2dad06bc9045.md",
+          "prompt_sha256": "858343e37f141239a2b0cd7b618dd62f6564755cb3c3db0f136f56a23933eb58",
+          "prompt_source": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans\\generation-prompt.md",
+          "output": "output/page-0010-attempt-1.png",
+          "recorded_at": "2026-11-10T08:58:29.849959+00:00",
+          "output_sha256": "631783a4ca116b33ad1034024bcf82f394bfdfb76f0c8d4bf49053dbc4cf5194",
+          "output_dimensions": [
+            864,
+            1152
+          ],
+          "generated_source": "C:\\Users\\lzu\\.cursor\\projects\\f-cursor-project-cursor-project-SQS-MACE\\assets\\page-0010-zh.jpg"
+        }
+      ],
+      "input": "input/page-0010.png",
+      "selected_attempt_id": "2d96f9b7-0504-4d44-b82d-2dad06bc9045",
+      "selection_confirmed": true,
+      "source_page_size": [
+        595.2760009765625,
+        782.3619995117188
+      ],
+      "input_sha256": "847b91fa4209dc31aafd40e8739dceb53b93e3931a3a085c3c2186d2f2b7e6d8",
+      "input_dimensions": [
+        1985,
+        2608
+      ]
+    },
+    "11": {
+      "attempts": 1,
+      "attempt_records": [
+        {
+          "attempt_id": "030947d1-72bd-4cf6-bdd3-4a9799e7d474",
+          "attempt_number": 1,
+          "purpose": "initial",
+          "state": "recorded",
+          "reserved_at": "2026-11-10T08:58:49.867760+00:00",
+          "prompt": "prompts/030947d1-72bd-4cf6-bdd3-4a9799e7d474.md",
+          "prompt_sha256": "858343e37f141239a2b0cd7b618dd62f6564755cb3c3db0f136f56a23933eb58",
+          "prompt_source": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans\\generation-prompt.md",
+          "output": "output/page-0011-attempt-1.png",
+          "recorded_at": "2026-11-10T09:07:46.176055+00:00",
+          "output_sha256": "3f0496f64f6622d1cfd85ebaa6df1a54cc9292fd96376a5ec309b67234fdaa93",
+          "output_dimensions": [
+            864,
+            1152
+          ],
+          "generated_source": "C:\\Users\\lzu\\.cursor\\projects\\f-cursor-project-cursor-project-SQS-MACE\\assets\\page-0011-zh.jpg"
+        }
+      ],
+      "input": "input/page-0011.png",
+      "selected_attempt_id": "030947d1-72bd-4cf6-bdd3-4a9799e7d474",
+      "selection_confirmed": true,
+      "source_page_size": [
+        595.2760009765625,
+        782.3619995117188
+      ],
+      "input_sha256": "330062d329012640801aa51b869ebe505c0fb30098e537cda4abbcd4c34a90ec",
+      "input_dimensions": [
+        1985,
+        2608
+      ]
+    },
+    "12": {
+      "attempts": 1,
+      "attempt_records": [
+        {
+          "attempt_id": "978f73e8-3d1c-410d-9527-1591bef27d82",
+          "attempt_number": 1,
+          "purpose": "initial",
+          "state": "recorded",
+          "reserved_at": "2026-11-10T08:58:50.113228+00:00",
+          "prompt": "prompts/978f73e8-3d1c-410d-9527-1591bef27d82.md",
+          "prompt_sha256": "858343e37f141239a2b0cd7b618dd62f6564755cb3c3db0f136f56a23933eb58",
+          "prompt_source": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans\\generation-prompt.md",
+          "output": "output/page-0012-attempt-1.png",
+          "recorded_at": "2026-11-10T09:07:46.691356+00:00",
+          "output_sha256": "4daa23a7aacb1521fa31bfd9ddc7d2852a2891e6bd343a634cd8f6bd3c53d152",
+          "output_dimensions": [
+            864,
+            1152
+          ],
+          "generated_source": "C:\\Users\\lzu\\.cursor\\projects\\f-cursor-project-cursor-project-SQS-MACE\\assets\\page-0012-zh.jpg"
+        }
+      ],
+      "input": "input/page-0012.png",
+      "selected_attempt_id": "978f73e8-3d1c-410d-9527-1591bef27d82",
+      "selection_confirmed": true,
+      "source_page_size": [
+        595.2760009765625,
+        782.3619995117188
+      ],
+      "input_sha256": "ede6e3248faa3fe861fe89567a0feabf60a4c065309cf6de91d439fde3f2f873",
+      "input_dimensions": [
+        1985,
+        2608
+      ]
+    },
+    "13": {
+      "attempts": 1,
+      "attempt_records": [
+        {
+          "attempt_id": "b59e25b4-b875-4e06-8c9e-4269508816eb",
+          "attempt_number": 1,
+          "purpose": "initial",
+          "state": "recorded",
+          "reserved_at": "2026-11-10T08:58:50.368511+00:00",
+          "prompt": "prompts/b59e25b4-b875-4e06-8c9e-4269508816eb.md",
+          "prompt_sha256": "858343e37f141239a2b0cd7b618dd62f6564755cb3c3db0f136f56a23933eb58",
+          "prompt_source": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans\\generation-prompt.md",
+          "output": "output/page-0013-attempt-1.png",
+          "recorded_at": "2026-11-10T09:07:47.204039+00:00",
+          "output_sha256": "16a1fb333aedf209dc7134948e7e37fcc964a3ae5f59e2e9bbf058c6e2360140",
+          "output_dimensions": [
+            864,
+            1152
+          ],
+          "generated_source": "C:\\Users\\lzu\\.cursor\\projects\\f-cursor-project-cursor-project-SQS-MACE\\assets\\page-0013-zh.jpg"
+        }
+      ],
+      "input": "input/page-0013.png",
+      "selected_attempt_id": "b59e25b4-b875-4e06-8c9e-4269508816eb",
+      "selection_confirmed": true,
+      "source_page_size": [
+        595.2760009765625,
+        782.3619995117188
+      ],
+      "input_sha256": "8fa91fd4924d4b9dac104a42350b687f0892a3f61048532c4270a9546e5e964f",
+      "input_dimensions": [
+        1985,
+        2608
+      ]
+    },
+    "14": {
+      "attempts": 1,
+      "attempt_records": [
+        {
+          "attempt_id": "26b47412-9bde-4b47-b692-49713ed4da92",
+          "attempt_number": 1,
+          "purpose": "initial",
+          "state": "recorded",
+          "reserved_at": "2026-11-10T08:58:50.625444+00:00",
+          "prompt": "prompts/26b47412-9bde-4b47-b692-49713ed4da92.md",
+          "prompt_sha256": "858343e37f141239a2b0cd7b618dd62f6564755cb3c3db0f136f56a23933eb58",
+          "prompt_source": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans\\generation-prompt.md",
+          "output": "output/page-0014-attempt-1.png",
+          "recorded_at": "2026-11-10T09:07:47.743557+00:00",
+          "output_sha256": "f1a5daff6b7bc015e5414e00f6a2cb9eb99b9b93da8e42c2b15273cf79da8c05",
+          "output_dimensions": [
+            864,
+            1152
+          ],
+          "generated_source": "C:\\Users\\lzu\\.cursor\\projects\\f-cursor-project-cursor-project-SQS-MACE\\assets\\page-0014-zh.jpg"
+        }
+      ],
+      "input": "input/page-0014.png",
+      "selected_attempt_id": "26b47412-9bde-4b47-b692-49713ed4da92",
+      "selection_confirmed": true,
+      "source_page_size": [
+        595.2760009765625,
+        782.3619995117188
+      ],
+      "input_sha256": "56abeb270493de4d715887d0ebcd204f96e1ea7bc3b9a9d0eba03c8cd853a80d",
+      "input_dimensions": [
+        1985,
+        2608
+      ]
+    },
+    "15": {
+      "attempts": 1,
+      "attempt_records": [
+        {
+          "attempt_id": "868fad2a-d947-428b-9431-62e052b2826b",
+          "attempt_number": 1,
+          "purpose": "initial",
+          "state": "recorded",
+          "reserved_at": "2026-11-10T08:58:50.872878+00:00",
+          "prompt": "prompts/868fad2a-d947-428b-9431-62e052b2826b.md",
+          "prompt_sha256": "858343e37f141239a2b0cd7b618dd62f6564755cb3c3db0f136f56a23933eb58",
+          "prompt_source": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans\\generation-prompt.md",
+          "output": "output/page-0015-attempt-1.png",
+          "recorded_at": "2026-11-10T09:07:48.238700+00:00",
+          "output_sha256": "d05f29ed60f91302c1a729e60969094abd472c6b5240283abf2d991543dd899b",
+          "output_dimensions": [
+            864,
+            1152
+          ],
+          "generated_source": "C:\\Users\\lzu\\.cursor\\projects\\f-cursor-project-cursor-project-SQS-MACE\\assets\\page-0015-zh.jpg"
+        }
+      ],
+      "input": "input/page-0015.png",
+      "selected_attempt_id": "868fad2a-d947-428b-9431-62e052b2826b",
+      "selection_confirmed": true,
+      "source_page_size": [
+        595.2760009765625,
+        782.3619995117188
+      ],
+      "input_sha256": "80806eb5b0cc686a182176be5bfd4c5ce7d14fc4afab1080094265b9cc83e2de",
+      "input_dimensions": [
+        1985,
+        2608
+      ]
+    }
+  },
+  "assemblies": [
+    {
+      "kind": "assembly",
+      "path": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\Anam_2026_AdvancedScience_Record-Low-LTC_zh_partial.pdf",
+      "created_at": "2026-11-10T09:09:43.610376+00:00",
+      "page_count": 14,
+      "mapping": [
+        {
+          "pdf_page": 1,
+          "source_page": 1,
+          "attempt_id": "70559ba3-8282-4745-9df7-4159e9838667",
+          "image_sha256": "63c3d46308316b5b8676328948d1a150861bca2f975d7e8ac09b19467ec13ee3"
+        },
+        {
+          "pdf_page": 2,
+          "source_page": 2,
+          "attempt_id": "09065b61-e386-4f1e-a91b-c1265b619245",
+          "image_sha256": "96cb1c265e29f29e78099fd1f3c0e42673cccda24977b750d4a253d0c1f668a4"
+        },
+        {
+          "pdf_page": 3,
+          "source_page": 4,
+          "attempt_id": "a20455e8-3c23-4f15-95a7-c7fb1a528cc3",
+          "image_sha256": "be1ea8608329a22d6f786466dabbc697b455bb59893ac09fcd594adbd1667245"
+        },
+        {
+          "pdf_page": 4,
+          "source_page": 5,
+          "attempt_id": "bef2931b-7bf1-458e-a77a-9b2686111aeb",
+          "image_sha256": "36403a4d25cdb0c6474fc48b31ad741811a417d721d14708fb0051fa704dbdb0"
+        },
+        {
+          "pdf_page": 5,
+          "source_page": 6,
+          "attempt_id": "c37bba3d-cb95-4cfb-beff-aaf98521e583",
+          "image_sha256": "bc9c8e04430a31097c9ea0d0ae0d04a71017c6a1929d821647bdc273ee588a44"
+        },
+        {
+          "pdf_page": 6,
+          "source_page": 7,
+          "attempt_id": "c2b3113c-201c-4191-bb0f-6cc76e2dec1f",
+          "image_sha256": "0ed8ee8124f2ff2e169833803449494966ca23e0487928d889eba59a39fad717"
+        },
+        {
+          "pdf_page": 7,
+          "source_page": 8,
+          "attempt_id": "8e20354b-e0f8-452b-8ccd-61497704d06b",
+          "image_sha256": "cb10bbf33a6ac5722badb1e82263b5c1d03ca03f2abbd8e1feff8295b6ec0690"
+        },
+        {
+          "pdf_page": 8,
+          "source_page": 9,
+          "attempt_id": "1d80202b-b4af-4e1f-9b13-d1c0750745c9",
+          "image_sha256": "e2476e952dc738c561307f097f6c0d450b7ce593b9bf65a96403c481cdd14de6"
+        },
+        {
+          "pdf_page": 9,
+          "source_page": 10,
+          "attempt_id": "2d96f9b7-0504-4d44-b82d-2dad06bc9045",
+          "image_sha256": "631783a4ca116b33ad1034024bcf82f394bfdfb76f0c8d4bf49053dbc4cf5194"
+        },
+        {
+          "pdf_page": 10,
+          "source_page": 11,
+          "attempt_id": "030947d1-72bd-4cf6-bdd3-4a9799e7d474",
+          "image_sha256": "3f0496f64f6622d1cfd85ebaa6df1a54cc9292fd96376a5ec309b67234fdaa93"
+        },
+        {
+          "pdf_page": 11,
+          "source_page": 12,
+          "attempt_id": "978f73e8-3d1c-410d-9527-1591bef27d82",
+          "image_sha256": "4daa23a7aacb1521fa31bfd9ddc7d2852a2891e6bd343a634cd8f6bd3c53d152"
+        },
+        {
+          "pdf_page": 12,
+          "source_page": 13,
+          "attempt_id": "b59e25b4-b875-4e06-8c9e-4269508816eb",
+          "image_sha256": "16a1fb333aedf209dc7134948e7e37fcc964a3ae5f59e2e9bbf058c6e2360140"
+        },
+        {
+          "pdf_page": 13,
+          "source_page": 14,
+          "attempt_id": "26b47412-9bde-4b47-b692-49713ed4da92",
+          "image_sha256": "f1a5daff6b7bc015e5414e00f6a2cb9eb99b9b93da8e42c2b15273cf79da8c05"
+        },
+        {
+          "pdf_page": 14,
+          "source_page": 15,
+          "attempt_id": "868fad2a-d947-428b-9431-62e052b2826b",
+          "image_sha256": "d05f29ed60f91302c1a729e60969094abd472c6b5240283abf2d991543dd899b"
+        }
+      ],
+      "missing_pages": [
+        3
+      ],
+      "overlay_work_dirs": [],
+      "page_sources": [
+        {
+          "source_page": 1,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "70559ba3-8282-4745-9df7-4159e9838667",
+          "image_sha256": "63c3d46308316b5b8676328948d1a150861bca2f975d7e8ac09b19467ec13ee3",
+          "output": "output/page-0001-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 2,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "09065b61-e386-4f1e-a91b-c1265b619245",
+          "image_sha256": "96cb1c265e29f29e78099fd1f3c0e42673cccda24977b750d4a253d0c1f668a4",
+          "output": "output/page-0002-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 3,
+          "work_dir": null,
+          "task_id": null,
+          "attempt_id": null,
+          "image_sha256": null,
+          "review": null,
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "update_note": "本页未取得可用生成图。"
+        },
+        {
+          "source_page": 4,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "a20455e8-3c23-4f15-95a7-c7fb1a528cc3",
+          "image_sha256": "be1ea8608329a22d6f786466dabbc697b455bb59893ac09fcd594adbd1667245",
+          "output": "output/page-0004-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 5,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "bef2931b-7bf1-458e-a77a-9b2686111aeb",
+          "image_sha256": "36403a4d25cdb0c6474fc48b31ad741811a417d721d14708fb0051fa704dbdb0",
+          "output": "output/page-0005-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 6,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "c37bba3d-cb95-4cfb-beff-aaf98521e583",
+          "image_sha256": "bc9c8e04430a31097c9ea0d0ae0d04a71017c6a1929d821647bdc273ee588a44",
+          "output": "output/page-0006-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 7,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "c2b3113c-201c-4191-bb0f-6cc76e2dec1f",
+          "image_sha256": "0ed8ee8124f2ff2e169833803449494966ca23e0487928d889eba59a39fad717",
+          "output": "output/page-0007-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 8,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "8e20354b-e0f8-452b-8ccd-61497704d06b",
+          "image_sha256": "cb10bbf33a6ac5722badb1e82263b5c1d03ca03f2abbd8e1feff8295b6ec0690",
+          "output": "output/page-0008-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 9,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "1d80202b-b4af-4e1f-9b13-d1c0750745c9",
+          "image_sha256": "e2476e952dc738c561307f097f6c0d450b7ce593b9bf65a96403c481cdd14de6",
+          "output": "output/page-0009-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 10,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "2d96f9b7-0504-4d44-b82d-2dad06bc9045",
+          "image_sha256": "631783a4ca116b33ad1034024bcf82f394bfdfb76f0c8d4bf49053dbc4cf5194",
+          "output": "output/page-0010-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 11,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "030947d1-72bd-4cf6-bdd3-4a9799e7d474",
+          "image_sha256": "3f0496f64f6622d1cfd85ebaa6df1a54cc9292fd96376a5ec309b67234fdaa93",
+          "output": "output/page-0011-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 12,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "978f73e8-3d1c-410d-9527-1591bef27d82",
+          "image_sha256": "4daa23a7aacb1521fa31bfd9ddc7d2852a2891e6bd343a634cd8f6bd3c53d152",
+          "output": "output/page-0012-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 13,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "b59e25b4-b875-4e06-8c9e-4269508816eb",
+          "image_sha256": "16a1fb333aedf209dc7134948e7e37fcc964a3ae5f59e2e9bbf058c6e2360140",
+          "output": "output/page-0013-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 14,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "26b47412-9bde-4b47-b692-49713ed4da92",
+          "image_sha256": "f1a5daff6b7bc015e5414e00f6a2cb9eb99b9b93da8e42c2b15273cf79da8c05",
+          "output": "output/page-0014-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 15,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "868fad2a-d947-428b-9431-62e052b2826b",
+          "image_sha256": "d05f29ed60f91302c1a729e60969094abd472c6b5240283abf2d991543dd899b",
+          "output": "output/page-0015-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        }
+      ],
+      "sha256": "c21c79162580bfc254980b42d50a54b579a108ec216c4ac2e44a77955c26db5a"
+    },
+    {
+      "kind": "assembly",
+      "path": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\Anam_2026_AdvancedScience_Record-Low-LTC_zh.pdf",
+      "created_at": "2026-11-10T09:21:32.121215+00:00",
+      "page_count": 15,
+      "mapping": [
+        {
+          "pdf_page": 1,
+          "source_page": 1,
+          "attempt_id": "70559ba3-8282-4745-9df7-4159e9838667",
+          "image_sha256": "63c3d46308316b5b8676328948d1a150861bca2f975d7e8ac09b19467ec13ee3"
+        },
+        {
+          "pdf_page": 2,
+          "source_page": 2,
+          "attempt_id": "09065b61-e386-4f1e-a91b-c1265b619245",
+          "image_sha256": "96cb1c265e29f29e78099fd1f3c0e42673cccda24977b750d4a253d0c1f668a4"
+        },
+        {
+          "pdf_page": 3,
+          "source_page": 3,
+          "attempt_id": "5319c599-272f-4f61-969e-1e341ac232db",
+          "image_sha256": "f2666ef568cd1bf64f329710a40dcb1e920ab86c1eeee25d8a2646e88f09c696"
+        },
+        {
+          "pdf_page": 4,
+          "source_page": 4,
+          "attempt_id": "a20455e8-3c23-4f15-95a7-c7fb1a528cc3",
+          "image_sha256": "be1ea8608329a22d6f786466dabbc697b455bb59893ac09fcd594adbd1667245"
+        },
+        {
+          "pdf_page": 5,
+          "source_page": 5,
+          "attempt_id": "bef2931b-7bf1-458e-a77a-9b2686111aeb",
+          "image_sha256": "36403a4d25cdb0c6474fc48b31ad741811a417d721d14708fb0051fa704dbdb0"
+        },
+        {
+          "pdf_page": 6,
+          "source_page": 6,
+          "attempt_id": "c37bba3d-cb95-4cfb-beff-aaf98521e583",
+          "image_sha256": "bc9c8e04430a31097c9ea0d0ae0d04a71017c6a1929d821647bdc273ee588a44"
+        },
+        {
+          "pdf_page": 7,
+          "source_page": 7,
+          "attempt_id": "c2b3113c-201c-4191-bb0f-6cc76e2dec1f",
+          "image_sha256": "0ed8ee8124f2ff2e169833803449494966ca23e0487928d889eba59a39fad717"
+        },
+        {
+          "pdf_page": 8,
+          "source_page": 8,
+          "attempt_id": "8e20354b-e0f8-452b-8ccd-61497704d06b",
+          "image_sha256": "cb10bbf33a6ac5722badb1e82263b5c1d03ca03f2abbd8e1feff8295b6ec0690"
+        },
+        {
+          "pdf_page": 9,
+          "source_page": 9,
+          "attempt_id": "1d80202b-b4af-4e1f-9b13-d1c0750745c9",
+          "image_sha256": "e2476e952dc738c561307f097f6c0d450b7ce593b9bf65a96403c481cdd14de6"
+        },
+        {
+          "pdf_page": 10,
+          "source_page": 10,
+          "attempt_id": "2d96f9b7-0504-4d44-b82d-2dad06bc9045",
+          "image_sha256": "631783a4ca116b33ad1034024bcf82f394bfdfb76f0c8d4bf49053dbc4cf5194"
+        },
+        {
+          "pdf_page": 11,
+          "source_page": 11,
+          "attempt_id": "030947d1-72bd-4cf6-bdd3-4a9799e7d474",
+          "image_sha256": "3f0496f64f6622d1cfd85ebaa6df1a54cc9292fd96376a5ec309b67234fdaa93"
+        },
+        {
+          "pdf_page": 12,
+          "source_page": 12,
+          "attempt_id": "978f73e8-3d1c-410d-9527-1591bef27d82",
+          "image_sha256": "4daa23a7aacb1521fa31bfd9ddc7d2852a2891e6bd343a634cd8f6bd3c53d152"
+        },
+        {
+          "pdf_page": 13,
+          "source_page": 13,
+          "attempt_id": "b59e25b4-b875-4e06-8c9e-4269508816eb",
+          "image_sha256": "16a1fb333aedf209dc7134948e7e37fcc964a3ae5f59e2e9bbf058c6e2360140"
+        },
+        {
+          "pdf_page": 14,
+          "source_page": 14,
+          "attempt_id": "26b47412-9bde-4b47-b692-49713ed4da92",
+          "image_sha256": "f1a5daff6b7bc015e5414e00f6a2cb9eb99b9b93da8e42c2b15273cf79da8c05"
+        },
+        {
+          "pdf_page": 15,
+          "source_page": 15,
+          "attempt_id": "868fad2a-d947-428b-9431-62e052b2826b",
+          "image_sha256": "d05f29ed60f91302c1a729e60969094abd472c6b5240283abf2d991543dd899b"
+        }
+      ],
+      "missing_pages": [],
+      "overlay_work_dirs": [
+        "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans-page3"
+      ],
+      "page_sources": [
+        {
+          "source_page": 1,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "70559ba3-8282-4745-9df7-4159e9838667",
+          "image_sha256": "63c3d46308316b5b8676328948d1a150861bca2f975d7e8ac09b19467ec13ee3",
+          "output": "output/page-0001-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 2,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "09065b61-e386-4f1e-a91b-c1265b619245",
+          "image_sha256": "96cb1c265e29f29e78099fd1f3c0e42673cccda24977b750d4a253d0c1f668a4",
+          "output": "output/page-0002-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 3,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans-page3",
+          "task_id": "ed5fc975-f7ff-45fb-953b-4aa9fdf2fde3",
+          "attempt_id": "5319c599-272f-4f61-969e-1e341ac232db",
+          "image_sha256": "f2666ef568cd1bf64f329710a40dcb1e920ab86c1eeee25d8a2646e88f09c696",
+          "output": "output/page-0003-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 4,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "a20455e8-3c23-4f15-95a7-c7fb1a528cc3",
+          "image_sha256": "be1ea8608329a22d6f786466dabbc697b455bb59893ac09fcd594adbd1667245",
+          "output": "output/page-0004-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 5,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "bef2931b-7bf1-458e-a77a-9b2686111aeb",
+          "image_sha256": "36403a4d25cdb0c6474fc48b31ad741811a417d721d14708fb0051fa704dbdb0",
+          "output": "output/page-0005-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 6,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "c37bba3d-cb95-4cfb-beff-aaf98521e583",
+          "image_sha256": "bc9c8e04430a31097c9ea0d0ae0d04a71017c6a1929d821647bdc273ee588a44",
+          "output": "output/page-0006-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 7,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "c2b3113c-201c-4191-bb0f-6cc76e2dec1f",
+          "image_sha256": "0ed8ee8124f2ff2e169833803449494966ca23e0487928d889eba59a39fad717",
+          "output": "output/page-0007-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 8,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "8e20354b-e0f8-452b-8ccd-61497704d06b",
+          "image_sha256": "cb10bbf33a6ac5722badb1e82263b5c1d03ca03f2abbd8e1feff8295b6ec0690",
+          "output": "output/page-0008-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 9,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "1d80202b-b4af-4e1f-9b13-d1c0750745c9",
+          "image_sha256": "e2476e952dc738c561307f097f6c0d450b7ce593b9bf65a96403c481cdd14de6",
+          "output": "output/page-0009-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 10,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "2d96f9b7-0504-4d44-b82d-2dad06bc9045",
+          "image_sha256": "631783a4ca116b33ad1034024bcf82f394bfdfb76f0c8d4bf49053dbc4cf5194",
+          "output": "output/page-0010-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 11,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "030947d1-72bd-4cf6-bdd3-4a9799e7d474",
+          "image_sha256": "3f0496f64f6622d1cfd85ebaa6df1a54cc9292fd96376a5ec309b67234fdaa93",
+          "output": "output/page-0011-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 12,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "978f73e8-3d1c-410d-9527-1591bef27d82",
+          "image_sha256": "4daa23a7aacb1521fa31bfd9ddc7d2852a2891e6bd343a634cd8f6bd3c53d152",
+          "output": "output/page-0012-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 13,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "b59e25b4-b875-4e06-8c9e-4269508816eb",
+          "image_sha256": "16a1fb333aedf209dc7134948e7e37fcc964a3ae5f59e2e9bbf058c6e2360140",
+          "output": "output/page-0013-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 14,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "26b47412-9bde-4b47-b692-49713ed4da92",
+          "image_sha256": "f1a5daff6b7bc015e5414e00f6a2cb9eb99b9b93da8e42c2b15273cf79da8c05",
+          "output": "output/page-0014-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        },
+        {
+          "source_page": 15,
+          "work_dir": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans",
+          "task_id": "adcb3292-1ea0-4c8b-af0f-569a24e9d978",
+          "attempt_id": "868fad2a-d947-428b-9431-62e052b2826b",
+          "image_sha256": "d05f29ed60f91302c1a729e60969094abd472c6b5240283abf2d991543dd899b",
+          "output": "output/page-0015-attempt-1.png",
+          "dimensions": [
+            864,
+            1152
+          ],
+          "page_size": [
+            595.2760009765625,
+            782.3619995117188
+          ],
+          "review": null,
+          "update_note": ""
+        }
+      ],
+      "sha256": "da292f56497217bbbb7219bbaa8379ff11bc0297c9a9387c2f607ea2bf746dd8"
+    }
+  ],
+  "policy": {
+    "max_in_flight": 10,
+    "max_attempts_per_page": 1
+  },
+  "legacy_review_exempt": false,
+  "updated_at": "2026-11-10T09:21:33.712111+00:00",
+  "pending_assemblies": {}
+}

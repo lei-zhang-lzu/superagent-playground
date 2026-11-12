@@ -1,0 +1,34 @@
+{
+  "basin": "ZrHfCe+RE",
+  "n": [
+    5
+  ],
+  "cn": 8,
+  "n_formulas": 45,
+  "counts_by_n": {
+    "5": 45
+  },
+  "n_experimental": 6,
+  "n_single_phase": 4,
+  "rank_col": "radius_SD_A",
+  "n_pass_gate": 32,
+  "n_pass_pitike": 36,
+  "n_pass_radius_sd": 36,
+  "pitike_mu_hi_meV": 416.7849898848146,
+  "pitike_sigma_hi_meV": 166.96611475433187,
+  "radius_sd_floor_A": 0.08751971206533987,
+  "top_formula": "(ZrHfCeYYb)O2-d",
+  "top_radius_SD_A": 0.08751971206533987,
+  "note": "Basin is defined by experiments (Zr+Hf+Ce, RE extras). No Score0. Search space is XRD ZrHfCe+RE; not a gate layer. Gate is no rutile, SD floor, and Pitike mu-sigma when pair_dH.json exists. VEC is diagnostic only. Rank is radius_SD_A ascending after the gate (cubic fluorite window). sqs_queue.csv is the default input for he_ceramic_order_unmix.py (and the older fluorite_sqs / compete_sqs diagnostics).",
+  "sqs_queue": [
+    "Zr-Hf-Ce-Y-Yb",
+    "Zr-Hf-Ce-Ho-Tm",
+    "Zr-Hf-Ce-Dy-Yb",
+    "Zr-Hf-Ce-Ho-Er",
+    "Zr-Hf-Ce-Dy-Tm",
+    "Zr-Hf-Ce-Dy-Er",
+    "Zr-Hf-Ce-Y-Sm",
+    "Zr-Hf-Ce-Y-Dy",
+    "Zr-Hf-Ce-Y-Er"
+  ]
+}

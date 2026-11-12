@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_HfO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.14649772
+_cell_length_b   5.20049563
+_cell_length_c   5.32798475
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   99.53766587
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HfO2
+_chemical_formula_sum   'Hf4 O8'
+_cell_volume   140.62881373
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hf  Hf0  1  0.27535852  0.45834816  0.70773933  1
+  Hf  Hf1  1  0.72464148  0.95834816  0.79226067  1
+  Hf  Hf2  1  0.72464148  0.54165184  0.29226067  1
+  Hf  Hf3  1  0.27535852  0.04165184  0.20773933  1
+  O  O4  1  0.44905859  0.74261290  0.97868995  1
+  O  O5  1  0.55094141  0.24261290  0.52131005  1
+  O  O6  1  0.55094141  0.25738710  0.02131005  1
+  O  O7  1  0.44905859  0.75738710  0.47868995  1
+  O  O8  1  0.06914065  0.33123081  0.34710404  1
+  O  O9  1  0.93085935  0.83123081  0.15289596  1
+  O  O10  1  0.93085935  0.66876919  0.65289596  1
+  O  O11  1  0.06914065  0.16876919  0.84710404  1

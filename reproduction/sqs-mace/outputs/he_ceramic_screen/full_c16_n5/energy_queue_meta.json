@@ -1,0 +1,11 @@
+{
+  "ranked": "F:\\cursor_project\\cursor_project\\SQS_MACE\\outputs\\he_ceramic_screen\\full_c16_n5\\ranked_n5_cn8.csv",
+  "n_missing_energy": 1224,
+  "n_skip_nf0": 252,
+  "n_by_n_F": {
+    "1": 630,
+    "2": 329,
+    "3": 13
+  },
+  "note": "GPU fills n_F>=1 at charge-compensating delta. n_F=0 cannot decorate pyrochlore-like / delta-like."
+}

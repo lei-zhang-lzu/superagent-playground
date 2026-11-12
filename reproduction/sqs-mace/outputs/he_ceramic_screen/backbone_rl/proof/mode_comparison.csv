@@ -1,0 +1,7 @@
+mode,greedy,greedy_n_F,greedy_is_backbone,backbone_beats_RE_only,P_n_F_eq_3,P_RE_only,top1,top1_family,exp_best_rank,exp_worst_rank
+full,Zr → Hf → Ce → Tm → Yb → Lu → STOP,3,True,True,0.9955,0.0,(ZrHfCeTmYbLu)O2-d,ZrHfCe+RE,6,114
+score0,Y → Ho → Er → Tm → STOP,0,False,False,0.017,0.409,(YHoErTm)O2-d,RE_only,2400,3446
+no_nF,Y → Ho → Er → Tm → Lu → STOP,0,False,False,0.041,0.2395,(YHoErTmLu)O2-d,RE_only,1681,3079
+tm_oxide,Zr → Hf → Y → Lu → STOP,2,False,False,0.0565,0.139,(ZrHfYLu)O2-d,partial_fluorite_2,408,1368
+tm_only,Zr → Hf → Yb → Lu → STOP,2,False,True,0.0895,0.094,(ZrHfYbLu)O2-d,partial_fluorite_2,86,496
+seq_only,Zr → Hf → Ce → Tm → Yb → Lu → STOP,3,True,False,0.8465,0.0,(YHoErTmLu)O2-d,RE_only,1681,3079

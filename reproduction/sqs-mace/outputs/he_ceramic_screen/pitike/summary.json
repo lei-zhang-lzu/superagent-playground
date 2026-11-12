@@ -1,0 +1,30 @@
+{
+  "delta_O": 0.0,
+  "mu_O_eV": -4.690849436463921,
+  "mu_O_source": "0.5 E(O2) MACE 0K",
+  "key": "dH_mix_meV_per_cation",
+  "pool": [
+    "Zr",
+    "Hf",
+    "Ce",
+    "Y",
+    "La",
+    "Sm",
+    "Gd",
+    "Dy",
+    "Ho",
+    "Er",
+    "Tm",
+    "Yb",
+    "Lu",
+    "Nb"
+  ],
+  "relaxed": true,
+  "gate_T_K": 1273.15,
+  "gate_mu_hi_meV": 109.71157842699908,
+  "diagnostic_xrd_mu_hi_meV": 58.39648652517583,
+  "diagnostic_xrd_sigma_hi_meV": 80.59154835304048,
+  "box_mu_hi_meV": 109.71157842699908,
+  "box_sigma_hi_meV": null,
+  "note": "dH_mix = Phi(binary fluorite) - 0.5 Phi(i fluorite) - 0.5 Phi(j fluorite). Screen gate uses mu_mix <= k_B T (default 1000 C hold, empirical mu_mix <= kT), not XRD singles. dH_pair includes GS to fluorite transformation and is diagnostic."
+}

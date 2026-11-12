@@ -1,0 +1,54 @@
+{
+  "n_mace_labels": 13,
+  "n_train": 10,
+  "n_holdout": 3,
+  "features": [
+    "n",
+    "n_F",
+    "n_rutile",
+    "has_Y",
+    "has_Yb",
+    "delta_r_pct",
+    "S_Tm",
+    "S_oxide",
+    "Score0",
+    "VEC"
+  ],
+  "ridge_alpha": 8.0,
+  "train_mae_meV_atom": 32.63451193171407,
+  "train_loo_mae_meV_atom": 53.39883996118103,
+  "holdout_mae_meV_atom": 24.01105807892915,
+  "holdout_spearman": -0.5,
+  "yb_endmember_delta_eV_per_cation": 6.405876540027123,
+  "yb_endmember_source": "mp_api",
+  "yb_bias_ok": false,
+  "holdout_ok": true,
+  "allow_differentiable_policy": false,
+  "differentiable_policy_trained": false,
+  "gate_note": "Differentiable policy is gated. It is NOT trained unless Yb bias |\u0394\u03b5|\u22641.5 eV/cation and holdout MAE\u226480.0 meV/atom.",
+  "mdp": {
+    "reward": "-E_mix_hat / 100",
+    "n_F_in_reward": false,
+    "w_seq": 0.0,
+    "greedy_path": [
+      "Zr",
+      "Hf",
+      "Ce",
+      "La",
+      "Yb",
+      "W",
+      "STOP"
+    ],
+    "greedy_n_F": 3,
+    "P_n_F_eq_3": 0.8184,
+    "P_RE_only": 0.0,
+    "P_NbMoW": 0.996
+  },
+  "family_mean_E_mix_hat": {
+    "ZrHfCe+RE": 73.28923905738759,
+    "contains_NbMoW": 126.50304965230382,
+    "partial_fluorite_2": 128.69115595192622,
+    "partial_fluorite_1": 200.77034464624086,
+    "RE_only": 292.46046171969584
+  }
+}

@@ -1,0 +1,26 @@
+
+has been applied to carbides, carbonitrides, and diborides
+[14]. However, the boundary between synthesizable and
+not is dependent on the system under investigation.
+We suggest a different estimate of synthesizability
+ρ = 1√
+2
+s σEi
+wσ
+2
++
+ ∆HHEO
+wH
+2
+(9)
+where wσ and wH are scaling factors for the entropy and
+enthalpy descriptor terms respectively. Scaling factors
+are required in order to define the relevant ”distance”
+metric for each descriptor. There are many potential
+ways one could set the scaling factors, either from the
+distribution of the calculated data, or knowledge from
+lab-based synthesis. In this case, as there is only one
+known example of a successfully synthesized compound,
+(Hf,Sn,Ti,Zr)O2, we set its synthesizability to 1.0 by set-
+ting wσ and wH equal to the compound’s calculated en-
+tropy and enthalpy descriptor valu

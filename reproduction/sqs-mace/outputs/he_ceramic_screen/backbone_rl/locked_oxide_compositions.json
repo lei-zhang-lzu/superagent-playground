@@ -1,0 +1,6 @@
+{
+  "note": "Composition MDP lock. Chemeleon2 may use the oxide formula only as an MP-20 ordered proxy (≤20 atoms); it does not discover this backbone.",
+  "greedy_cations": ["Zr", "Hf", "Ce", "Tm", "Yb", "Lu"],
+  "oxide_formula_mp20_proxy": "ZrHfCeTmYbLuO12",
+  "n_atoms": 18
+}

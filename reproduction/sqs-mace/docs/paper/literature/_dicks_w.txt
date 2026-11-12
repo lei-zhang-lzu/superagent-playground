@@ -1,0 +1,81 @@
+ifferent estimate of synthesizability
+ρ = 1√
+2
+s σEi
+wσ
+2
++
+ ∆HHEO
+wH
+2
+(9)
+where wσ and wH are scaling factors for the entropy and
+enthalpy descriptor terms respectively. Scaling factors
+are required in order to define the relevant ”distance”
+metric for each descriptor. There are many potential
+ways one could set the scaling factors, either from the
+distribution of the calculated data, or knowledge from
+lab-based synthesis. In this case, as there is only one
+known example of a successfully synthesized compound,
+(Hf,Sn,Ti,Zr)O2, we set its synthesizability to 1.0 by set-
+ting wσ and wH equal to the compound’s calculated en-
+tropy and enthalpy descriptor values. This would then
+suggest anything with a synthesizability lower than 1.0
+has a high probability of being made in the lab, with
+probability decreasing as the synthesizability value in-
+creases.
+Figure 5 displays a scatter plot of σEi vs. ∆ HMACE
+for the crystal phase with the lowest synthesizability de-
+scriptor, ρ, for all (a) 4- and (b) 5-component compounds.
+The rutile structure (green) dominates as the most likely
+crystal phase according to ρ, accounting for 70% and
+0 100 200 300 400 500 600
+Mixing enthalpy HMACE (meV/f.u.)
+0
+20
+40
+60
+80
+100
+120
+Entropy descriptor Ei (meV)
+(Hf,Sn,Ti,Zr)O2
+(a) 4-component AO2
+-PbO2
+baddeleyite
+rutile
+0 100 200 300 400 500 600
+Mixing enthalpy HMACE (meV/f.u.)
+0
+20
+40
+60
+80
+100
+120
+Entropy descriptor Ei (meV)
+(b) 5-component AO2
+Attempted syntheses
+(Hf,Sn,Ti,Zr,Ce)O2
+(Hf,Sn,Ti,Zr,Ge)O2
+(Hf,Sn,Ti,Zr,Pb)O2
+FIG. 5. Scatter plots of all (a) 4- and (b) 5-component
+AO2 HEO compounds showing the entropy descriptor σEi
+versus the enthalpy of mixing ∆ HMACE for the relaxed crys-
+tal phases with the lowest synthesizability descriptor, ρ. All
+compounds containing Pb are shown as smaller squares to
+highlight the lack of applied Pb-penalty. The successfully syn-
+thesized (Hf,Sn,Ti,Zr)O 2 compound is shown as a star (blue
+denoting it is in the α-PbO2 phase), and the unsuccessful syn-
+thesis attempts [18] are shown as crosses.
+8
+75% of predicted 4- and 5-component compounds re-
+spectively. Notably, even in this dramatically expanded
+composition space, the known synthesizable 4-component
+system (Hf,Sn,Ti,Zr)O2 is clearly distinguished in the re-
+gion of low entropy and enthalpy descriptor, and is also
+predicted to be in the correct phase, α-PbO2. Only Pb-
+containing compounds (shown as squares) have values
+near it, as a physically motivated reduction penalty is not
+applied [18]. This supports our hypothesis that synthe-
+sizability correlates with both low energetic disorder an

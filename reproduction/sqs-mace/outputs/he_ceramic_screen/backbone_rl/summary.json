@@ -1,0 +1,287 @@
+{
+  "weights": {
+    "w_F": 1.0,
+    "w_T": 0.25,
+    "w_O": 0.2,
+    "w_delta": 0.15,
+    "w_S": 0.2,
+    "w_R": 0.5,
+    "w_seq": 0.8
+  },
+  "gamma": 1.0,
+  "temperature": 0.08,
+  "n_rollouts": 5000,
+  "n_elements": [
+    "Zr",
+    "Hf",
+    "Ce",
+    "Y",
+    "La",
+    "Sm",
+    "Gd",
+    "Dy",
+    "Ho",
+    "Er",
+    "Tm",
+    "Yb",
+    "Lu",
+    "Nb",
+    "Mo",
+    "W"
+  ],
+  "greedy_path": [
+    "Zr",
+    "Hf",
+    "Ce",
+    "Tm",
+    "Yb",
+    "Lu",
+    "STOP"
+  ],
+  "Q_empty": [
+    {
+      "action": "add Zr",
+      "Q": 3.6416819006634387
+    },
+    {
+      "action": "add Hf",
+      "Q": 3.6416819006634387
+    },
+    {
+      "action": "add Ce",
+      "Q": 3.6416819006634387
+    },
+    {
+      "action": "add Tm",
+      "Q": 3.2416819006634383
+    },
+    {
+      "action": "add Yb",
+      "Q": 3.2416819006634383
+    },
+    {
+      "action": "add Lu",
+      "Q": 3.2416819006634383
+    },
+    {
+      "action": "add Y",
+      "Q": 3.2400904972803755
+    },
+    {
+      "action": "add Ho",
+      "Q": 3.238923280023862
+    }
+  ],
+  "V_empty": 3.6416819006634387,
+  "necessary_conditions": {
+    "reward_is_not_Score0": true,
+    "backbone_beats_RE_only": true,
+    "n_covers_5_6": true,
+    "full_library_scored": 12376,
+    "labels_not_in_reward": true,
+    "experiments_all_on_backbone": true,
+    "greedy_path": [
+      "Zr",
+      "Hf",
+      "Ce",
+      "Tm",
+      "Yb",
+      "Lu",
+      "STOP"
+    ],
+    "greedy_first3_are_ZrHfCe": true,
+    "greedy_n_F_eq_3": true,
+    "policy_P_n_F_eq_3": 0.9936,
+    "policy_P_RE_only": 0.0,
+    "policy_P_NbMoW": 0.0004,
+    "policy_P_first3_are_ZrHfCe": 0.306,
+    "policy_locks_backbone": true,
+    "n_F_distribution": {
+      "3": 0.9936,
+      "2": 0.0064
+    }
+  },
+  "experiment_validation": {
+    "n_experimental": 22,
+    "all_n_F_eq_3": true,
+    "all_no_rutile": true,
+    "reward_used_labels": false,
+    "best_experiment_rank": 6,
+    "worst_experiment_rank": 111,
+    "n_in_reward_top10pct": 22
+  },
+  "top10_by_reward": [
+    {
+      "n": 6,
+      "formula": "(ZrHfCeTmYbLu)O2-d",
+      "family": "ZrHfCe+RE",
+      "n_F": 3,
+      "reward": 1.6416819006634384,
+      "Score0": 0.7759240637422942,
+      "exp_label": "untested"
+    },
+    {
+      "n": 6,
+      "formula": "(ZrHfCeYTmLu)O2-d",
+      "family": "ZrHfCe+RE",
+      "n_F": 3,
+      "reward": 1.6400904972803756,
+      "Score0": 0.7710027628909761,
+      "exp_label": "untested"
+    },
+    {
+      "n": 5,
+      "formula": "(ZrHfCeTmLu)O2-d",
+      "family": "ZrHfCe+RE",
+      "n_F": 3,
+      "reward": 1.6398278205392287,
+      "Score0": 0.7699533038584165,
+      "exp_label": "untested"
+    },
+    {
+      "n": 5,
+      "formula": "(ZrHfCeYbLu)O2-d",
+      "family": "ZrHfCe+RE",
+      "n_F": 3,
+      "reward": 1.6395152734484209,
+      "Score0": 0.7715732925924745,
+      "exp_label": "untested"
+    },
+    {
+      "n": 6,
+      "formula": "(ZrHfCeYYbLu)O2-d",
+      "family": "ZrHfCe+RE",
+      "n_F": 3,
+      "reward": 1.6393748842434657,
+      "Score0": 0.7715941582895188,
+      "exp_label": "untested"
+    },
+    {
+      "n": 6,
+      "formula": "(ZrHfCeHoTmLu)O2-d",
+      "family": "ZrHfCe+RE",
+      "n_F": 3,
+      "reward": 1.6389232800238624,
+      "Score0": 0.7701562969493816,
+      "exp_label": "single_phase"
+    },
+    {
+      "n": 6,
+      "formula": "(ZrHfCeErTmLu)O2-d",
+      "family": "ZrHfCe+RE",
+      "n_F": 3,
+      "reward": 1.6386260017210919,
+      "Score0": 0.7718588566617471,
+      "exp_label": "single_phase"
+    },
+    {
+      "n": 6,
+      "formula": "(ZrHfCeHoYbLu)O2-d",
+      "family": "ZrHfCe+RE",
+      "n_F": 3,
+      "reward": 1.6381973927660105,
+      "Score0": 0.7707305686463544,
+      "exp_label": "untested"
+    },
+    {
+      "n": 6,
+      "formula": "(ZrHfCeErYbLu)O2-d",
+      "family": "ZrHfCe+RE",
+      "n_F": 3,
+      "reward": 1.6380142194445846,
+      "Score0": 0.7726233033276275,
+      "exp_label": "untested"
+    },
+    {
+      "n": 6,
+      "formula": "(ZrHfCeYHoLu)O2-d",
+      "family": "ZrHfCe+RE",
+      "n_F": 3,
+      "reward": 1.6371998109423165,
+      "Score0": 0.7667989703939845,
+      "exp_label": "completed_not_listed_single_phase"
+    }
+  ],
+  "top10_by_Score0": [
+    {
+      "n": 5,
+      "formula": "(YDyHoErTm)O2-d",
+      "family": "RE_only",
+      "n_F": 0,
+      "reward": 0.7172561657656897,
+      "Score0": 0.9557789279675031
+    },
+    {
+      "n": 5,
+      "formula": "(YHoErTmYb)O2-d",
+      "family": "RE_only",
+      "n_F": 0,
+      "reward": 0.7154624876344517,
+      "Score0": 0.9532606561197879
+    },
+    {
+      "n": 5,
+      "formula": "(YHoErTmLu)O2-d",
+      "family": "RE_only",
+      "n_F": 0,
+      "reward": 0.7180025592070738,
+      "Score0": 0.9527545815151912
+    },
+    {
+      "n": 5,
+      "formula": "(YErTmYbLu)O2-d",
+      "family": "RE_only",
+      "n_F": 0,
+      "reward": 0.7169173568530378,
+      "Score0": 0.9523499897974745
+    },
+    {
+      "n": 5,
+      "formula": "(HoErTmYbLu)O2-d",
+      "family": "RE_only",
+      "n_F": 0,
+      "reward": 0.7154572040670237,
+      "Score0": 0.9512350772038969
+    },
+    {
+      "n": 6,
+      "formula": "(YHoErTmYbLu)O2-d",
+      "family": "RE_only",
+      "n_F": 0,
+      "reward": 0.7159896443699212,
+      "Score0": 0.9510286753728481
+    },
+    {
+      "n": 6,
+      "formula": "(YDyHoErTmYb)O2-d",
+      "family": "RE_only",
+      "n_F": 0,
+      "reward": 0.7135488352383283,
+      "Score0": 0.9505176064212641
+    },
+    {
+      "n": 5,
+      "formula": "(YHoTmYbLu)O2-d",
+      "family": "RE_only",
+      "n_F": 0,
+      "reward": 0.7173168645615058,
+      "Score0": 0.9503782077178747
+    },
+    {
+      "n": 6,
+      "formula": "(YDyHoErTmLu)O2-d",
+      "family": "RE_only",
+      "n_F": 0,
+      "reward": 0.7154441380682124,
+      "Score0": 0.94972683844971
+    },
+    {
+      "n": 5,
+      "formula": "(YDyHoErYb)O2-d",
+      "family": "RE_only",
+      "n_F": 0,
+      "reward": 0.7122465080698692,
+      "Score0": 0.9495703990265397
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "second_mlip": "CHGNet",
+  "n_oxides": 10,
+  "protocol": "hydrostatic LBFGS fmax=0.05, max_steps=80, same as MACE SQS end-members",
+  "sqs_rerun": false,
+  "yb_bias_max_eV_per_cation": 1.5,
+  "chgnet_median_other_RE_eV_per_cation": -22.087890625,
+  "chgnet_Yb_delta_eV_per_cation": 6.34984016418457,
+  "mace_median_other_RE_eV_per_cation": -21.104791967381022,
+  "mace_Yb_delta_eV_per_cation": 6.425918621577221,
+  "allow_switch_mlip_and_rerun_sqs": false,
+  "verdict": "CHGNet does not fix Yb. Do NOT switch MLIP or rerun the SQS library."
+}

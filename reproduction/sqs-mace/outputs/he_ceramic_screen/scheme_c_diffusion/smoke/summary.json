@@ -1,0 +1,28 @@
+{
+  "arm": "scheme_C_diffusion",
+  "does_not_rewrite": [
+    "pass_C",
+    "rho_C",
+    "Gamma_M"
+  ],
+  "mace": false,
+  "rho_C_diffusion": "blank until the same MACE protocol is run on these CIFs",
+  "w_sigma_meV_frozen": 85.74299351491364,
+  "w_H_meV_frozen": 219.42315685399817,
+  "n_formulas": 2,
+  "n_diffusion_S_le_sqs": 0,
+  "median_delta_S": 26.000000000000007,
+  "trajectories": 2,
+  "steps": 4,
+  "sqs_trials": 20,
+  "selection": "minimum cation nearest-neighbour mismatch S among trajectories",
+  "backbone": "transformers.BertForMaskedLM",
+  "noise": "bert_mlm_disorder_token",
+  "disorder": [
+    "gamma_r",
+    "gamma_M",
+    "gamma_v"
+  ],
+  "decode": "confidence unmasking; Hungarian proposal; keep highest assigned logits",
+  "constraint": "[MASK] on sites; loss only on masked positions; Hungarian fill keeps 4 of each element"
+}

@@ -1,0 +1,1329 @@
+
+
+===== PAGE 1 =====
+Advanced Science 
+www.advancedscience.com
+RESEARCH ARTICLE
+Machine Learning Discovery of Record-Low Lattice 
+Thermal Conductivity in Double Perovskites 
+Md Zaibul Anam1 Alejandro Rodriguez1 Riccardo Rurali2 Ming Hu1 
+1 Department of Mechanical Engineering, University of South Carolina, Columbia, South Carolina, USA 2 Institut De Ciència de Materials de Barcelona, 
+ICMAB–CSIC, Campus UAB, Bellaterra, Spain 
+Correspondence: Ming Hu ( hu@sc.edu) 
+Received: 15 August 2025 Revised: 1 January 2026 Accepted: 11 January 2026 
+Keywords: double perovskites | high-throughput DFT | machine learning | phonon Boltzmann transport | record-low lattice thermal conductivity 
+ABSTRACT 
+Double perovskites (ABC2 D6 ) are versatile materials with applications in photovoltaics, optoelectronics, and thermoelectrics, 
+where phonon-mediated thermal transport is critical. However, high-throughput phonon calculations by density functional theory 
+(DFT) are computationally prohibitive due to the large supercells required. We develop a deep learning interatomic potential, 
+Elemental-SDNNFF, trained directly on DFT-calculated forces within an active learning framework, enabling efficient prediction 
+of phonon properties across thousands of double perovskites. Using this model, we screened 9709 cubic double perovskite 
+structures, identifying 1597 dynamically stable candidates. Their lattice thermal conductivities (LTCs) were predicted by coupling 
+Elemental-SDNNFF with the Boltzmann Transport Equation, including off-diagonal contributions. For the most promising 
+compounds, DFT validation and four-phonon scattering calculations revealed ultralow LTCs ( < 0.1 Wm− 1 K− 1 ). Remarkably, 
+Cs2 HgPtCl6 was found to possess a bandgap of 0.35 eV and an LTC of 0.071 Wm− 1 K− 1 at room temperature—the lowest ever reported 
+for isotropic bulk materials, comparable to air. The result was independently confirmed by molecular dynamics simulations with a 
+DeePMD potential and phonon lifetime extraction using DynaPhoPy. This work establishes an efficient machine learning-assisted 
+framework for fast screening of dynamic stability and accurate prediction of phonon transport in complex materials, highlighting 
+double perovskites as Double Perovskites, High-Throughput DFT, Machine Learning, Phonon Boltzmann Transport, Record-Low 
+Lattice Thermal Conductivity promising candidates for thermoelectric and thermal insulation applications. 
+1 Introduction 
+The pursuit of novel materials with desired functionalities has 
+become a significant field of study in recent years. Demands 
+across different sectors such as energy, electronics, catalysis, and 
+others have made material scientists look for suitable materials 
+for a defined use case. Perovskites materials have gained signifi- 
+cant attention in solar cells, light-emitting diodes, photodetectors, 
+and sensors fields [ 1–4 ]. Single perovskites having generic for- 
+mula of ABX3 are the prime candidates for these kinds of material 
+properties [ 5, 6 ]. Despite having significant advantages, these 
+perovskites pose a threat to the environment associated with lead- 
+based perovskites [ 7 ]. Additionally, single perovskites often suffer 
+from stability issues, particularly under environmental stressors 
+like moisture and heat, leading to degradation of their optoelec- 
+tronic properties [ 8, 9 ]. Double perovskites are the best alternative 
+to address these concerns [ 7 ]. Chen et al. showed that double 
+perovskites have improved thermal stability and efficiency [ 10 ]. 
+Double perovskites have a generic formula of ABC2 D6 , where 
+A, B and C sites are cations, and D sites are anions. In double 
+perovskite structures, A and B sites have a sixfold coordination, C 
+site has a 12-fold coordination [ 11 ]. The extraordinary tunability 
+of double perovskites arises from the combinatorial possibilities 
+of cation substitution at the A and B sites and their sensitivity to 
+This is an open access article under the terms of the Creative Commons Attribution License,whichpermitsuse,distributionandreproduction  in any medium, provided the original work is properly 
+cited. 
+©2026 The Author(s). Advanced Science published by Wiley-VCH GmbH 
+Advanced Science , 2026; 13:e15766 
+https://doi.org/10.1002/advs.202515766
+1of15
+
+
+===== PAGE 2 =====
+lattice distortions, octahedral tilting, and electronic interactions 
+[ 12, 13 ]. These have made double perovskites a great candidate 
+and a rich platform for applications in energy conversion and 
+storage such as photovoltaics, optoelectronics, thermoelectrics, 
+fuel cells, lithium batteries, and others [ 14–16 ]. 
+For any material used in a practical application, material sta- 
+bilities are always a concern. Lattice dynamic stability is one 
+of them and refers to stability under small perturbations by 
+vibrations of atoms within a crystal structure. A dynamically 
+stable crystal’s potential energy will increase with any small 
+atomic displacement, and for a structure to be dynamically stable, 
+all phonon frequencies throughout the Brillouin zone must be 
+real and positive [ 17 ]. The absence of imaginary frequencies 
+implies that the structure will not collapse, indefinitely departing 
+from the static equilibrium point, under small perturbation of the 
+atoms. Positive phonon dispersion serves as a predictive tool to 
+design stable compounds, such as double perovskites, reducing 
+the need for experimental testing. Investigation of properties of 
+double perovskites demands dynamic stability check beforehand, 
+as witnessed by several prior studies [ 18–20 ]. 
+Moreover, to use double perovskites in energy conversion field 
+such as thermoelectric applications [ 20–24 ], the dimensionless 
+figure-of-merit, namely ZT = S2 σT / κtotal is usually used to evalu- 
+ate the energy conversion performance of thermoelectrics, where 
+S is the Seeback coefficient, σis the electrical conductivity, κtotal 
+is the total thermal conductivity which includes two components 
+namely electronic ( κel ) and phononic ( κp ) thermal conductivity, 
+and T is the absolute temperature. From this definition, it is 
+evident that an excellent thermoelectric device should have high 
+σ and S , but low κ [ 25 ]. There are many factors that can affect 
+ZT coefficient such as carrier concentrations, band structure, 
+phonon behavior, and others [ 26 ]. Among these parameters, the 
+phononic (lattice) thermal conductivity is the only parameter that 
+does not depend significantly on the electronic structure of a 
+thermoelectric material. Many studies have showed that double 
+perovskites possess ultralow lattice thermal conductivity (LTC), 
+which provides the strong motivation to further pursue these 
+materials in thermoelectric applications [ 27–31 ]. Considering 
+large composition space of combinations for double perovskite 
+formula ABC2 D6 , quickly predicting phononic ( κp ) thermal con- 
+ductivity of a large number of potential double perovskites is 
+necessary. 
+In this study, a high-throughput prediction of comprehensive 
+phonon properties of 9709 double perovskite materials has been 
+conducted to screen dynamically stable structures and ultralow 
+thermal conductivity. Density functional theory (DFT) calcu- 
+lated atomic forces are utilized to train our recently developed 
+elemental spatial density neural network force field dubbed 
+as “Elemental-SDNNFF” model. The newly trained Elemental- 
+SDNNFF model has demonstrated a competitive performance 
+compared to the recently reported universal interatomic poten- 
+tials [ 32 ]. In addition, based on the fact that this model previously 
+has made a very competitive prediction for thermal conduc- 
+tivities [ 33 ], the phonon Boltzmann Transport Equation (BTE) 
+approach was then employed to calculate the lattice thermal 
+conductivities of the filtered 1597 dynamically stable double 
+perovskites. Coherence phonon transport stemming from wave 
+tunneling effect has also been included to get more accurate 
+results of overall lattice thermal conductivity. Furthermore, four- 
+phonon scattering in the BTE calculation of selected materials has 
+been conducted and the results show that adding higher order 
+phonon scattering mechanism results in significant reduction 
+in the overall thermal conductivity, leading to several extremely 
+low thermal conductivity less than 0.1 Wm− 1 K− 1 . Afterwards, 
+Cs2 HgPtCl6 structure, which has a non-zero bandgap, has been 
+selected for further validation of the result. Deep Potential Molec- 
+ular Dynamics (DeePMD) [ 34 ], a neural network potential, has 
+showed DFT level accuracy in several studies [ 35–37 ]. Therefore, 
+to evaluate the thermal conductivity results, at first, a DeePMD 
+potential was trained using structural DFT data of Cs2 HgPtCl6 . 
+This potential is then employed in Molecular Dynamics (MD) 
+simulation to generate atomic trajectories, which subsequently 
+analyzed using DynaPhoPy [ 38 ] to extract the material’s total 
+thermal conductivity. This result shows strong agreement with 
+the results calculated using BTE, further validating the reliability 
+of the results. 
+2 Results and Discussion 
+The high-fidelity Elemental-SDNNFF model is trained on two 
+sets of datasets, namely initial pool and active learning pool. 
+The double perovskites dataset includes 9709 cubic structures 
+(material symmetry 𝐹𝑚̄3 𝑚and space group no. 225) covering 61 
+elements in total across periodic table, with detailed distribution 
+of number of structures composed of different elements shown in 
+Figure S1 , and detailed statistics of A, B, C, and D sites is provided 
+in Figure S2 . In a typical ABC2 D6 type double perovskites, A and 
+B are small cations, and C is larger compared to A and B [ 39 ]. 
+According to the dataset statistics shown in Figure S2a , the A 
+and B site is mostly occupied by small alkali materials like Li and 
+Na, along with many transitional materials Sc, Cu, Ni and other 
+elements. In contrast, C site elements reside in the center of the 
+cubooctahedral cage [ 40 ], and it is largely filled by large monova- 
+lent and divalent cations such as Cs, Rb, K, and Ba, as illustrated 
+in Figure S2b . This diverse set of elements at C site gives the 
+freedom to choose A and B site cations with oxidation states 
+ranging from one to seven, contributing to the wide chemical 
+diversity of A and B site elements across the periodic table [ 39 ]. As 
+shown in Figure S2c , the D site is normally dominated by halides 
+and other nonmetallic elements such as O, H, S, and others [ 41–
+43 ]. This distribution reflects that most double perovskites used 
+in this study are composed of halides and chalcogenides. These 
+are ideal ionic species to form octahedra where voids are filled by 
+C site cations. This octahedra can expand or contract depending 
+on the size and charge of neighboring A and B site cations [ 39 ]. 
+After collecting an initial pool of 9709 double perovskites in 
+cubic phases, 16 396 displaced atomic configurations from their 
+optimized position with their corresponding forces are used as 
+initial training dataset, which was accumulated in our recent 
+studies. [ 44–48 ] Another 4037 displaced atomic configuration 
+from their optimized position with their corresponding forces are 
+incorporated in five active learning rounds, resulting in a total 
+of 20 433 atomic configurations used in training for the finalized 
+deep learning model for production run. The details about dataset 
+creation and active learning process are given in the methodology 
+section. After one initial training round, and five active learning 
+rounds, making in total of six training rounds, the Elemental- 
+2of15 AdvancedScience,2026
+ 21983844, 2026, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202515766 by Csic Organización Central Om (Oficialia Mayor) (Urici), Wiley Online Library on [23/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+===== PAGE 3 =====
+FIGURE 1 (a) Comparison of atomic force predictions by Elemental-SDNNFF model and DFT values. Each red dot represents a single force 
+component. (b) Second and (c) third order interatomic force constants (IFCs) fitted using these forces compared to DFT calculations for 118 selected 
+structures. The dashed lines represent the ideal match with DFT values and are guide for eyes. 
+SDNNFF model is improved by incorporating new data from the 
+most uncertain atomic configurations in each round. 
+After the sixth round of deep learning training, 6157 displaced 
+atomic configurations, which are not seen in initial training and 
+any active learning training rounds, are used to evaluate atomic 
+forces using the finally frozen Elemental-SDNNFF model. These 
+new configurations are chosen as they had the most uncertainty 
+after the fifth round of training and therefore, they are a good 
+choice for evaluating the performance of the finalized model. 
+Figure 1a show the comparison of evaluated atomic forces of these 
+6157 atomic configurations by our Elemental-SDNNFF model 
+and DFT calculations. It is evident that the Elemental-SDNNFF 
+model has excellent performance in terms of the root mean 
+squared error (RMSE) of predicted forces of 55.1 meV/Å, and a 
+high coefficient of determination (R2 ) value of 0.98. Such low 
+RMSE and high R2 value in predicted atomic forces is competitive 
+considering that our Elemental-SDNNFF model covers 61 diverse 
+elements across the periodic table, unlike the previous MLPs that 
+were only trained on a single material or material family [ 49–52 ]. 
+We also considered and compared with some recent devel- 
+opments in universal machine learning potentials (uMLPs). 
+Herewith, we selected two widely used ones, namely pretrained 
+CHGNet v0.3.0 model for CHGNet [ 53 ] and MACE-MPA-0 model 
+for MACE [ 54 ], and evaluated the forces for the same dataset 
+of 6157 atomic configurations. The same comparisons are then 
+made and shown in Figure S3 . It is evident from the comparison 
+that Elemental-SDNNFF has a much lower RMSE compared to 
+the other two uMLPs. The predictive performance of machine 
+learning models highly depends on the type and accuracy of 
+the training dataset [ 55 ]. CHGNet and MACE pretrained models 
+are trained on a diverse Materials Project trajectory [ 56 ] (MPTrj) 
+datasets, which makes them versatile across a wide range of mate- 
+rials, but less optimized for a specific material family like double 
+perovskites herein. On the other hand, Elemental-SDNNFF 
+model is exclusively trained on the double perovskites struc- 
+tures, which are taken from Open Quantum Materials Database 
+(OQMD) [ 57 ]. Also, the performance of the Elemental-SDNNFF 
+model was improved through active-learning, as detailed in 
+the methodology section. Another important factor is the large 
+supercells (total number of atoms in the range of 80–300) used 
+here for Elemental-SDNNFF model, which pairs local atomic 
+environments to the central atom for forces, creating N (total 
+number of atoms in the cell) datapoint for a single supercell. 
+Consequently, uMLPs rely on singular energy value per supercell 
+as their training data and may introduce forces and virial stresses 
+in the loss function. This treatment invokes a singular update of 
+MLP parameters per supercell typically by a summation of all 
+atomic forces and virial terms. This contrasts with Elemental- 
+SDNNFF model where the model’s parameters are updated 
+with each central atom force, and no important atomic force 
+information is lost due to summation of forces seen in the uMLPs, 
+providing a significant advantage in force prediction required 
+for phonon properties. This perspective is supported by Focassio 
+et al., who showed that specialized MLPs demonstrate high 
+accuracy predictions compared to CHGNet and MACE models 
+[ 58 ]. 
+Following the evaluation of the forces for all 9709 double per- 
+ovskite structures, excluding all the atomic configurations used 
+in model training, the interatomic force constants (IFCs) are fitted 
+up to third order using the predicted forces [ 59 ]. Ordinary Least 
+Square (OLS) fitting technique is used to fit the IFCs. After IFC 
+fitting, dynamic stability of the structures is checked, and 1597 out 
+of the total 9709 structures are found to be dynamically stable, that 
+is, there is no imaginary frequency found in the first Brillouin 
+zone (BZ) with frequency threshold of − 0.01 THz. The quality 
+of the fitted IFCs using OLS technique is highly reliable to the 
+predicted forces [ 60 ]. To check the quality of IFC fitting using the 
+predicted forces by our Elemental-SDNNFF model, 118 predicted 
+dynamically stable double perovskite structures are randomly 
+selected out of the total 1597 structures. IFC fitting is done for 
+these structures with DFT calculated forces and then compared 
+with IFCs fitted using forces predicted by our Elemental-SDNNFF 
+model. The second order IFC is basically composed of 3 ×3 matrix 
+for each atom pair, and the third order IFC is composed of 3 ×
+3 × 3 tensor representing each triplet of interacting atoms. For 
+second order IFC comparison, the trace of the matrix for each 
+pair of atoms is taken. For third order IFCs, specific components 
+corresponding to diagonal elements, such as (1,1,1), (2,2,2) are 
+selected from 3 × 3 × 3 tensor for each triplet. In Figure 1b,c , 
+comparisons for the second and third order IFCs between our 
+Elemental-SDNNFF model and full DFT calculation are shown. 
+The second order IFCs exhibit excellent agreement with DFT with 
+an RMSE as low as 0.13 eV/Å2 , reflecting the model’s capability 
+to accurately capture harmonic interactions. Figure 1c shows that 
+the RMSE for third order IFCs is slightly increased to 0.95 eV/Å3 
+compared to second order IFCs, which shows the complexity 
+and sensitivity involved in predicting anharmonic interactions. 
+AdvancedScience,2026 3of15
+ 21983844, 2026, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202515766 by Csic Organización Central Om (Oficialia Mayor) (Urici), Wiley Online Library on [23/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+===== PAGE 4 =====
+These results are highly competitive, with the accuracy of the 
+IFCs exceeding that of the uMLPs, as shown in Figure S3e–f,h ,i. 
+Nevertheless, this accuracy shows strong predictive performance 
+of Elemental-SDNNFF model for anharmonic IFCs for the 118 
+selected structures. 
+Once dynamically stable materials have been screened and their 
+IFCs are obtained, the IFCs are used to calculate the lattice ther- 
+mal conductivity. Phonon BTE coupled with DFT calculations is 
+one of the best approaches to study particle-like phonon transport 
+called propagons [ 61–64 ]. By solving BTE, the phononic or lattice 
+thermal conductivity ( κp ) can be written as [ 65 ]. 
+𝜅𝛼𝛽
+𝑝 = 1 
+𝑁𝑉 
+∑
+𝜔 
+𝜕𝑛𝜔 
+𝜕𝑇 
+( ℏ𝜔 ) 𝑣𝛼
+𝜔 𝑣𝛽
+𝜔 𝜏𝜔 (1) 
+where 𝑛𝜔 is the phonon mode with frequency ω dependent 
+occupation probability, N is total number of phonon modes, T is 
+absolute temperature, τω is relaxation time, vω is phonon group 
+velocity, and α, β is cartesian component direction ( x , y , or z ). 
+Scattering rate τω is the most important factor in determining κp 
+and it can be written as [ 66 ]. 
+1 
+𝜏𝜔 
+= 1 
+𝑁 
+[ + ∑
+𝜔′𝜔′′
+Γ+ 
+𝜔𝜔′𝜔′′ +
+− ∑
+𝜔′𝜔′′
+Γ− 
+𝜔𝜔′𝜔′′
+] 
+(2) 
+where Γ+ , Γ− represents the phonon absorption and emission 
+process in three-phonon scattering, respectively. ShengBTE [ 66 ] 
+package is used in this study to calculate the LTC of the double 
+perovskite structures. 
+In recent years, several studies have showed the importance 
+of contribution from non-diagonal terms of heat flux operators 
+(called diffusions) for ultralow LTC materials. [ 67–71 ] For double 
+perovskites whose intrinsic LTC might be very low, the off- 
+diagonal contribution to overall thermal transport is crucial 
+due to their complex crystal structures, which could lead to 
+strong anharmonicity and coupling between phonons in different 
+directions. The total thermal conductivity can then be written as, 
+κtotal = κp + κc , where the off-diagonal contribution or coherence 
+part ( κc ) can be calculated as, [ 68 ] 
+𝜅𝛼𝛽
+𝑐 = 
+ℏ2 
+𝑘𝐵 𝑇2 𝑁V 
+∑
+𝑞 
+𝑗 ≠𝑗′
+∑
+𝑗 ,𝑗′
+𝜔𝑗 ( 𝒒) +𝜔𝑗′ ( 𝒒) 
+2 
+𝑉𝛼
+𝑗 ,𝑗′ ( 𝒒) 𝑉𝛽
+𝑗 ,𝑗′ ( 𝒒) 
+×
+𝜔𝑗 ( 𝒒) 𝑛𝑗 ( 𝒒) 
+(
+𝑛𝑗 ( 𝒒) + 1 
+)
++𝜔𝑗′ ( 𝒒) 𝑛𝑗′ ( 𝒒) 
+(
+𝑛𝑗′ ( 𝒒) + 1 
+)
+4
+(
+𝜔𝑗 ( 𝒒) −𝜔𝑗′ ( 𝒒) 
+)2 
++
+(
+Γ𝑗 ( 𝒒) +Γ𝑗′ ( 𝒒) 
+)2 
+×
+(
+Γ𝑗 ( 𝒒) +Γ𝑗′ ( 𝒒) 
+)
+(3) 
+where kB is Boltzmann constant, V is the volume of the unit cell, 
+T is the absolute temperature. In this study, both κp and κc are 
+calculated at 300 K for all 1597 dynamically stable double per- 
+ovskite structures, then κtotal is obtained for all these structures. 
+The logarithm value of κtotal for 100 selected double perovskites 
+structures by direct DFT calculation and our Elemental-SDNNFF 
+model prediction are compared in Figure 2 . The comparison 
+shows a mean absolute error (MAE) of 0.204 log (Wm− 1 K− 1 ), 
+which is comparable to the previous work [ 33 ]. It is worth 
+noting that, this MAE is competitive with the results achieved in 
+FIGURE 2 Comparison of total thermal conductivity ( κtotal , includ- 
+ing both propagons and diffusons) between DFT and Elemental- 
+SNDNNFF model prediction on 100 dynamically stable structures. The 
+dashed line represents perfect agreement with DFT values, while the 
+shaded region illustrates the 90% confidence interval. 
+other works. [ 72–74 ] Figure 2 indicates that the model captures 
+higher κtotal values more accurately than the lower ones. Usually, 
+lower κtotal values are due to higher phonon scattering, which 
+presents strong anharmonicity. [ 75 ] These anharmonic effects are 
+generally characterized using third order IFCs. As the accuracy of 
+the predicted third order IFCs is lower compared to second order 
+IFCs, as shown in Figure 1 , which contributes to increased errors 
+in the prediction of low LTC regions. 
+From Equation ( 1 ), it is evident that the phononic or lattice 
+thermal conductivity ( κp ) is governed by group velocity and 
+lifetime of the phonons. [ 76, 77 ] Thus, the accuracy of these two 
+properties may significantly influence the results of κp . To this 
+end, in Figure 3a,b we show the comparison between DFT and 
+Elemental-SDNNFF predicted average group velocity ( vω) and 
+average phonon lifetime ( τ), respectively. Since both properties 
+are phonon mode dependent, in case of Figure 3a,b , all phonon 
+modes are considered for a single structure to calculate the 
+average vω and τ. A similar comparison is shown in Figure 3d,e , 
+however, in this case, only the phonon modes up to the Debye 
+frequency of the structure are considered for obtaining the 
+average vω and τ. By comparing the two results, it is evident 
+that the RMSE for average group velocity remains the same 
+for both cases in Figure 3a–d . However, the RMSE for average 
+phonon lifetime changes significantly for the cases in Figure 3b–
+e . Generally speaking, optical phonons have low group velocity 
+due to the flat band features in phonon dispersions and thus 
+contribute less to overall thermal conductivity. [ 78, 79 ] Therefore, 
+phonon modes with frequency greater than Debye frequency have 
+little contribution to the average calculation for phonon group 
+velocity, resulting in almost similar RMSE result for both cases 
+shown in Figure 3a–d . This is also valid for mode dependent 
+thermal conductivity calculation shown in Figure 3c–f , where 
+the RMSE for both cases are almost similar. In contrast to these 
+results, the phonon lifetime is highly dependent on phonon 
+anharmonicity and phonon band gaps in the band structure. [ 77 ] 
+Phonon–phonon interactions and large band gaps can signifi- 
+cantly change the lifetime of optical phonons, and this is why 
+4of15 AdvancedScience,2026
+ 21983844, 2026, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202515766 by Csic Organización Central Om (Oficialia Mayor) (Urici), Wiley Online Library on [23/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+===== PAGE 5 =====
+FIGURE 3 Comparison between Elemental-SDNNFF and DFT calculated (a), (d) average phonon group velocity ( vω), (b), (e) average phonon 
+lifetime ( τ), and (c), (f) average thermal conductivity (propagons, κp ). The results for the top and bottom row are calculated for all phonon modes and 
+up to Debye frequency, respectively. See the texts for details. 
+in Figure 3b–e the difference in RMSE is apparent. The results 
+from Figure 3b–e also imply that phonon lifetime for optical 
+phonons are generally not negligibly small, which can be seen 
+from the overall upshift in the magnitude of average values by 
+comparing Figure 3e,b , suggesting strong phonon anharmonicity 
+of the optical phonons in double perovskites. However, those 
+high frequency optical phonon modes do not contribute much 
+to overall thermal transport due to their limited group velocity, 
+according to Equation ( 1 ). 
+After getting κtotal for all dynamically stable OQMD structures 
+which are derived from the predicted forces of Elemental- 
+SDNNFF model, a subset of 47 structures with ultralow thermal 
+conductivity ( κtotal < 0.1 Wm− 1 K− 1 , including both propagons and 
+diffusions) are selected to run additional DFT calculations for 
+validation. The DFT calculated results indicate that none of the 
+structures exhibit a κtotal below 0.1 Wm− 1 K− 1 . In all these calcu- 
+lations, we have only considered three-phonon (3 ph) process 
+for phonon–phonon scattering mechanism while calculating κtotal 
+with ShengBTE. However, Feng et al. has shown that calculations 
+with 3 ph scattering can sometimes overestimate LTC values, 
+and introducing four-phonon (4 ph) scattering in the calculation 
+can significantly decrease the LTC values [ 80 ]. This observation 
+has been supported by several other studies, [ 69, 81–83 ] showing 
+the importance of incorporating 4 ph interactions in thermal 
+transport calculations. Considering this reduction in LTC value, 
+we included 4 ph scattering in addition to 3 ph for BTE calculation 
+in ShengBTE for all 47 structures. We further calculated the 
+corresponding off-diagonal contribution after running 4-phonon 
+BTE. The full LTC information for all 47 structures before and 
+after considering 4-phonon scattering are shown in Table S1 . 
+We finally found that Cs2 HgPtCl6 possesses the lowest κt o t a l 
+among all 47 structures after considering 4-phonon scattering. To 
+perform more comprehensive comparative analysis, five repre- 
+sentative structures were then selected, including the two lowest 
+LTC structures, as shown in Figure S4 . For this, at first, IFCs up 
+to fourth order are generated using OLS method using the similar 
+technique discussed above. In this case, we used the extension 
+of original ShengBTE package developed by Feng et al. [ 84 ] 
+which includes the 4 ph scattering rate in thermal conductivity 
+calculations. Figure S4 illustrates the comparison of different 
+thermal conductivities for these selected five structures based 
+on different scattering considerations. Figure S4b indicates that 
+for all structures, inclusion of 4 ph process significantly reduces 
+the LTC ( κp ) values compared to only 3 ph process, particu- 
+larly for Cs2 HgPtCl6 and Cs2 KRhCl6 . However, as illustrated in 
+Figure S4a , κtotal values for structures Cs2 KIrCl6 , Cs2 KRhCl6 , and 
+Cs2 InRhBr6 have increased upon inclusion of the 4 ph scattering 
+process. This contradictory behavior is attributed to the inclusion 
+of off-diagonal or diffusions contribution ( κc ) in the κtotal values. 
+As shown in Figure S4c , κc values have increased significantly 
+when 4 ph process is considered for these three structures, 
+compensating for the drop in κp and resulting in overall increase 
+in κtotal values. On the other hand, Figure 4a indicates that, 
+for Cs2 HgPtCl6 and Cs2 AgOsBr6 , the κtotal values have dropped 
+below 0.1 Wm− 1 K− 1 (0.071 and 0.063 Wm− 1 K− 1 , respectively). We 
+continue to calculate the electronic band structure of these two 
+materials and only Cs2 HgPtCl6 exhibits considerable bandgap of 
+0.35 eV, consistent with the OQMD reported value of 0.418 eV. 
+To the best of our knowledge, no experimental reports on 
+this material have been published. Therefore, we only consider 
+Cs2 HgPtCl6 for further analysis and validation. 
+AdvancedScience,2026 5of15
+ 21983844, 2026, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202515766 by Csic Organización Central Om (Oficialia Mayor) (Urici), Wiley Online Library on [23/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+===== PAGE 6 =====
+FIGURE 4 (Left axis) Temperature dependent total thermal con- 
+ductivity ( κtotal = κp + κc ) of Cs2 HgPtCl6 computed under different 
+phonon scattering conditions. Red and blue curves represent only 
+propagons ( κp ) values, whereas green and brown curves include the 
+off-diagonal (OD) thermal conductivity contributions ( κc ). Four-phonon 
+(4 ph) scattering along with three-phonon (3 ph) condition is considered 
+only for blue and brown curves, and the other two curves represent the 
+3 ph process only. The dashed lines indicate the off-diagonal contribution 
+percentage (right axis). The horizontal dashed-dot line represents total 
+thermal conductivity of 0.1 Wm− 1 K− 1 . The magenta curve represents the 
+total thermal conductivity results obtained by MLP-equipped MD simula- 
+tions with phonon relaxation time extracted from atomic trajectories (see 
+text for details). 
+As shown in Figure 4 , it is evident that the inclusion of the 
+4 ph process on top of 3 ph process leads to a noticeable 
+reduction in total thermal conductivity for Cs2 HgPtCl6 at a 
+wide range of temperatures (100–700 K studied herein). Even 
+after considering the off-diagonal contribution ( κc ) to the total 
+thermal conductivity, approximately after 300 K the κtotal values 
+are lower than 0.1 Wm− 1 K− 1 . Specifically, both κp and κc of 
+Cs2 HgPtCl6 reaches unprecedently low value of 0.018 and 0.053 
+Wm− 1 K− 1 at room temperature, respectively, yielding κtotal of 
+0.071 Wm− 1 K− 1 . This record-low LTC for a pristine isotropic bulk 
+inorganic crystal is just 3 times the thermal conductivity of air. 
+The percentage of the off-diagonal contribution for both 3 ph and 
+3ph + 4 ph scattering case is shown by dashed lines in Figure 4 . 
+As Cs2 HgPtCl6 is an ultralow thermal conductivity material, the 
+wave-like properties are dominant, causing high percentage of 
+off-diagonal contribution to total thermal conductivity. The off- 
+diagonal contribution for 3ph + 4 ph scattering is much higher 
+compared to only 3 ph case, e.g., approximately 70% versus 30% 
+at 300 K, respectively. A similar trend is also found in thermal 
+transport in Cs2 AgBiBr6 by Zheng et al. [ 69 ] 
+For Cs2 HgPtCl6 , propagons contribution ( κp ) to overall thermal 
+conductivity is mostly carried by phonons with frequency lower 
+than 2 THz for both three and four phonon cases, as observed 
+from Figure 5a,b . In case of higher temperature (700 K) and 
+four phonon shown in Figure 5b , the phonon population that 
+mostly contribute to LTC are found to be below 1 THz. This lower 
+frequency region is mainly attributed to acoustic phonons, and 
+some of the low energy optical phonons, which is analogous to 
+the previous studies [ 69, 85 ]. Some higher frequency range (7–
+8 THz) optical phonons also contribute to particle-like phonon 
+propagation in case of four phonons which can be observed 
+from Figure 5a,b , however, this population is not significant. For 
+both temperatures shown in Figure 5a,b , the cumulative LTC 
+dropped significantly in four phonon cases. This is due to the 
+high scattering rate integrated when considering four phonon 
+interaction, which is depicted in Figure 5c,d . The significant 
+reduction of κp by considering 4-phonon scattering implies that 
+there is very strong higher order phonon anharmonicity in 
+Cs2 HgPtCl6 , in particular for phonon modes with frequency less 
+than 2 THz. 
+To provide direct evidence of strong phonon anharmonicity 
+of Cs2 HgPtCl6 , first, additional DFT calculations of the local 
+potential energy landscape are performed for a representative 
+optical phonon mode at Γ point with corresponding frequency 
+of ∼ 1.5 THz. The potential energy surface is evaluated over a 
+wide range of normal mode coordinates constructed from the 
+eigenvectors of the selected phonon mode. Figure 6a illustrates 
+that quadratic (second order) and cubic (third order) polynomial 
+fitting cannot capture the energy landscape properly, while 
+quartic (fourth order) polynomial provides an excellent fit to 
+the DFT results. This quartic anharmonicity behavior is further 
+confirmed through the residual analysis technique [ 86 ], where 
+the quadratic and cubic polynomials fits are subtracted from 
+the original potential energy curve, as shown in Figure 6b . The 
+resulting “W”-shaped residual curve indicates the presence of 
+fourth order phonon anharmonicity in Cs2 HgPtCl6 . Second, to 
+further understand the underlying mechanism from electronic 
+level analysis, crystal orbital Hamilton population (COHP) and 
+integrated COHP (ICOHP) are utilized to explain the phonon 
+transport behavior for Cs2 HgPtCl6 as both are good indicators for 
+bonding strength and anharmonicity, which affect LTC [ 87–92 ]. 
+Antibonding COHP states under the Fermi energy ( εF ) proved 
+to be a good indicator of strong anharmonicity and low LTCs 
+in several studies [ 87–91 ], and from Figure S5 it is evident that 
+COHP of Cs2 HgPtCl6 has antibonding states under εF which 
+indicates that the material has strong anharmonicity that could 
+induce ultralow LTC. In addition, it has been reported that 
+low values of normalized − ICOHP and normalized integrated 
+crystal orbital bond index (ICOBI) are associated with low LTC 
+and high anharmonicity [ 92 ]. The normalized − ICOHP reflects 
+bond strength and lower values indicate weaker bonding, which 
+generally leads to stronger anharmonic lattice vibrations. The 
+normalized ICOBI represents the degree of covalent bonding in a 
+material. Because covalent bonds are typically stronger than ionic 
+or metallic bonds, a low normalized ICOBI value usually suggests 
+weak covalent bonding and therefore enhanced anharmonicity 
+[ 93 ]. For Cs2 HgPtCl6 , we calculated normalized − ICOHP and 
+normalized ICOBI values of 0.779 eV and 0.101, respectively. 
+These values are comparable to those reported for other low LTC 
+materials by Al-Fahdi et al. [ 92 ]. This confirms the presence of 
+strong phonon anharmonicity and weak bonding in Cs2 HgPtCl6 , 
+providing a clear explanation for its extremely low LTC. 
+To further analyze the off-diagonal contribution for Cs2 HgPtCl6 , a 
+frequency dependent phonon property matrices such as thermal 
+conductivity, velocity squared, lifetime, and heat capacity is 
+shown in Figure 7 . These matrices are generated by mapping 
+the phonon properties to their corresponding q -points along with 
+their specific frequencies. This mapping allows us to project the 
+values for these properties on a specific grid, and heat mapping 
+6of15 AdvancedScience,2026
+ 21983844, 2026, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202515766 by Csic Organización Central Om (Oficialia Mayor) (Urici), Wiley Online Library on [23/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+===== PAGE 7 =====
+FIGURE 5 Mode dependent spectral (left axis) and cumulative lattice thermal conductivity (right axis) at (a) 300 K and (b) 700 K for 3 ph and 
+3ph + 4 ph interactions. All axes are presented on a logarithmic scale for better visualization. Similarly, mode dependent scattering rates at (c) 300 K and 
+(d) 700 K for separate 3 and 4 ph interactions. 
+FIGURE 6 (a) DFT calculated potential energy surface for a representative optical phonon mode at Γ-point with corresponding frequency of ∼ 1.5 
+THz. The original potential energy of the displaced primitive cell calculated by DFT is represented by solid dark red symbols. The blue dashed line, red 
+dot line, and green solid lines represent second, third, and fourth order polynomial fitting of the potential energy landscape, respectively. The distance 
+(Å·amu1/2 ) in the plot represents the normal mode coordinates. (b) The residual curve of the potential energy by subtracting the second and third order 
+polynomial fitting from the original potential energy. 
+the whole grid system shows where the values are dominant. 
+By doing this, vivid representations of both diagonal and off- 
+diagonal parts can be observed directly in Figure 7 . This illustrates 
+that, when only three-phonon interactions are considered, total 
+thermal conductivity is mostly contributed by its diagonal values. 
+The heat map shows that the values are mostly concentrated in 
+the low frequency region, and very timid sparse diagonal values 
+can be observed along the diagonal path. For this reason, these 
+structures present a low thermal conductivity value, which has 
+a few off-diagonal contributions. Only diagonal values for this 
+case can be attributed to lifetime, which is the most dominant 
+property, and from its heat map, we can see that its value is mostly 
+AdvancedScience,2026 7of15
+ 21983844, 2026, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202515766 by Csic Organización Central Om (Oficialia Mayor) (Urici), Wiley Online Library on [23/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+===== PAGE 8 =====
+FIGURE 7 Mode dependent phonon property matrices calculated by only 3 ph process (top row) and 3ph + 4 ph process (bottom row) for 
+Cs2 HgPtCl6 . 
+concentrated on the diagonal region. On the other hand, when 
+considering both three and four phonon interactions, in Figure 7 , 
+it illustrates that the thermal conductivity values are scattered, 
+meaning the overall thermal transport has more off-diagonal 
+contributions compared to only three phonon case. In this case, 
+all the properties show an off-diagonal values present, and thus 
+it reflects in the thermal conductivity heat map. However, both 
+diagonal and off-diagonal contribution occurs in small regions, 
+and the total matrix shows a very weak contribution, and this 
+leads to ultralow thermal conductivity in this case. 
+To further validate the unprecedentedly ultralow total thermal 
+conductivity of Cs2 HgPtCl6 , we performed additional MD simu- 
+lations with specifically trained DeePMD potential on structural 
+data from Cs2 HgPtCl6 and then DynaPhoPy package is used to 
+analyze the MD trajectory data to determine phonon linewidths, 
+from which phonon lifetime are subsequently extracted [ 94 ]. To 
+ensure the consistency of the results with ShengBTE calculations, 
+DynaPhoPy requires a supercell whose dimensions must match 
+the selected q -grid. Also, it requires the second order IFC fitted 
+using the same supercell size. To this end, we used a large 6 ×6 ×
+6 supercell, totaling 2160 atoms for MD simulations and DeePMD 
+potential is used to generate the second order IFC using OLS 
+method. To verify the accuracy of this IFC, the phonon dispersion 
+curves are generated using this IFC and directly compared with 
+those obtained from the DFT-fitted IFCs, as shown in Figure 8a . 
+The phonon dispersion curve shows a great consistency of the two 
+IFCs. The trend in Figure 8d indicates that the phonon lifetimes 
+calculated using DynaPhoPy mostly fall within the range of 0.1–
+1 ps and show good agreement with the values obtained from 
+ShengBTE calculations. Subsequently, phonon group velocities 
+and heat capacity matrices are computed using harmonic approx- 
+imation implemented in ShengBTE. These data allowed the 
+calculation of both diagonal and off-diagonal LTC values to finally 
+calculate the total thermal conductivity of this material. The 
+spectral LTC distribution in Figure 8b shows generally consistent 
+frequency dependent behavior from ShengBTE and DynaPhoPy, 
+mainly in the lower frequency regions, although the cumulative 
+LTC curves by DynaPhoPy yields slightly higher κp compared to 
+ShengBTE. Figure 8c further supports this observation where the 
+mode dependent κp values are clustered in the same frequency 
+range for both cases, with main contribution to overall phonon 
+transport coming from low frequency phonon modes (less than 
+2 THz). Since this is an ultralow thermal conductive material, 
+the off-diagonal contribution is significant for this material as 
+shown in Figure 7 . So, after getting the phonon lifetime matrix 
+from DynaPhoPy, the off-diagonal values are calculated in a 
+similar way as before, and for this case we found that κc ∼ 0.5 
+Wm− 1 K− 1 at 300 K. This κc attributes to almost 70% of total 
+thermal conductivity at 300 K which is comparable to four 
+phonon results obtained from ShengBTE. Finally, the overall 
+thermal conductivity ( κtotal ) of Cs2 HgPtCl6 at 300 K including 
+the off-diagonal contributions, calculated using phonon lifetime 
+from DynaPhoPy is 0.072 Wm− 1 K− 1 , which matches perfectly 
+the value obtained from DFT + BTE approach (0.071 Wm− 1 K− 1 ), 
+validating the extremely low thermal conductivity found for 
+the material. We continued to conduct MD simulations with 
+the trained DeePMD potential for temperature ranging from 
+100 to 700 K and then use DynaPhoPy to extract the phonon 
+lifetime and subsequently obtain the temperature dependent κtotal 
+with the same procedure as above. The result is included in 
+Figure 4 for comparison. The temperature dependent κtotal by 
+DynaPhoPy + DeePMD matches well the values by DFT + BTE 
+with full consideration of 3 ph, 4 ph, and off-diagonal con- 
+tributions. The MD simulations confirm Cs2 HgPtCl6 indeed 
+possesses extremely low lattice thermal conductivity over a wide 
+temperature range. It is striking to see that the κtotal of Cs2 HgPtCl6 
+at 700 K is as low as 0.035 Wm− 1 K− 1 , which is even lower than that 
+of air at the same temperature (roughly 0.05 Wm− 1 K− 1 ). 
+3 Conclusion 
+In summary, we developed a deep learning interatomic poten- 
+tial, Elemental-SDNNFF, to enable high-throughput screening 
+of phonon transport properties in cubic double perovskites. 
+8of15 AdvancedScience,2026
+ 21983844, 2026, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202515766 by Csic Organización Central Om (Oficialia Mayor) (Urici), Wiley Online Library on [23/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+===== PAGE 9 =====
+FIGURE 8 (a) Comparison of phonon dispersion curve using second order IFCs derived from DFT calculations and DeePMD potential. 
+Comparison of thermal transport properties of Cs2 HgPtCl6 at 300 K between computation of ShengBTE and DynaPhoPy in terms of (b) spectral (left axis) 
+and cumulative (right axis) LTC as a function of frequency, (c) mode dependent LTC values, and (d) mode dependent phonon lifetime. For ShengBTE 
+results, the lifetime shown considers 3ph + 4 ph scattering. 
+By training directly on DFT-calculated forces within an active 
+learning framework, the model achieved high accuracy across 61 
+chemical elements and was applied to 9709 candidate structures, 
+from which 1597 dynamically stable compounds were identified. 
+Their lattice thermal conductivities were then predicted using 
+the phonon Boltzmann Transport Equation with both diagonal 
+(propagon) and off-diagonal (coherence) contributions. Further 
+validation with DFT calculations and inclusion of four-phonon 
+scattering revealed several compounds with ultralow LTCs ( < 0.1 
+W m− 1 K− 1 ). Notably, Cs2 HgPtCl6 was found to possess a finite 
+bandgap of 0.35 eV and a record-low LTC of 0.071 W m− 1 K− 1 at 
+room temperature, comparable to that of air. The ultralow LTC 
+of the double perovskite Cs2 HgPtCl6 is mainly attributed to three 
+factors: 1) extremely low group velocities induced by weak chem- 
+ical bonding; 2) ultrashort phonon relaxation time induced by 
+strong phonon anharmonicity in particular higher (fourth) order 
+phonon anharmonicity for phonon modes with frequency less 
+than 2 THz; and 3) both diagonal and off-diagonal contribution 
+occurring in small regions, leading to a very weak contribution 
+of the total matrix to overall thermal transport. This unprece- 
+dented result was further independently confirmed by molecular 
+dynamics simulations with deep learning interatomic potential 
+(DeePMD) and phonon lifetime analysis using DynaPhoPy. Over- 
+all, this study establishes an efficient and generalizable machine 
+learning-assisted framework for quickly screening and predicting 
+phonon transport in complex materials. It is also worth pointing 
+out that the effectiveness of the current framework is closely 
+related to the accuracy of the prediction by Elemental-SDNNFF 
+model, and Rodriguez et al. [ 33 ] have shown that it can reliably 
+capture a diverse range of crystal chemistry. Beyond discovering 
+a record-setting thermal insulator, our findings highlight the 
+promise of double perovskites as candidates for thermoelectric 
+and thermal insulation applications, and this framework can be 
+readily extended to other crystal families like single perovskites, 
+spinels, chalcogenides, and others to accelerate the discovery of 
+novel materials with extreme physical properties. 
+4 Methodology 
+4.1 DFT Training Dataset Generation 
+The entire workflow of developing deep learning Elemental- 
+SDNNFF model for discovering double perovskites with ultralow 
+thermal conductivity is presented in Figure 9 . In this study, 
+cubic double perovskites structures with different compositions 
+were acquired from Open Quantum Materials Database (OQMD) 
+[ 57 ]. Initial dataset filtration is done by screening out those 
+AdvancedScience,2026 9of15
+ 21983844, 2026, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202515766 by Csic Organización Central Om (Oficialia Mayor) (Urici), Wiley Online Library on [23/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+===== PAGE 10 =====
+FIGURE 9 Workflow of developing deep learning Elemental-SDNNFF model for discovering ultralow thermal conductivity double perovskites. 
+The blue lines represent the backbone of the workflow, whereas the orange lines represent the active learning loop. The IFCs are fitted after getting the 
+forces from the finally frozen Elemental-SDNNFF model, followed by the calculation of lattice thermal conductivity and other related phonon properties. 
+with chemical formula match double perovskites generic con- 
+figuration (ABC2 D6 ) and excluding the structures containing 
+lanthanide or actinide elements. These structures are then re- 
+optimized using DFT with our own high accuracy parameters. 
+For instance, the convergence criteria for energy and atomic force 
+are set as 10− 8 eV and 10− 4 eV/Å, respectively. For electrons the 
+product of k-points along a specific crystallographic direction of 
+the primitive cell and corresponding lattice constant in Angstrom 
+is set as 80. After structure re-optimization, further filtering is 
+done by considering formation energy. Negative formation energy 
+value increases the possibility of the stability of a structure. A total 
+of 9,709 successfully re-optimized structures is collected after the 
+filtration. Afterwards, the primitive cells are replicated by 2 ×2 ×
+2 for all structures to create the supercells, and then the atoms in 
+the supercells are randomly displaced in different directions by a 
+constant displacement of 0.03 Åusing  PHONOPY [ 95 ] package. 
+100 such displaced supercells are generated for each structure, 
+resulting in a total of 970 900 displaced supercells. High-precision 
+self-consistent field DFT calculations are performed with an 
+energy convergence threshold of 10− 6 eV. 
+4.2 Deep Learning Elemental-SDNNFF Model 
+Training 
+In this study, Elemental-SDNNFF deep learning model is trained 
+on the displaced atomic position and corresponding forces. [ 32 ] In 
+Elemental-SDNNFF model, atomic configurations are rotated by 
+nearest neighbor rule for data augmentation. [ 33 ] 16 396 atomic 
+configurations for different double perovskites are randomly 
+selected from the original pool of 970 900 displaced supercells and 
+the corresponding forces are calculated by DFT, and then these 
+16 396 configurations with 1 311 680 atomic force entries (each 
+configuration contains 80 atoms) serve as initial training dataset. 
+Six Elemental-SDNNFF models are trained in parallel with the 
+same training dataset, and after training, these six models are 
+then used for evaluating all other displaced atomic configurations 
+which were not used in the initial training, during which the 
+maximum uncertainty for forces is calculated by [ 96 ] 
+𝜀𝑖 =max 
+i 
+√ 
+⟨ 
+‖‖‖𝑓𝑚 
+𝑖 −𝑓𝑖 
+‖‖‖
+⟩ 2 
+(4) 
+10of15 AdvancedScience,2026
+ 21983844, 2026, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202515766 by Csic Organización Central Om (Oficialia Mayor) (Urici), Wiley Online Library on [23/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+===== PAGE 11 =====
+where, εi is the maximum uncertainty, 𝑓𝑚 
+𝑖 is the predicted force by 
+the trained model, and 𝑓𝑖 is the average force across all models in 
+the committee. This iterative model training process was called 
+the active learning process and the whole training process was 
+shown in Figure 9 . The model uncertainty was quantified for each 
+displaced supercell, and those with the highest uncertainty were 
+prioritized for additional DFT calculations. Approximately 670 
+such supercells were selected, and the resulting data were added 
+to the training set. The models were then fine-tuned iteratively in 
+this active learning cycle, summarized in Figure 9 . [ 70 ] When the 
+RMSE of the predicted forces compared to DFT forces converges 
+to a nearly constant value, the model is finally frozen and the final 
+published model is used for force evaluation for all remaining 
+950 467 atomic configurations, which are not used in any previous 
+rounds of the training. The final reported predicted phonon prop- 
+erties are calculated by randomly selecting 100 configurations 
+for each material among these remaining atomic configurations 
+and performing IFC fitting and then obtaining LTC as described 
+above. 
+4.3 Solving BTE for Phonon Transport Properties 
+Comprehensive phonon transport properties were obtained by 
+solving phonon BTE with IFCs as input and the calculation 
+was done by ShengBTE package. For 3 ph only, NGRID size 
+in the range of 14 × 14 × 14 to 20 × 20 × 20 were used 
+for all double perovskites, depending on the size of the lattice 
+parameters. The chosen NGRID size guarantees the total number 
+of scattering channels in the material exceeding 108 and thus 
+large enough to achieve converged LTC results. For 3ph + 4 ph 
+BTE calculation, the NGRID size has to be reduced to 6 × 6 
+× 6, due to the large number of phonon scattering channels 
+in 4 ph scattering and thus leading to significantly longer 
+computation time. For the lowest LTC material Cs2 HgPtCl6 , we 
+also tested the NGRID size of 6 × 6 × 6 for 3 ph only and got 
+almost similar LTC results as 3 ph + 4 ph. That means for this 
+specific material, the thermal conductivity is not sensitive to 
+the NGRID size for 3 ph scattering, perhaps it is because the 
+material has extremely low thermal conductivity. However, we 
+must emphasize that this conclusion might not be applicable to 
+other materials. 
+4.4 DeePMD Interatomic Potential Training 
+Initially, ab initio molecular dynamics (AIMD) simulations with 
+electron k-points sampled at Г-point only were performed for 
+the Cs2 HgPtCl6 structure at 6 different temperatures ranging 
+from 300 to 800 K in 100 K increments. Afterwards, 205 dif- 
+ferent atomic configurations are randomly sampled from each 
+AIMD simulation, resulting in a total of 1230 configurations 
+ready to use for further high precision DFT calculations. These 
+sampled structures were then re-calculated by high precision self- 
+consistent field DFT calculations with dense k-points mesh to 
+obtain the forces, energies, and virials. The process followed the 
+same general methodology outlined in the “DFT Training Dataset 
+Generation”section. All these DFT calculated data are served as 
+the input for the training set. Here, “dpa-2” [ 97 ] deep potential 
+(DP) model from DeePMD-kit package [ 98, 99 ] is employed 
+for the training. The DeepMD model is trained for 106 epochs, 
+achieving a RMSE of approximately 4 to 5 meV/Åfor  the forces 
+and 0.04 meV/atom for energies. Finally, DeePMD-kit has been 
+used to freeze the interatomic potential, which is subsequently 
+used in MD simulation performed with LAMMPS [ 100 ] package 
+to capture the dynamic behavior of Cs2 HgPtCl6 . 
+4.5 Extract Phonon Lifetime from MD Trajectory 
+For this part of the study, MD simulation is performed with 
+DeepMD-equipped LAMMPS package conducted using NVT 
+ensembles for 5000 steps to equilibrate the system at each specific 
+temperature (ranging from 100 to 700 K in 100 K increments), 
+followed by 20 000 steps using NVE ensemble to generate 
+the trajectory file. The atomic trajectories generated from the 
+NVE simulation are used as input for DynaPhoPy. DynaPhoPy 
+analyzes this trajectory file and renormalizes the force constants, 
+which is eventually used to calculate the phonon linewidth by 
+accounting anharmonic correction. [ 38 ] Finally, phonon mode 
+level lifetime is calculated by [ 94 ], 
+𝜏 = 1 
+2Γ (5) 
+where Γi s the phonon linewidth extracted from MD simu- 
+lation. The lattice thermal conductivity is then re-calculated 
+by Equation ( 1 ) with phonon frequency and group velocity 
+calculated by the renormalized force constants and relaxation 
+time obtained from Equation ( 5 ). The temperature dependent 
+thermal conductivity result obtained by this method is included 
+in Figure 4 for validation of DFT + BTE approach and denoted as 
+“DynaPhoPy + DeepMD”. 
+Author Contributions 
+M.H . conveyed the idea and designed and supervised the study. M.Z.A . 
+and A.R . developed the Elemental-SDNNFF model and performed 
+model evaluation and testing. M.Z.A . performed DeePMD training and 
+testing and extracted phonon lifetime from MD simulations using the 
+DynaPhoPy package. R.R . conducted significant DFT calculations for 
+dynamic stability validation. M.Z.A . prepared the draft of the manuscript. 
+M.H . and R.R . revised the manuscript. All authors contributed to 
+discussions and interpretation of results in the manuscript. 
+Acknowledgements 
+This work was supported by the NSF (award number 2030128, 2110033, 
+2311202, and 2320292) and supported in part by ADAPT in SC and SC 
+EPSCoR (Grant Number. 24-GC02). ADAPT in SC is funded by the 
+NSF under award number OIA-2242812. R.R. acknowledges financial 
+support by the Severo Ochoa Centers of Excellence Program under grant 
+CEX2023-001263-S, and by the Agencia Estatal de Investigación under 
+grant PID2024-162811NB-I00. Calculations were performed at Theia, an 
+AI-focused HPC cluster at the University of South Carolina supported by 
+NSF (award number 2320292), and at the Centro de Supercomputación 
+de Galicia (CESGA) and at the Barcelona Supercomputing Center 
+(BSC) within actions FI-2024-1-0012, FI-2024-2-0015, FI-2025-1-0010, and 
+FI-2025-2-0015 of the Red Española de Supercomputación (RES). 
+Conflicts of Interest 
+The authors declare no conflict of interest. 
+AdvancedScience,2026 11of15
+ 21983844, 2026, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202515766 by Csic Organización Central Om (Oficialia Mayor) (Urici), Wiley Online Library on [23/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+===== PAGE 12 =====
+Data Availability Statement 
+The data that support the findings of this study are available in the 
+supplementary material of this article. 
+References 
+1 . X. Hu, Y. Pan, J. Wang, Z. Liu, and W. Chen, “Reducing Energy Disorder 
+by Stabilizing Octahedral Lattice with Thiocyanate for Efficient and Stable 
+Sn-Pb Mixed Perovskite Solar Cells,” Nano Energy 118 (2023): 108937, 
+https://doi.org/10.1016/j.nanoen.2023.108937 . 
+2 . S. Rong, M. B. Faheem, and Y. Li, “Perovskite Single Crystals: Syn- 
+thesis, Properties, and Applications,” Journal of Electronic Science and 
+Technology 19 (2021): 100081, https://doi.org/10.1016/j.jnlest.2021.100081 . 
+3 . M. A. Riza, M. A. Ibrahim, U. C. Ahamefula, et al., “Prospects 
+and Challenges of Perovskite Type Transparent Conductive Oxides in 
+Photovoltaic Applications. Part I—Material Developments,”Solar Energy 
+137 (2016): 371–378, https://doi.org/10.1016/j.solener.2016.08.042 . 
+4 . F. Liu, S. Sidhik, M. A. Hoffbauer, et al., “Highly Efficient Photoelectric 
+Effect in Halide Perovskites for Regenerative Electron Sources,” Nature 
+Communications 12 (2021): 673, https://doi.org/10.1038/s41467-021-20954- 
+6 . 
+5 . Z. Li, B. Li, X. Wu, et al., “Organometallic-functionalized Interfaces for 
+Highly Efficient Inverted Perovskite Solar Cells,”Science 376 (1979): 416–
+420, https://doi.org/10.1126/science.abm8566 . 
+6 . Z. Xue, Y. Xu, C. Jin, Y. Liang, Z. Cai, and J. Sun, “Halide Perovskite 
+Photoelectric Artificial Synapses: Materials, Devices, and Applications,”
+Nanoscale 15 (2023): 4653–4668, https://doi.org/10.1039/D2NR06403K . 
+7 . S. Ghosh, H. Shankar, and P. Kar, “Recent Developments of Lead- 
+free Halide Double Perovskites: a New Superstar in the Optoelectronic 
+Field,” Materials Advances 3 (2022): 3742–3765, https://doi.org/10.1039/ 
+D2MA00071G . 
+8 . J. A. Christians, P. A. Miranda Herrera, and P. V. Kamat, “Transforma- 
+tion of the Excited State and Photovoltaic Efficiency of CH 3 NH 3 PbI 3 
+Perovskite Upon Controlled Exposure to Humidified Air,”Journal of the 
+American Chemical Society 137 (2015): 1530–1538, https://doi.org/10.1021/ 
+ja511132a . 
+9 . N. A. Manshor, Q. Wali, K. K. Wong, et al., “Humidity versus Photo- 
+stability of Metal Halide Perovskite Films in a Polymer Matrix,”Physical 
+Chemistry Chemical Physics 18 (2016): 21629–21639, https://doi.org/10. 
+1039/C6CP03600G . 
+10 . L. Chen, H. Jiang, Z. Luo, et al., “Enhancement of the Efficiency and 
+Thermal Stability of the Double Perovskite Cs2 AgInCl6 Single Crystal by 
+Sc Substitution,”Materials Advances 3 (2022): 4381–4386, https://doi.org/ 
+10.1039/D2MA00139J . 
+11 . M. Saniya, I. Sadiq, S. Shaheen, S. Khatoon, and T. Ahmad, “Engross- 
+ing Structural Developments of Double Perovskites for Viable Energy 
+Applications,”Materials Today Catalysis 7 (2024): 100067, https://doi.org/ 
+10.1016/j.mtcata.2024.100067 . 
+12 . E. K. Albrecht and A. J. Karttunen, “Structural Principles of Cation 
+Ordering and Octahedral Tilting in A-site Ordered Double Perovskites: 
+Ferroelectric CaMnTi2 O6 as a Model System,” Dalton Transactions 51 
+(2022): 16508–16516, https://doi.org/10.1039/D2DT02283D . 
+13 . J. S. Bechtel and A. Van der Ven, “Octahedral Tilting Instabilities in 
+Inorganic Halide Perovskites,”Physical Review Materials 2 (2018): 025401, 
+https://doi.org/10.1103/PhysRevMaterials.2.025401 . 
+14 . N. A. Kattan, S. A. Rouf, Q. Mahmood, et al., “Study of Optoelectronic 
+and Thermoelectric Properties of Double Perovskites X2 HfI6 (X = Ga, In, 
+Tl) for Renewable Energy,”Physica Scripta 98 (2023): 045814, https://doi. 
+org/10.1088/1402-4896/acc0b3 . 
+15 . Y. Cai, W. Xie, Y. T. Teng, et al., “High-throughput Computational 
+Study of Halide Double Perovskite Inorganic Compounds,” Chemistry 
+of Materials 31 (2019): 5392–5401, https://doi.org/10.1021/acs.chemmater. 
+9b00116 . 
+16 . Y. Li and K. Yang, “High-Throughput Computational Design of Halide 
+Perovskites and Beyond for Optoelectronics,” WIREs Computational 
+Molecular Science 11 (2021), https://doi.org/10.1002/wcms.1500 . 
+17 . A. Togo and I. Tanaka, “First Principles Phonon Calculations in 
+Materials Science,”Scripta Materialia 108 (2015): 1–5, https://doi.org/10. 
+1016/j.scriptamat.2015.07.021 . 
+18 . M. Babaei, “Investigation of the Properties of Lead-free Cs2NaBiX6 (X 
+= I and Br) Double Perovskites Using Density Functional Theory (DFT),”
+Optical and Quantum Electronics 56 (2024): 1449, https://doi.org/10.1007/ 
+s11082-024-07387-3 . 
+19 . N. Rahman, M. Husain, Y. Ahmad, et al., “First-principles Inves- 
+tigation of Cs2TlGaX6 (X = Cl, F) Double Perovskites: Structural 
+and Dynamical Stability, Elastic Properties, and Optoelectronic Char- 
+acteristics for Applications in Semiconductor Technology,”Optical and 
+Quantum Electronics 56 (2024): 1298, https://doi.org/10.1007/s11082-024- 
+07199-5 . 
+20 . D. Abdullah and D. C. Gupta, “Probing the Opto-electronic, Phonon 
+Spectrum, and Thermoelectric Properties of Lead-free Fluoride Per- 
+ovskites A2GeSnF6 (A = K, Rb, Cs) for Energy Harvesting Devices,”
+Scientific Reports 14 (2024): 12644, https://doi.org/10.1038/s41598-024- 
+61210-3 . 
+21 . M. Z. Kazim, M. Yaseen, A. Ghaffar, and I. A. Bhatti, “Physical 
+Properties of Ba2X IO6 (X = Ag, Na) Double Perovskite Oxides for Energy 
+Harvesting Devices,” Arabian Journal for Science and Engineering 48 
+(2023): 779–787, https://doi.org/10.1007/s13369-022-06985-1 . 
+22 . S. R. Bhandari, D. K. Yadav, B. P. Belbase, et al., “Electronic, Magnetic, 
+Optical and Thermoelectric Properties of Ca2 Cr1 − X Ni X OsO6 Double 
+Perovskites,” RSC Advances 10 (2020): 16179–16186, https://doi.org/10. 
+1039/C9RA10775D . 
+23 . H. Albalawi, G. M. Mustafa, S. Saba, et al., “Study of Optical and 
+Thermoelectric Properties of Double Perovskites Cs2KTlX6 (X = Cl, 
+Br, I) for Solar Cell and Energy Harvesting,” Materials Today Commu- 
+nications 32 (2022): 104083, https://doi.org/10.1016/j.mtcomm.2022.104 
+083 . 
+24 . M. Manzoor, M. W. Iqbal, M. Imran, et al., “Probing Direct Bandgap 
+of Double Perovskites Rb2 LiTlX6 (X = Cl, Br) and Optoelectronic 
+Characteristics for Solar Cell Applications: DFT Calculations,”Journal of 
+Materials Research and Technology 18 (2022): 4775–4785, https://doi.org/ 
+10.1016/j.jmrt.2022.04.073 . 
+25 . Y. Zhou, J. Wang, D. Luo, D. Hu, Y. Min, and Q. Xue, “Recent Progress 
+of Halide Perovskites for Thermoelectric Application,” Nano Energy 94 
+(2022): 106949, https://doi.org/10.1016/j.nanoen.2022.106949 . 
+26 . M. Hamid Elsheikh, D. A. Shnawah, M. F. M. Sabri, et al., “A Review 
+on Thermoelectric Renewable Energy: Principle Parameters that Affect 
+Their Performance,”Renewable and Sustainable Energy Reviews 30 (2014): 
+337–355, https://doi.org/10.1016/j.rser.2013.10.027 . 
+27 . J. Klarbring, O. Hellman, I. A. Abrikosov, and S. I. Simak, “Anhar- 
+monicity and Ultra-Low Thermal Conductivity in Lead-Free Halide 
+Double Perovskites,”Physical Review Letters 125 (2020): 045701, https:// 
+doi.org/10.1103/PhysRevLett.125.045701 . 
+28 . M. Sajjad, Q. Mahmood, N. Singh, and J. A. Larsson, “Ultralow 
+Lattice Thermal Conductivity in Double Perovskite Cs 2 PtI 6 : a 
+Promising Thermoelectric Material,” ACS Applied Energy Materials 3 
+(2020): 11293–11299, https://doi.org/10.1021/acsaem.0c02236 . 
+29 . F. Aslam and M. Hassan, “Structural, Electronic, Optical, Thermoelec- 
+tric, and Transport Properties of Indium-based Double Perovskite Halides 
+Cs2InAgX6 (X = Cl, Br, I) for Energy Applications,”Applied Physics A 127 
+(2021): 112, https://doi.org/10.1007/s00339- 020- 04178- x. 
+30 . H. Xie, S. Hao, J. Bao, et al., “All-Inorganic Halide Perovskites 
+as Potential Thermoelectric Materials: Dynamic Cation off-Centering 
+Induces Ultralow Thermal Conductivity,”Journal of the American Chem- 
+ical Society 142 (2020): 9553–9563, https://doi.org/10.1021/jacs.0c03427 . 
+31 . E. Haque and M. A. Hossain, “Origin of ultra-low lattice thermal 
+conductivity in Cs2 BiAgX6 (X = Cl, Br) and its impact on thermoelectric 
+12of15 AdvancedScience,2026
+ 21983844, 2026, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202515766 by Csic Organización Central Om (Oficialia Mayor) (Urici), Wiley Online Library on [23/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+===== PAGE 13 =====
+performance,”Journal of Alloys and Compounds 748 (2018): 63–72, https:// 
+doi.org/10.1016/j.jallcom.2018.03.137 . 
+32 . A. Rodriguez, Y. Liu, and M. Hu, “Spatial Density Neural Network 
+Force Fields with First-principles Level Accuracy and Application to 
+Thermal Transport,”Physical Review B 102 (2020): 035203, https://doi.org/ 
+10.1103/PhysRevB.102.035203 . 
+33 . A. Rodriguez, C. Lin, C. Shen, et al., “Unlocking Phonon Properties of 
+a Large and Diverse Set of Cubic Crystals by Indirect Bottom-up Machine 
+Learning Approach,”Communications Materials 4 (2023): 61, https://doi. 
+org/10.1038/s43246- 023- 00390-3 . 
+34 . H. Wang, L. Zhang, J. Han, and W. E, “DeePMD-kit: a Deep Learning 
+Package for Many-body Potential Energy Representation and Molecu- 
+lar Dynamics,” Computer Physics Communications 228 (2018): 178–184, 
+https://doi.org/10.1016/j.cpc.2018.03.016 . 
+35 . N. Xu, Y. Shi, Y. He, and Q. Shao, “A Deep-Learning Potential for Crys- 
+talline and Amorphous Li–Si Alloys,”The Journal of Physical Chemistry 
+C 124 (2020): 16278–16288, https://doi.org/10.1021/acs.jpcc.0c03333 . 
+36 . J. Wang, H. Shen, R. Yang, et al., “A Deep Learning Interatomic 
+Potential Developed for Atomistic Simulation of Carbon Materials,”
+Carbon 186 (2022): 1–8, https://doi.org/10.1016/j.carbon.2021.09.062 . 
+37 . T. Wen, C. Wang, M. J. Kramer, et al., “Development of a Deep 
+Machine Learning Interatomic Potential for Metalloid-Containing Pd–
+Si Compounds,”Physical Review B 100 (2019): 174101, https://doi.org/10. 
+1103/PhysRevB.100.174101 . 
+38 . A. Carreras, A. Togo, and I. D. Tanaka, “DynaPhoPy: a Code for 
+Extracting Phonon Quasiparticles from Molecular Dynamics Simula- 
+tions,”Computer Physics Communications 221 (2017): 221–234, https://doi. 
+org/10.1016/j.cpc.2017.08.017 . 
+39 . S. Vasala and M. Karppinen, “A2 B ′ B ″ O6 Perovskites: a Review,”
+Progress in Solid State Chemistry 43 (2015): 1–36, https://doi.org/10.1016/j. 
+progsolidstchem.2014.08.001 . 
+40 . G. Volonakis, M. R. Filip, A. A. Haghighirad, et al., “Lead-Free Halide 
+Double Perovskites via Heterovalent Substitution of Noble Metals,”The 
+Journal of Physical Chemistry Letters 7 (2016): 1254–1259, https://doi.org/ 
+10.1021/acs.jpclett.6b00376 . 
+41 . A. Banerjee, M. K. Awasthi, P. Maji, et al., “Double Perovskite Oxides 
+Bringing a Revelation in Oxygen Evolution Reaction Electrocatalyst 
+Design,”ChemElectroChem 10 (2023): 202201098, https://doi.org/10.1002/ 
+celc.202201098 . 
+42 . E. T. McClure, M. R. Ball, W. Windl, and P. M. Woodward, “Cs2 AgBiX6 
+(X = Br, Cl): New Visible Light Absorbing, Lead-Free Halide Perovskite 
+Semiconductors,”Chemistry of Materials 28 (2016): 1348–1354. 
+43 . L. A. Muscarella and E. M. Hutter, “Halide Double-Perovskite Semi- 
+conductors Beyond Photovoltaics,”ACS Energy Letters 7 (2022): 2128–2135, 
+https://doi.org/10.1021/acsenergylett.2c00811 . 
+44 . M. Al-Fahdi, C. Lin, C. Shen, H. Zhang, and M. Hu, “Rapid Prediction 
+of Phonon Density of States by Crystal Attention Graph Neural Net- 
+work and High-throughput Screening of Candidate Substrates for Wide 
+Bandgap Electronic Cooling,”Materials Today Physics 50 (2025): 101632, 
+https://doi.org/10.1016/j.mtphys.2024.101632 . 
+45 . M. Al-Fahdi and M. Hu, “High Throughput Substrate Screening for 
+Interfacial Thermal Management of β-Ga2 O3 by Deep Convolutional 
+Neural Network,” Journal of Applied Physics 135 (2024): 205101, https:// 
+doi.org/10.1063/5.0201699 . 
+46 . M. Al-Fahdi, K. Yuan, Y. Yao, R. Rurali, and M. Hu, “High- 
+throughput Thermoelectric Materials Screening by Deep Convolutional 
+Neural Network with Fused Orbital Field Matrix and Composition 
+Descriptors,” Applied Physics Reviews 11 (2024): 021402, https://doi.org/ 
+10.1063/5.0187855 . 
+47 . J. Ojih, C. Shen, A. Rodriguez, H. Zhang, K. Choudhary, and M. Hu, 
+“High-throughput Computational Discovery of 3218 Ultralow Thermal 
+Conductivity and Dynamically Stable Materials by Dual Machine Learn- 
+ing Models,” Journal of Materials Chemistry A 11 (2023): 24169–24183, 
+https://doi.org/10.1039/D3TA04874H . 
+48 . J. Ojih, M. Al-Fahdi, Y. Yao, J. Hu, and M. Hu, “Graph Theory 
+and Graph Neural Network Assisted High-throughput Crystal Structure 
+Prediction and Screening for Energy Conversion and Storage,” Journal 
+of Materials Chemistry A 12 (2024): 8502–8515, https://doi.org/10.1039/ 
+D3TA06190F . 
+49 . K. Kobayashi, H. Nakamura, A. Yamaguchi, M. Itakura, M. Machida, 
+and M. Okumura, “Machine Learning Potentials for Tobermorite Miner- 
+als,”Computational Materials Science 188 (2021): 110173, https://doi.org/ 
+10.1016/j.commatsci.2020.110173 . 
+50 . G. Wu, Y. Zhao, L. Zhang, J. Du, Q. Meng, and Q. Liu, “Machine 
+Learning Potential Model for Accelerating Quantum Chemistry-Driven 
+Property Prediction and Molecular Design,” AIChE Journal 71 (2025): 
+18741, https://doi.org/10.1002/aic.18741 . 
+51 . R. Wang, H. Yu, Y. Zhong, and H. Xiang, “Efficient prediction of 
+potential energy surface and physical properties with Kolmogorov-Arnold 
+Networks,”J Mater Inform 4 (2024). 
+52 . A. Rodriguez, C. Lin, H. Yang, et al., “Million-Scale Data Integrated 
+Deep Neural Network for Phonon Properties of Heuslers Spanning the 
+Periodic Table,”npj Computational Materials 9 (2023): 20, https://doi.org/ 
+10.1038/s41524- 023- 00974- 0 . 
+53 . B. Deng, P. Zhong, K. Jun, et al., “CHGNet as a Pretrained Universal 
+Neural Network Potential for Charge-Informed Atomistic Modelling,”
+Nature Machine Intelligence 5 (2023): 1031–1041, https://doi.org/10.1038/ 
+s42256- 023- 00716- 3 . 
+54 . I. Batatia, D. P. Kovács, G. N. C. Simm, C. Ortner, and G. M. Csányi, 
+“Higher Order Equivariant Message Passing Neural Networks for Fast 
+and Accurate Force Fields,” Advances in Neural Information Processing 
+Systems 35 (2022): 11423–11436. 
+55 . Y. Gong, G. Liu, Y. Xue, R. Li, and L. Meng, “A Survey on Dataset 
+Quality in Machine Learning,”Information and Software Technology 162 
+(2023): 107268, https://doi.org/10.1016/j.infsof.2023.107268 . 
+56 . A. Jain, S. P. Ong, G. Hautier, et al., “Commentary: The Materi- 
+als Project: a Materials Genome Approach to Accelerating Materials 
+Innovation,” APL Materials 1 (2013): 011002, https://doi.org/10.1063/1. 
+4812323 . 
+57 . S. Kirklin, J. E. Saal, B. Meredig, et al., “The Open Quantum Materials 
+Database (OQMD): Assessing the Accuracy of DFT Formation Energies,”
+npj Computational Materials 1 (2015): 15010, https://doi.org/10.1038/ 
+npjcompumats.2015.10 . 
+58 . B. Focassio, L. P. M. Freitas, and G. R. Schleder, “Performance 
+Assessment of Universal Machine Learning Interatomic Potentials: Chal- 
+lenges and Directions for Materials ″ Surfaces,”ACS Applied Materials & 
+Interfaces 17 (2024): 13111–13121. 
+59 . F. Zhou, W. Nielson, Y. Xia, and V. Ozolin , š, “Compr essive Sensing 
+Lattice Dynamics. I. General Formalism,”Physical Review B 100 (2019): 
+184308, https://doi.org/10.1103/PhysRevB.100.184308 . 
+60 . M. Z. Anam, O. Aghoghovbia, M. Al-Fahdi, L. Kong, V. Fung, 
+and M. Hu, “A Comprehensive Assessment and Benchmark Study of 
+Large Atomistic Foundation Models for Phonons,” Advanced Intelligent 
+Discovery (2025): 202500075, https://doi.org/10.1002/aidi.202500075 . 
+61 . Z. Zhang, Y. Guo, M. Bescond, J. Chen, M. Nomura, and S. Volz, “How 
+Coherence Is Governing Diffusion Heat Transfer in Amorphous Solids,”
+npj Computational Materials 8 (2022): 96, https://doi.org/10.1038/s41524- 
+022-00776-w. 
+62 . S. Yue, T. Ouyang, and M. Hu, “Diameter Dependence of Lattice 
+Thermal Conductivity of Single-Walled Carbon Nanotubes: Study from 
+Ab Initio,” Scientific Reports 5 (2015): 15440, https://doi.org/10.1038/ 
+srep15440 . 
+63 . K. Yuan, X. Zhang, D. Tang, and M. Hu, “Anomalous Pressure Effect 
+on the Thermal Conductivity of ZnO, GaN, and AlN from First-principles 
+AdvancedScience,2026 13of15
+ 21983844, 2026, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202515766 by Csic Organización Central Om (Oficialia Mayor) (Urici), Wiley Online Library on [23/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+===== PAGE 14 =====
+Calculations,”Physical Review B 98 (2018): 144303, https://doi.org/10.1103/ 
+PhysRevB.98.144303 . 
+64 . T. Ishibe, R. Okuhata, T. Kaneko, et al., “Heat Transport Through 
+Propagon-Phonon Interaction in Epitaxial Amorphous-crystalline Mul- 
+tilayers,” Communications Physics 4 (2021): 153, https://doi.org/10.1038/ 
+s42005- 021- 00653- w. 
+65 . Z. Wang, G. Chen, X. Zhang, and D. Tang, “The First-principles 
+and BTE Investigation of Phonon Transport in 1T-TiSe2 ,” Physical 
+Chemistry Chemical Physics 23 (2021): 1627–1638, https://doi.org/10.1039/ 
+D0CP06333A . 
+66 . W. Li, J. Carrete, N. A. Katcho, and N. Mingo, “ShengBTE: a Solver 
+of the Boltzmann Transport Equation for Phonons,” Computer Physics 
+Communications 185 (2014): 1747–1758, https://doi.org/10.1016/j.cpc.2014. 
+02.015 . 
+67 . X. Wang, Z. Gao, G. Zhu, et al., “Role of High-order Anharmonicity 
+and off-diagonal Terms in Thermal Conductivity: a Case Study of 
+Multiphase CsPbBr3 ,”Physical Review B 107 (2023): 214308. 
+68 . J. Yue, J. Zheng, J. Li, et al., “Ultralow Glassy Thermal Conductivity 
+and Controllable, Promising Thermoelectric Properties in Crystalline o - 
+CsCu5 S3 ,”ACS Appl Mater Interfaces 16 (2024): 20597–20609, https://doi. 
+org/10.1021/acsami.4c02097 . 
+69 . J. Zheng, C. Lin, C. Lin, G. Hautier, R. Guo, and B. Huang, 
+“Unravelling Ultralow Thermal Conductivity in Perovskite Cs2AgBiBr6: 
+Dominant Wave-Like Phonon Tunnelling and Strong Anharmonicity,”
+npj Computational Materials 10 (2024): 30, https://doi.org/10.1038/s41524- 
+024- 01211- y. 
+70 . Y. Xia, K. Pal, X. Hua, et al., “High-Throughput Study of Lattice 
+Thermal Conductivity in Binary Rocksalt and Zinc Blende Compounds 
+Including Higher-Order Anharmonicity,” Physical Review X 10 (2020): 
+041029. 
+71 . M. Simoncelli, N. Marzari, and F. Mauri, “Unified Theory of Thermal 
+Transport in Crystals and Glasses,” Nature Physics 15 (2019): 809–813, 
+https://doi.org/10.1038/s41567- 019- 0520- x. 
+72 . J. Ojih, C. Shen, A. Rodriguez, H. Zhang, K. Choudhary, and M. Hu, 
+“High-throughput Computational Discovery of 3218 Ultralow Thermal 
+Conductivity and Dynamically Stable Materials by Dual Machine Learn- 
+ing Models,” Journal of Materials Chemistry A 11 (2023): 24169–24183, 
+https://doi.org/10.1039/D3TA04874H . 
+73 . Y. Luo, M. Li, H. Yuan, H. Liu, and Y. Fang, “Predicting Lattice 
+Thermal Conductivity via Machine Learning: a Mini Review,” npj 
+Computational Materials 9 (2023): 4, https://doi.org/10.1038/s41524-023- 
+00964-2 . 
+74 . Y. Srivastava and A. Jain, “End-to-end Material Thermal Conductivity 
+Prediction through Machine Learning,” Journal of Applied Physics 134 
+(2023), https://doi.org/10.1063/5.0183513 . 
+75 . L. Lindsay, D. A. Broido, and T. L. Reinecke, “First-Principles 
+Determination of Ultrahigh Thermal Conductivity of Boron Arsenide: 
+a Competitor for Diamond?,” Physical Review Letters 111 (2013): 025901, 
+https://doi.org/10.1103/PhysRevLett.111.025901 . 
+76 . S. Tamura, Y. Tanaka, and H. J. Maris, “Phonon Group Velocity and 
+Thermal Conduction in Superlattices,”Physical Review B 60 (1999): 2627–
+2630, https://doi.org/10.1103/PhysRevB.60.2627 . 
+77 . G. Kumar, F. G. Van Gessel, D. C. Elton, and P. W. Chung, “Phonon 
+Lifetimes and Thermal Conductivity of the Molecular Crystal α-RDX,”
+MRS Advances 4 (2019): 2191–2199, https://doi.org/10.1557/adv.2019.278 . 
+78 . D. L. Nika, E. P. Pokatilov, A. S. Askerov, and A. A. Balandin, “Phonon 
+Thermal Conduction in Graphene: Role of Umklapp and Edge Roughness 
+Scattering,” Physical Review B 79 (2009): 155413, https://doi.org/10.1103/ 
+PhysRevB.79.155413 . 
+79 . A. She, Y. Zhao, J. Ni, S. Meng, and Z. Dai, “Investigation on Transport 
+Properties and Anomalously Heat-carrying Optical Phonons in KXY (X = 
+Ca, Mg; Y = Sb, Bi),”International Journal of Heat and Mass Transfer 209 
+(2023): 124132, https://doi.org/10.1016/j.ijheatmasstransfer.2023.124132 . 
+80 . T. Feng, L. Lindsay, and X. Ruan, “Four-phonon Scattering Signifi- 
+cantly Reduces Intrinsic Thermal Conductivity of Solids,”Physical Review 
+B 96 (2017): 161201, https://doi.org/10.1103/PhysRevB.96.161201 . 
+81 . X. Yang, Y. Chen, Y. Zheng, et al., “Understanding the Importance 
+of Four-phonon Scattering in Low-symmetry Monolayer 1T ′ -ReS2 Using 
+Machine Learning Potential,”Applied Physics Letters 124 (2024): 072204, 
+https://doi.org/10.1063/5.0190570 . 
+82 . Z. Guo, Z. Han, A. Alkandari, K. Khot, and X. Ruan, “First-principles 
+Prediction of Thermal Conductivity of Bulk Hexagonal Boron Nitride,”
+Applied Physics Letters 124 (2024), https://doi.org/10.1063/5.0210935 . 
+83 . X. Chen, E. Zhang, D. Wu, and K. Chen, “Strain-Induced Medium- 
+Temperature Thermoelectric Performance of Cu4 TiSe4 ,”Physical Review 
+Applied 19 (2023): 044052. 
+84 . T. Feng and X. Ruan, “Quantum Mechanical Prediction of Four- 
+phonon Scattering Rates and Reduced Thermal Conductivity of Solids,”
+Physical Review B 93 (2016): 045202, https://doi.org/10.1103/PhysRevB.93. 
+045202 . 
+85 . J. Yue, J. Zheng, X. Shen, et al., “Diffusion-Dominated Thermal 
+Transport Crossover from Ordered to Liquid-Like Cu3 BiS3 : The Negligible 
+Role of Ion Hopping,”Small 21 (2025): 06386. 
+86 . S. Yue, X. Zhang, G. Qin, S. R. Phillpot, and M. Hu, “Metric for 
+Strong Intrinsic Fourth-order Phonon Anharmonicity,”Physical Review 
+B 95 (2017): 195203, https://doi.org/10.1103/PhysRevB.95.195203 . 
+87 . Z. Yang, W. Ning, A. Rodriguez, et al., “Anti-bonding Mediated 
+Record Low and Comparable-to-Air Lattice Thermal Conductivity of Two 
+Metallic Crystals,”Journal of Materials Chemistry C 11 (2023): 15657–15668, 
+https://doi.org/10.1039/D3TC03064D . 
+88 . K. Yuan, X. Zhang, Z. Chang, D. Tang, and M. Hu, “Antibonding 
+Induced Anharmonicity Leading to Ultralow Lattice Thermal Conductiv- 
+ity and Extraordinary Thermoelectric Performance in CsK2 X (X = Sb, 
+Bi),”Journal of Materials Chemistry C 10 (2022): 15822–15832, https://doi. 
+org/10.1039/D2TC03356A . 
+89 . J. Ding, T. Lanigan-Atkins, M. Calderón-Cueva, et al., “Soft Anhar- 
+monic Phonons and Ultralow Thermal Conductivity in Mg3 (Sb, Bi)2 
+Thermoelectrics,”Science Advances 7 (2021): eabg1449, https://doi.org/10. 
+1126/sciadv.abg1449 . 
+90 . J. Yuan, Y. Chen, and B. Liao, “Lattice Dynamics and Thermal 
+Transport in Semiconductors with Anti-Bonding Valence Bands,”Journal 
+of the American Chemical Society 145 (2023): 18506–18515. 
+91 . J. He, Y. Xia, W. Lin, et al., “Accelerated Discovery and Design 
+of Ultralow Lattice Thermal Conductivity Materials Using Chemical 
+Bonding Principles,”Advanced Functional Materials 32 (2022): 2108532. 
+92 . M. Al-Fahdi, R. Rurali, J. Hu, C. Wolverton, and M. Hu, “Accel- 
+erated Discovery of Extreme Lattice Thermal Conductivity by Crystal 
+Graph Attention Networks and Chemical Bonding,” npj Computational 
+Materials 12 (2026): 8, https://doi.org/10.1038/s41524- 025- 01871- 4 . 
+93 . M. V. Vedernikov, “The Thermoelectric Powers of Transition Metals 
+at High Temperature,”Advances in Physics 18 (1969): 337–370, https://doi. 
+org/10.1080/00018736900101317 . 
+94 . G. Kumar, F. G. Van Gessel, D. C. Elton, and P. W. Chung, “Phonon 
+Lifetimes and Thermal Conductivity of the Molecular Crystal α-RDX,”
+MRS Advances 4 (2019): 2191–2199, https://doi.org/10.1557/adv.2019.278 . 
+95 . A. Togo, “First-principles Phonon Calculations with Phonopy and 
+Phono3py,” Journal of the Physical Society of Japan 92 (2023): 012001, 
+https://doi.org/10.7566/JPSJ.92.012001 . 
+96 . L. Zhang, D. Lin, H. Wang, R. Car, and W. E, “Active Learning 
+of Uniformly Accurate Interatomic Potentials for Materials Simula- 
+tion,”Physical Review Materials 3 (2019): 023804, https://doi.org/10.1103/ 
+PhysRevMaterials.3.023804 . 
+97 . D. Zhang, X. Liu, X. Zhang, et al., “DPA-2: a Large Atomic Model as a 
+Multi-task Learner,”npj Computational Materials 10 (2024): 293, https:// 
+doi.org/10.1038/s41524-024- 01493- 2 . 
+14of15 AdvancedScience,2026
+ 21983844, 2026, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202515766 by Csic Organización Central Om (Oficialia Mayor) (Urici), Wiley Online Library on [23/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+===== PAGE 15 =====
+98 . L. Zhang, J. Han, H. Wang, R. Car, and W. E, “Deep Potential 
+Molecular Dynamics: A Scalable Model with the Accuracy of Quantum 
+Mechanics,”Physical Review Letters 120 (2018): 143001, https://doi.org/10. 
+1103/PhysRevLett.120.143001 . 
+99 . Y. Zhang, H. Wang, W. Chen, et al., “DP-GEN: a Concurrent Learning 
+Platform for the Generation of Reliable Deep Learning Based Potential 
+Energy Models,” Computer Physics Communications 253 (2020): 107206, 
+https://doi.org/10.1016/j.cpc.2020.107206 . 
+100 . A. P. Thompson, H. M. Aktulga, R. Berger, et al., “LAMMPS—A Flex- 
+ible Simulation Tool for Particle-based Materials Modeling at the Atomic, 
+Meso, and Continuum Scales,” Computer Physics Communications 271 
+(2022): 108171, https://doi.org/10.1016/j.cpc.2021.108171 . 
+Supporting Information 
+Additional supporting information can be found online in the Supporting 
+Information section. 
+Supporting File : advs73904-sup-0001-SuppMat.docx. 
+AdvancedScience,2026 15of15
+ 21983844, 2026, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202515766 by Csic Organización Central Om (Oficialia Mayor) (Urici), Wiley Online Library on [23/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

@@ -1,0 +1,178 @@
+{
+  "Zr": {
+    "metal": "Zr",
+    "formula": "ZrO2",
+    "valence": 4,
+    "material_id": "mp-2858",
+    "space_group": "P2_1/c",
+    "num_sites": 12,
+    "energy_above_hull": 0.0,
+    "source": "mp_api",
+    "cif": "Zr_ZrO2.cif"
+  },
+  "Hf": {
+    "metal": "Hf",
+    "formula": "HfO2",
+    "valence": 4,
+    "material_id": "mp-352",
+    "space_group": "P2_1/c",
+    "num_sites": 12,
+    "energy_above_hull": 0.0,
+    "source": "mp_api",
+    "cif": "Hf_HfO2.cif"
+  },
+  "Ce": {
+    "metal": "Ce",
+    "formula": "CeO2",
+    "valence": 4,
+    "material_id": "mp-20194",
+    "space_group": "Fm-3m",
+    "num_sites": 3,
+    "energy_above_hull": 0.0,
+    "source": "mp_api",
+    "cif": "Ce_CeO2.cif"
+  },
+  "Y": {
+    "metal": "Y",
+    "formula": "Y2O3",
+    "valence": 3,
+    "material_id": "mp-2652",
+    "space_group": "Ia-3",
+    "num_sites": 40,
+    "energy_above_hull": 0.0,
+    "source": "mp_api",
+    "cif": "Y_Y2O3.cif"
+  },
+  "La": {
+    "metal": "La",
+    "formula": "La2O3",
+    "valence": 3,
+    "material_id": "mp-1968",
+    "space_group": "P-3m1",
+    "num_sites": 5,
+    "energy_above_hull": 0.0,
+    "source": "mp_api",
+    "cif": "La_La2O3.cif"
+  },
+  "Sm": {
+    "metal": "Sm",
+    "formula": "Sm2O3",
+    "valence": 3,
+    "material_id": "mp-218",
+    "space_group": "Ia-3",
+    "num_sites": 40,
+    "energy_above_hull": 0.0,
+    "source": "mp_api",
+    "cif": "Sm_Sm2O3.cif"
+  },
+  "Gd": {
+    "metal": "Gd",
+    "formula": "Gd2O3",
+    "valence": 3,
+    "material_id": "mp-504886",
+    "space_group": "Ia-3",
+    "num_sites": 40,
+    "energy_above_hull": 0.0,
+    "source": "mp_api",
+    "cif": "Gd_Gd2O3.cif"
+  },
+  "Dy": {
+    "metal": "Dy",
+    "formula": "Dy2O3",
+    "valence": 3,
+    "material_id": "mp-2345",
+    "space_group": "Ia-3",
+    "num_sites": 40,
+    "energy_above_hull": 0.0,
+    "source": "mp_api",
+    "cif": "Dy_Dy2O3.cif"
+  },
+  "Ho": {
+    "metal": "Ho",
+    "formula": "Ho2O3",
+    "valence": 3,
+    "material_id": "mp-812",
+    "space_group": "Ia-3",
+    "num_sites": 40,
+    "energy_above_hull": 0.0,
+    "source": "mp_api",
+    "cif": "Ho_Ho2O3.cif"
+  },
+  "Er": {
+    "metal": "Er",
+    "formula": "Er2O3",
+    "valence": 3,
+    "material_id": "mp-679",
+    "space_group": "Ia-3",
+    "num_sites": 40,
+    "energy_above_hull": 0.0,
+    "source": "mp_api",
+    "cif": "Er_Er2O3.cif"
+  },
+  "Tm": {
+    "metal": "Tm",
+    "formula": "Tm2O3",
+    "valence": 3,
+    "material_id": "mp-1767",
+    "space_group": "Ia-3",
+    "num_sites": 40,
+    "energy_above_hull": 0.0,
+    "source": "mp_api",
+    "cif": "Tm_Tm2O3.cif"
+  },
+  "Yb": {
+    "metal": "Yb",
+    "formula": "Yb2O3",
+    "valence": 3,
+    "material_id": "mp-2814",
+    "space_group": "Ia-3",
+    "num_sites": 40,
+    "energy_above_hull": 0.0,
+    "source": "mp_api",
+    "cif": "Yb_Yb2O3.cif"
+  },
+  "Lu": {
+    "metal": "Lu",
+    "formula": "Lu2O3",
+    "valence": 3,
+    "material_id": "mp-1427",
+    "space_group": "Ia-3",
+    "num_sites": 40,
+    "energy_above_hull": 0.0,
+    "source": "mp_api",
+    "cif": "Lu_Lu2O3.cif"
+  },
+  "Nb": {
+    "metal": "Nb",
+    "formula": "Nb2O5",
+    "valence": 5,
+    "material_id": "mp-1595",
+    "space_group": "C2/m",
+    "num_sites": 7,
+    "energy_above_hull": 0.007537548265307947,
+    "source": "mp_api",
+    "cif": "Nb_Nb2O5.cif"
+  },
+  "Mo": {
+    "metal": "Mo",
+    "formula": "MoO3",
+    "valence": 6,
+    "material_id": "mp-715584",
+    "space_group": "Pc",
+    "num_sites": 16,
+    "energy_above_hull": 0.0,
+    "source": "mp_api",
+    "cif": "Mo_MoO3.cif"
+  },
+  "W": {
+    "metal": "W",
+    "formula": "WO3",
+    "valence": 6,
+    "material_id": "mp-2383161",
+    "space_group": "Pbcn",
+    "num_sites": 32,
+    "energy_above_hull": 0.0,
+    "source": "mp_api",
+    "cif": "W_WO3.cif"
+  }
+}

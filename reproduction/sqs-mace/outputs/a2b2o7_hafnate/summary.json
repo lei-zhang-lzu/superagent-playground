@@ -1,0 +1,9 @@
+{
+  "pipeline": "a2b2o7_hafnate",
+  "n_queue": 20,
+  "delta_O": 0.25,
+  "o_per_cation": 1.75,
+  "n_done": 20,
+  "n_pyrochlore_lower": 2,
+  "note": "Standalone A2B2O7 pyrochlore vs fluorite. Not the fluorite HEO Ce-lock screen."
+}

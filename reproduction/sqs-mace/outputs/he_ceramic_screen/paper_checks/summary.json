@@ -1,0 +1,24 @@
+{
+  "n5_loo_labeled": 4,
+  "n5_loo_fail": 2,
+  "n5_loo_fail_tags": [
+    "YDy",
+    "YSm"
+  ],
+  "DyEr_survives_every_n5_loo": true,
+  "TS_n5_1773K_meV": 245.8984844399931,
+  "TSunmix_n5_1773K_meV": 102.82630205828809,
+  "gild_dense_kappa_vs_gamma_M": [
+    {
+      "re_tag": "YYb",
+      "kappa_WmK": 1.29,
+      "gamma_M": 0.08203063437381973
+    },
+    {
+      "re_tag": "YGd",
+      "kappa_WmK": 1.61,
+      "gamma_M": 0.07414663956883405
+    }
+  ],
+  "note": "LOO uses experimental.single_phase only. Energy box is an envelope, not a classifier: setters fail their own LOO box. dF = dE - TΔS at 1273/1773 K; S_ord=0 is the maximum disorder advantage. Gild 2018 Table 1 TDTR. RANK_COL unchanged."
+}

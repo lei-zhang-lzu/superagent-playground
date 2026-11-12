@@ -1,0 +1,146 @@
+{
+  "pdf": "docs\\paper\\figures\\fig6_sd_vs_gamma_clusters.pdf",
+  "auditable": true,
+  "verdict": "FIX BEFORE DELIVERY",
+  "page_count": 1,
+  "visible_text_box_count": 22,
+  "text_trace_count": 22,
+  "stroke_path_count": 553,
+  "filled_region_count": 550,
+  "image_region_count": 0,
+  "summary": {
+    "fail": 3,
+    "warn": 2,
+    "contained_fill_overlays": 3,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 2 stroked path(s)",
+      "text": "YDy",
+      "text_bbox": [
+        331.7550964355469,
+        57.51911544799805,
+        348.8100891113281,
+        66.51911926269531
+      ],
+      "other_text": null,
+      "other_bbox": [
+        49.71562576293945,
+        7.20001220703125,
+        517.8756103515625,
+        355.1724853515625
+      ],
+      "object_count": 2,
+      "object_indexes": [
+        12,
+        33
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 2 stroked path(s)",
+      "text": "YGd",
+      "text_bbox": [
+        356.39068603515625,
+        59.2788200378418,
+        374.0795593261719,
+        68.27882385253906
+      ],
+      "other_text": null,
+      "other_bbox": [
+        49.71562576293945,
+        16.757781982421875,
+        517.8756103515625,
+        167.73890686035156
+      ],
+      "object_count": 2,
+      "object_indexes": [
+        33,
+        40
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "YSm",
+      "text_bbox": [
+        379.4131774902344,
+        69.10755920410156,
+        398.3501892089844,
+        78.10755920410156
+      ],
+      "other_text": null,
+      "other_bbox": [
+        390.19561767578125,
+        7.20001220703125,
+        390.19561767578125,
+        355.1724853515625
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        14
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "YGd",
+      "text_bbox": [
+        356.39068603515625,
+        59.2788200378418,
+        374.0795593261719,
+        68.27882385253906
+      ],
+      "other_text": null,
+      "other_bbox": [
+        195.384033203125,
+        16.757781982421875,
+        373.4093017578125,
+        167.73890686035156
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        40
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "YLa",
+      "text_bbox": [
+        451.7379455566406,
+        75.74693298339844,
+        466.7679443359375,
+        84.74693298339844
+      ],
+      "other_text": null,
+      "other_bbox": [
+        353.0961608886719,
+        82.59442138671875,
+        471.26727294921875,
+        246.3627166748047
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        41
+      ]
+    }
+  ]
+}

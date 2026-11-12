@@ -1,0 +1,19 @@
+{
+  "_comment": "Cation MSD from WAE-GAD-TERM-new/data/dft_index.json (AIMD). Lower dft_msd_cations_a2 = more stable.",
+  "AIMD_MSD_CATIONS_POS_MAX": 0.055,
+  "AIMD_MSD_CATIONS_NEG_MIN": 0.075,
+  "records": {
+    "ZrHfCeYSm": {
+      "dft_msd_cations_a2": 0.0602098065493536,
+      "dft_source": "aimd"
+    },
+    "ZrHfCeYYb": {
+      "dft_msd_cations_a2": 0.0519841784275597,
+      "dft_source": "aimd"
+    },
+    "ZrHfYDyTm": {
+      "dft_msd_cations_a2": 0.0406700746605855,
+      "dft_source": "aimd"
+    }
+  }
+}

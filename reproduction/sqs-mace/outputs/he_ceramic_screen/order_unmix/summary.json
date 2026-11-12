@@ -1,0 +1,9 @@
+{
+  "delta_O": null,
+  "delta_rule": "0.5*(n-3)/n",
+  "n_formulas": 19,
+  "n_cells": 77,
+  "rank_col_unchanged": "radius_SD_A",
+  "not_a_gate": true,
+  "note": "Fluorite is the target lattice. Checks are 0 K order (pyrochlore-like / delta-like) and unmixing to (ZrHfCe)O2 fluorite + C-type RE2O3 at the charge-compensating delta 0.5*(n-3)/n with x_host=3/n. Does not rewrite pass_gate or radius_SD_A."
+}

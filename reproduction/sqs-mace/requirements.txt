@@ -1,0 +1,12 @@
+numpy
+pandas
+pymatgen
+ase
+torch
+mace-torch
+python-pptx
+python-docx
+# optional: CHGNet Yb diagnostic
+# chgnet
+# 方案 D 文献向量（官方 mat2vec）
+gensim

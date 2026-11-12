@@ -1,0 +1,4 @@
+metals,role,has_Yb,cif,rank_eligible
+Y-Dy-Ho-Er-Tm,from_empty_score0_greedy,False,F:\cursor_project\cursor_project\Chemeleon2\outputs\he_ceramic_screen\emix_surrogate\sqs_mace\cifs\YDyHoErTm_sqs_relaxed.cif,True
+Zr-Hf-Ce-Tm-Lu,basin_no_Yb,False,F:\cursor_project\cursor_project\Chemeleon2\outputs\he_ceramic_screen\fluorite_sqs\cifs\ZrHfCeTmLu_sqs_relaxed.cif,True
+Zr-Hf-Ce-Ho-Tm-Lu,exp_single_phase,False,F:\cursor_project\cursor_project\Chemeleon2\outputs\he_ceramic_screen\fluorite_sqs\cifs\ZrHfCeHoTmLu_sqs_relaxed.cif,True

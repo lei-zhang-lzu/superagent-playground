@@ -1,0 +1,22 @@
+{
+  "pipeline": "a2b2o7_hafnate",
+  "n_descriptors": 252,
+  "n_ladder": 20,
+  "n_pyrochlore_lower": 2,
+  "n_fluorite_lower": 18,
+  "dE_median_meV": -134.6,
+  "dE_min_meV": -253.5,
+  "dE_max_meV": 21.7,
+  "spearman_dE_vs_delta_r": 0.206,
+  "spearman_dE_vs_r": 0.06,
+  "fan_box_median_dE_meV": -95.1,
+  "outside_fan_median_dE_meV": -152.4,
+  "near_degenerate_abs50_meV": [
+    "SmDyHoErYb",
+    "LaSmGdHoEr",
+    "YLaHoYbLu",
+    "LaSmTmYbLu"
+  ],
+  "fill_fan_box_123": false,
+  "reason": "Ladder ΔE does not track δ_r; Fan box is not a degeneracy classifier."
+}

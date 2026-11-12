@@ -1,0 +1,14 @@
+{
+  "pipeline": "a2b2o7_hafnate",
+  "n_pool": 10,
+  "n_formulas": 252,
+  "n_ladder": 20,
+  "r_min": 1.4014084507042253,
+  "r_max": 1.503661971830986,
+  "delta_r_min": 1.1447663360798717,
+  "delta_r_max": 6.809185574221438,
+  "n_subramanian_P": 103,
+  "n_fan_box": 123,
+  "n_holdout": 2,
+  "note": "Descriptors only. Energy is the \u03b4_r ladder, not 1773 K gate."
+}

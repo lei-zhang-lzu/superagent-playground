@@ -1,0 +1,841 @@
+{
+  "endmember_fluorite|Zr|d0.0000": {
+    "energy_eV": -113.1335203077372,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Zr_fluorite_relaxed.cif",
+    "e_per_cation_eV": -28.2833800769343
+  },
+  "endmember_gs|Zr|d0.0000": {
+    "energy_eV": -114.00202426030543,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Zr_gs_relaxed.cif",
+    "e_per_cation_eV": -28.500506065076358
+  },
+  "endmember_fluorite|Hf|d0.0000": {
+    "energy_eV": -121.2540032434905,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Hf_fluorite_relaxed.cif",
+    "e_per_cation_eV": -30.313500810872625
+  },
+  "endmember_gs|Hf|d0.0000": {
+    "energy_eV": -122.12205405837418,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Hf_gs_relaxed.cif",
+    "e_per_cation_eV": -30.530513514593544
+  },
+  "endmember_fluorite|Ce|d0.0000": {
+    "energy_eV": -104.77202853272823,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Ce_fluorite_relaxed.cif",
+    "e_per_cation_eV": -26.193007133182057
+  },
+  "endmember_gs|Ce|d0.0000": {
+    "energy_eV": -26.192770914158423,
+    "relaxed": true,
+    "n_atoms_relaxed": 3,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Ce_gs_relaxed.cif",
+    "e_per_cation_eV": -26.192770914158423
+  },
+  "endmember_fluorite|Y|d0.0000": {
+    "energy_eV": -97.70139509066169,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Y_fluorite_relaxed.cif",
+    "e_per_cation_eV": -24.425348772665423
+  },
+  "endmember_gs|Y|d0.0000": {
+    "energy_eV": -364.47883455796796,
+    "relaxed": true,
+    "n_atoms_relaxed": 40,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Y_gs_relaxed.cif",
+    "e_per_cation_eV": -22.779927159872997
+  },
+  "endmember_fluorite|La|d0.0000": {
+    "energy_eV": -91.49212108039649,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_La_fluorite_relaxed.cif",
+    "e_per_cation_eV": -22.87303027009912
+  },
+  "endmember_gs|La|d0.0000": {
+    "energy_eV": -41.90814088788326,
+    "relaxed": true,
+    "n_atoms_relaxed": 5,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_La_gs_relaxed.cif",
+    "e_per_cation_eV": -20.95407044394163
+  },
+  "endmember_fluorite|Sm|d0.0000": {
+    "energy_eV": -90.22452225195215,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Sm_fluorite_relaxed.cif",
+    "e_per_cation_eV": -22.556130562988038
+  },
+  "endmember_gs|Sm|d0.0000": {
+    "energy_eV": -332.2370384780315,
+    "relaxed": true,
+    "n_atoms_relaxed": 40,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Sm_gs_relaxed.cif",
+    "e_per_cation_eV": -20.764814904876967
+  },
+  "endmember_fluorite|Gd|d0.0000": {
+    "energy_eV": -128.14955569445968,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Gd_fluorite_relaxed.cif",
+    "e_per_cation_eV": -32.03738892361492
+  },
+  "endmember_gs|Gd|d0.0000": {
+    "energy_eV": -483.367257252492,
+    "relaxed": true,
+    "n_atoms_relaxed": 40,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Gd_gs_relaxed.cif",
+    "e_per_cation_eV": -30.21045357828075
+  },
+  "endmember_fluorite|Dy|d0.0000": {
+    "energy_eV": -90.6426345424031,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Dy_fluorite_relaxed.cif",
+    "e_per_cation_eV": -22.660658635600775
+  },
+  "endmember_gs|Dy|d0.0000": {
+    "energy_eV": -336.2858252901868,
+    "relaxed": true,
+    "n_atoms_relaxed": 40,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Dy_gs_relaxed.cif",
+    "e_per_cation_eV": -21.017864080636674
+  },
+  "endmember_fluorite|Ho|d0.0000": {
+    "energy_eV": -90.81668677203203,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Ho_fluorite_relaxed.cif",
+    "e_per_cation_eV": -22.704171693008007
+  },
+  "endmember_gs|Ho|d0.0000": {
+    "energy_eV": -337.03532486849326,
+    "relaxed": true,
+    "n_atoms_relaxed": 40,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Ho_gs_relaxed.cif",
+    "e_per_cation_eV": -21.06470780428083
+  },
+  "endmember_fluorite|Er|d0.0000": {
+    "energy_eV": -90.89659952271431,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Er_fluorite_relaxed.cif",
+    "e_per_cation_eV": -22.724149880678578
+  },
+  "endmember_gs|Er|d0.0000": {
+    "energy_eV": -337.7958454540318,
+    "relaxed": true,
+    "n_atoms_relaxed": 40,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Er_gs_relaxed.cif",
+    "e_per_cation_eV": -21.112240340876987
+  },
+  "endmember_fluorite|Tm|d0.0000": {
+    "energy_eV": -90.79498294750256,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Tm_fluorite_relaxed.cif",
+    "e_per_cation_eV": -22.69874573687564
+  },
+  "endmember_gs|Tm|d0.0000": {
+    "energy_eV": -337.6766714780964,
+    "relaxed": true,
+    "n_atoms_relaxed": 40,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Tm_gs_relaxed.cif",
+    "e_per_cation_eV": -21.104791967381026
+  },
+  "endmember_fluorite|Yb|d0.0000": {
+    "energy_eV": -66.29943284932807,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Yb_fluorite_relaxed.cif",
+    "e_per_cation_eV": -16.574858212332018
+  },
+  "endmember_gs|Yb|d0.0000": {
+    "energy_eV": -234.86197353286082,
+    "relaxed": true,
+    "n_atoms_relaxed": 40,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Yb_gs_relaxed.cif",
+    "e_per_cation_eV": -14.678873345803801
+  },
+  "endmember_fluorite|Lu|d0.0000": {
+    "energy_eV": -90.9266631172876,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Lu_fluorite_relaxed.cif",
+    "e_per_cation_eV": -22.7316657793219
+  },
+  "endmember_gs|Lu|d0.0000": {
+    "energy_eV": -339.5416636395001,
+    "relaxed": true,
+    "n_atoms_relaxed": 40,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Lu_gs_relaxed.cif",
+    "e_per_cation_eV": -21.221353977468755
+  },
+  "pair|Hf|Zr|d0.0000": {
+    "energy_eV": -117.15855376859926,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/ZrHf_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -29.289638442149815
+  },
+  "pair|Ce|Zr|d0.0000": {
+    "energy_eV": -108.67814575919378,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/ZrCe_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -27.169536439798446
+  },
+  "pair|Y|Zr|d0.0000": {
+    "energy_eV": -105.408964975369,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/ZrY_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -26.35224124384225
+  },
+  "pair|La|Zr|d0.0000": {
+    "energy_eV": -101.63623623762032,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/ZrLa_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -25.40905905940508
+  },
+  "pair|Sm|Zr|d0.0000": {
+    "energy_eV": -101.39696626304531,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/ZrSm_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -25.34924156576133
+  },
+  "pair|Gd|Zr|d0.0000": {
+    "energy_eV": -120.53684908711757,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/ZrGd_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -30.134212271779393
+  },
+  "pair|Dy|Zr|d0.0000": {
+    "energy_eV": -102.00689484249291,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/ZrDy_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -25.501723710623228
+  },
+  "pair|Ho|Zr|d0.0000": {
+    "energy_eV": -102.0503954345725,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/ZrHo_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -25.512598858643123
+  },
+  "pair|Er|Zr|d0.0000": {
+    "energy_eV": -102.10669226036318,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/ZrEr_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -25.526673065090794
+  },
+  "pair|Tm|Zr|d0.0000": {
+    "energy_eV": -102.10674833114219,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/ZrTm_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -25.526687082785546
+  },
+  "pair|Yb|Zr|d0.0000": {
+    "energy_eV": -90.17414472237029,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/ZrYb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.54353618059257
+  },
+  "pair|Lu|Zr|d0.0000": {
+    "energy_eV": -102.42809853387494,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/ZrLu_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -25.607024633468736
+  },
+  "pair|Ce|Hf|d0.0000": {
+    "energy_eV": -112.37947448297534,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/HfCe_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -28.094868620743835
+  },
+  "pair|Hf|Y|d0.0000": {
+    "energy_eV": -109.08286054648343,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/HfY_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -27.270715136620858
+  },
+  "pair|Hf|La|d0.0000": {
+    "energy_eV": -105.28566407400737,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/HfLa_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -26.321416018501843
+  },
+  "pair|Hf|Sm|d0.0000": {
+    "energy_eV": -105.12541751839093,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/HfSm_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -26.281354379597733
+  },
+  "pair|Gd|Hf|d0.0000": {
+    "energy_eV": -124.22098283414593,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/HfGd_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -31.055245708536482
+  },
+  "pair|Dy|Hf|d0.0000": {
+    "energy_eV": -105.68477683491525,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/HfDy_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -26.421194208728814
+  },
+  "pair|Hf|Ho|d0.0000": {
+    "energy_eV": -105.72451987428407,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/HfHo_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -26.431129968571017
+  },
+  "pair|Er|Hf|d0.0000": {
+    "energy_eV": -105.7661180143324,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/HfEr_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -26.4415295035831
+  },
+  "pair|Hf|Tm|d0.0000": {
+    "energy_eV": -105.78606632060745,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/HfTm_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -26.44651658015186
+  },
+  "pair|Hf|Yb|d0.0000": {
+    "energy_eV": -94.00512469307989,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/HfYb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -23.501281173269973
+  },
+  "pair|Hf|Lu|d0.0000": {
+    "energy_eV": -106.11047994880732,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/HfLu_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -26.52761998720183
+  },
+  "pair|Ce|Y|d0.0000": {
+    "energy_eV": -101.18336344977628,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/CeY_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -25.29584086244407
+  },
+  "pair|Ce|La|d0.0000": {
+    "energy_eV": -98.02522947460275,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/CeLa_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -24.50630736865069
+  },
+  "pair|Ce|Sm|d0.0000": {
+    "energy_eV": -97.46058338490045,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/CeSm_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -24.36514584622511
+  },
+  "pair|Ce|Gd|d0.0000": {
+    "energy_eV": -116.47290129726844,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/CeGd_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -29.11822532431711
+  },
+  "pair|Ce|Dy|d0.0000": {
+    "energy_eV": -97.72095532599775,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/CeDy_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -24.430238831499437
+  },
+  "pair|Ce|Ho|d0.0000": {
+    "energy_eV": -97.69263956902407,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/CeHo_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -24.423159892256017
+  },
+  "pair|Ce|Er|d0.0000": {
+    "energy_eV": -97.71882684155185,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/CeEr_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -24.42970671038796
+  },
+  "pair|Ce|Tm|d0.0000": {
+    "energy_eV": -97.64642294069515,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/CeTm_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -24.411605735173787
+  },
+  "pair|Ce|Yb|d0.0000": {
+    "energy_eV": -85.69989199995979,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/CeYb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -21.424972999989947
+  },
+  "pair|Ce|Lu|d0.0000": {
+    "energy_eV": -97.69759988039291,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/CeLu_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -24.42439997009823
+  },
+  "pair|La|Y|d0.0000": {
+    "energy_eV": -94.53076277379033,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/YLa_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -23.632690693447582
+  },
+  "pair|Sm|Y|d0.0000": {
+    "energy_eV": -93.96074924339872,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/YSm_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -23.49018731084968
+  },
+  "pair|Gd|Y|d0.0000": {
+    "energy_eV": -112.90891766215242,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/YGd_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -28.227229415538105
+  },
+  "pair|Dy|Y|d0.0000": {
+    "energy_eV": -94.18470055559514,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/YDy_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -23.546175138898786
+  },
+  "pair|Ho|Y|d0.0000": {
+    "energy_eV": -94.257828649341,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/YHo_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -23.56445716233525
+  },
+  "pair|Er|Y|d0.0000": {
+    "energy_eV": -94.30005975430073,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/YEr_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -23.575014938575183
+  },
+  "pair|Tm|Y|d0.0000": {
+    "energy_eV": -94.23182129877165,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/YTm_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -23.557955324692912
+  },
+  "pair|Y|Yb|d0.0000": {
+    "energy_eV": -82.15901790246059,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/YYb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -20.539754475615148
+  },
+  "pair|Lu|Y|d0.0000": {
+    "energy_eV": -94.22482681124251,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/YLu_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -23.556206702810627
+  },
+  "pair|La|Sm|d0.0000": {
+    "energy_eV": -90.83970071629685,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/LaSm_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.70992517907421
+  },
+  "pair|Gd|La|d0.0000": {
+    "energy_eV": -109.78936409759947,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/LaGd_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -27.44734102439987
+  },
+  "pair|Dy|La|d0.0000": {
+    "energy_eV": -90.96668319955968,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/LaDy_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.74167079988992
+  },
+  "pair|Ho|La|d0.0000": {
+    "energy_eV": -91.00439189742089,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/LaHo_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.751097974355222
+  },
+  "pair|Er|La|d0.0000": {
+    "energy_eV": -91.04387928785972,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/LaEr_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.76096982196493
+  },
+  "pair|La|Tm|d0.0000": {
+    "energy_eV": -90.99752117048635,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/LaTm_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.749380292621588
+  },
+  "pair|La|Yb|d0.0000": {
+    "energy_eV": -78.62882305477521,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/LaYb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -19.657205763693803
+  },
+  "pair|La|Lu|d0.0000": {
+    "energy_eV": -90.81442403074335,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/LaLu_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.70360600768584
+  },
+  "pair|Gd|Sm|d0.0000": {
+    "energy_eV": -109.1964932588414,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/SmGd_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -27.29912331471035
+  },
+  "pair|Dy|Sm|d0.0000": {
+    "energy_eV": -90.42206431046881,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/SmDy_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.605516077617203
+  },
+  "pair|Ho|Sm|d0.0000": {
+    "energy_eV": -90.479062276267,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/SmHo_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.61976556906675
+  },
+  "pair|Er|Sm|d0.0000": {
+    "energy_eV": -90.50083866024508,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/SmEr_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.62520966506127
+  },
+  "pair|Sm|Tm|d0.0000": {
+    "energy_eV": -90.46147424431884,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/SmTm_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.61536856107971
+  },
+  "pair|Sm|Yb|d0.0000": {
+    "energy_eV": -78.19253510819004,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/SmYb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -19.54813377704751
+  },
+  "pair|Lu|Sm|d0.0000": {
+    "energy_eV": -90.38296190796918,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/SmLu_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.595740476992294
+  },
+  "pair|Dy|Gd|d0.0000": {
+    "energy_eV": -109.40659461161039,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/GdDy_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -27.351648652902597
+  },
+  "pair|Gd|Ho|d0.0000": {
+    "energy_eV": -109.46670064461057,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/GdHo_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -27.366675161152642
+  },
+  "pair|Er|Gd|d0.0000": {
+    "energy_eV": -109.50319156454695,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/GdEr_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -27.375797891136738
+  },
+  "pair|Gd|Tm|d0.0000": {
+    "energy_eV": -109.45076874647853,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/GdTm_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -27.362692186619633
+  },
+  "pair|Gd|Yb|d0.0000": {
+    "energy_eV": -97.22948001679633,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/GdYb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -24.307370004199083
+  },
+  "pair|Gd|Lu|d0.0000": {
+    "energy_eV": -109.42371558797834,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/GdLu_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -27.355928896994584
+  },
+  "pair|Dy|Ho|d0.0000": {
+    "energy_eV": -90.73156765050302,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/DyHo_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.682891912625756
+  },
+  "pair|Dy|Er|d0.0000": {
+    "energy_eV": -90.75554716085674,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/DyEr_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.688886790214184
+  },
+  "pair|Dy|Tm|d0.0000": {
+    "energy_eV": -90.71567671052934,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/DyTm_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.678919177632334
+  },
+  "pair|Dy|Yb|d0.0000": {
+    "energy_eV": -78.70154488327323,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/DyYb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -19.675386220818307
+  },
+  "pair|Dy|Lu|d0.0000": {
+    "energy_eV": -90.69254332368882,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/DyLu_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.673135830922206
+  },
+  "pair|Er|Ho|d0.0000": {
+    "energy_eV": -90.84167033602012,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/HoEr_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.71041758400503
+  },
+  "pair|Ho|Tm|d0.0000": {
+    "energy_eV": -90.80919150533563,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/HoTm_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.70229787633391
+  },
+  "pair|Ho|Yb|d0.0000": {
+    "energy_eV": -78.8157165547367,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/HoYb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -19.703929138684174
+  },
+  "pair|Ho|Lu|d0.0000": {
+    "energy_eV": -90.82447414989178,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/HoLu_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.706118537472946
+  },
+  "pair|Er|Tm|d0.0000": {
+    "energy_eV": -90.83270041946712,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/ErTm_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.70817510486678
+  },
+  "pair|Er|Yb|d0.0000": {
+    "energy_eV": -78.81164625133202,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/ErYb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -19.702911562833005
+  },
+  "pair|Er|Lu|d0.0000": {
+    "energy_eV": -90.84486392295992,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/ErLu_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.71121598073998
+  },
+  "pair|Tm|Yb|d0.0000": {
+    "energy_eV": -78.83953981905299,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/TmYb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -19.709884954763247
+  },
+  "pair|Lu|Tm|d0.0000": {
+    "energy_eV": -90.86067286798891,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/TmLu_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.715168216997228
+  },
+  "pair|Lu|Yb|d0.0000": {
+    "energy_eV": -79.10344407129905,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/YbLu_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -19.775861017824763
+  },
+  "O2": {
+    "energy_eV": -9.381698872927842,
+    "relaxed": true,
+    "n_atoms_relaxed": 2,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/O2_molecule_relaxed.cif"
+  },
+  "endmember_fluorite|Nb|d0.0000": {
+    "energy_eV": -106.80809716812212,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Nb_fluorite_relaxed.cif",
+    "e_per_cation_eV": -26.70202429203053
+  },
+  "endmember_gs|Nb|d0.0000": {
+    "energy_eV": -62.78174739824388,
+    "relaxed": true,
+    "n_atoms_relaxed": 7,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/endmember_Nb_gs_relaxed.cif",
+    "e_per_cation_eV": -31.39087369912194
+  },
+  "pair|Nb|Zr|d0.0000": {
+    "energy_eV": -109.89546808860531,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/ZrNb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -27.473867022151328
+  },
+  "pair|Hf|Nb|d0.0000": {
+    "energy_eV": -114.03369683656636,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/HfNb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -28.50842420914159
+  },
+  "pair|Ce|Nb|d0.0000": {
+    "energy_eV": -105.53187820036717,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/CeNb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -26.382969550091794
+  },
+  "pair|Nb|Y|d0.0000": {
+    "energy_eV": -106.93003466417662,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/YNb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -26.732508666044154
+  },
+  "pair|La|Nb|d0.0000": {
+    "energy_eV": -102.6432206859878,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/LaNb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -25.66080517149695
+  },
+  "pair|Nb|Sm|d0.0000": {
+    "energy_eV": -102.65704904113619,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/SmNb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -25.664262260284048
+  },
+  "pair|Gd|Nb|d0.0000": {
+    "energy_eV": -121.77468057903914,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/GdNb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -30.443670144759786
+  },
+  "pair|Dy|Nb|d0.0000": {
+    "energy_eV": -103.5351802537918,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/DyNb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -25.88379506344795
+  },
+  "pair|Ho|Nb|d0.0000": {
+    "energy_eV": -103.54065080119557,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/HoNb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -25.885162700298892
+  },
+  "pair|Er|Nb|d0.0000": {
+    "energy_eV": -103.7303672084858,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/ErNb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -25.93259180212145
+  },
+  "pair|Nb|Tm|d0.0000": {
+    "energy_eV": -103.72270670210169,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/TmNb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -25.930676675525422
+  },
+  "pair|Nb|Yb|d0.0000": {
+    "energy_eV": -91.84881406143414,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/YbNb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -22.962203515358535
+  },
+  "pair|Lu|Nb|d0.0000": {
+    "energy_eV": -104.02252365201134,
+    "relaxed": true,
+    "n_atoms_relaxed": 12,
+    "cif_relaxed": "outputs/he_ceramic_screen/pitike/cifs/LuNb_fluorite_pair_init_relaxed.cif",
+    "e_per_cation_eV": -26.005630913002836
+  }
+}
