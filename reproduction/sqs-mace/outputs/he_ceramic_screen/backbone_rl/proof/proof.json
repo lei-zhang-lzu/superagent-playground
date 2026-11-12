@@ -1,0 +1,1230 @@
+{
+  "verdict": {
+    "experiments_all_on_ZrHfCe": true,
+    "score0_greedy_is_RE_or_not_backbone": true,
+    "full_reward_locks_backbone": true,
+    "physics_without_nF_or_seq_locks_backbone": false,
+    "n_F_is_necessary_for_this_lock": true,
+    "seq_shaping_alone_can_lock": true,
+    "interpretation": "The composition policy locks Zr–Hf–Ce if and only if the reward names fluorite formers (n_F and/or seq shaping). Tm/oxide/δr/entropy without n_F do not recover the triple; Score0 selects a different family (RE-only) that has zero experimental hits. Therefore the RL demonstrates consistency with a fluorite-AO2 objective, not an independent discovery of that objective. The empirical claim that remains is: in this 16-element pool, all 22 labeled single-phase recipes lie on the unique maximal fluorite-forming triple {Zr,Hf,Ce}, while Score0/8% select RE-only."
+  },
+  "modes": {
+    "full": {
+      "name": "full",
+      "desc": "Necessary-condition reward (n_F + seq shaping). Shows the policy CAN lock.",
+      "weights": {
+        "w_F": 1.0,
+        "w_T": 0.25,
+        "w_O": 0.2,
+        "w_delta": 0.15,
+        "w_S": 0.2,
+        "w_R": 0.5,
+        "w_seq": 0.8
+      },
+      "backbone_beats_RE_only": true,
+      "greedy_path": [
+        "Zr",
+        "Hf",
+        "Ce",
+        "Tm",
+        "Yb",
+        "Lu",
+        "STOP"
+      ],
+      "greedy_n_F": 3,
+      "greedy_n_rutile": 0,
+      "greedy_first3_ZrHfCe": true,
+      "greedy_is_backbone": true,
+      "P_n_F_eq_3": 0.9955,
+      "P_RE_only": 0.0,
+      "P_NbMoW": 0.001,
+      "P_first3_ZrHfCe": 0.321,
+      "experiment": {
+        "best_rank": 6,
+        "worst_rank": 114,
+        "n_in_top10pct": 22,
+        "all_on_backbone": true
+      },
+      "top1": {
+        "n": 6,
+        "formula": "(ZrHfCeTmYbLu)O2-d",
+        "family": "ZrHfCe+RE",
+        "n_F": 3,
+        "n_rutile": 0,
+        "reward": 1.6416819006634384,
+        "Score0": 0.7759240637422942,
+        "Tm_oxide_C": 2537.1666666666665,
+        "exp_label": "untested"
+      },
+      "gaps": [
+        {
+          "group": "n_F=0 RE_only",
+          "count": 672,
+          "reward_min": 0.622461789650477,
+          "reward_mean": 0.6722954590573925,
+          "reward_max": 0.7180025592070738,
+          "Score0_max": 0.9584107232826895,
+          "n_exp": 0
+        },
+        {
+          "group": "n_F=1 no rutile",
+          "count": 1746,
+          "reward_min": 0.918836639474995,
+          "reward_mean": 0.9748299260169238,
+          "reward_max": 1.043719958873713,
+          "Score0_max": 0.9233406150222019,
+          "n_exp": 0
+        },
+        {
+          "group": "n_F=2 no rutile",
+          "count": 1125,
+          "reward_min": 1.2427536184520442,
+          "reward_mean": 1.291682200860645,
+          "reward_max": 1.321565596210608,
+          "Score0_max": 0.8112164959246284,
+          "n_exp": 0
+        },
+        {
+          "group": "n_F=3 backbone",
+          "count": 175,
+          "reward_min": 1.581323623036814,
+          "reward_mean": 1.6205983454685071,
+          "reward_max": 1.6416819006634384,
+          "Score0_max": 0.7759240637422942,
+          "n_exp": 22
+        },
+        {
+          "group": "contains_NbMoW",
+          "count": 10478,
+          "reward_min": -1.2554731743749614,
+          "reward_mean": 0.11355848119523661,
+          "reward_max": 1.0721297022889995,
+          "Score0_max": 0.7063828757337105,
+          "n_exp": 0
+        }
+      ],
+      "top10": [
+        {
+          "n": 6,
+          "formula": "(ZrHfCeTmYbLu)O2-d",
+          "family": "ZrHfCe+RE",
+          "n_F": 3,
+          "n_rutile": 0,
+          "reward": 1.6416819006634384,
+          "Score0": 0.7759240637422942,
+          "Tm_oxide_C": 2537.1666666666665,
+          "exp_label": "untested"
+        },
+        {
+          "n": 6,
+          "formula": "(ZrHfCeYTmLu)O2-d",
+          "family": "ZrHfCe+RE",
+          "n_F": 3,
+          "n_rutile": 0,
+          "reward": 1.6400904972803756,
+          "Score0": 0.7710027628909761,
+          "Tm_oxide_C": 2535.5,
+          "exp_label": "untested"
+        },
+        {
+          "n": 5,
+          "formula": "(ZrHfCeTmLu)O2-d",
+          "family": "ZrHfCe+RE",
+          "n_F": 3,
+          "n_rutile": 0,
+          "reward": 1.6398278205392287,
+          "Score0": 0.7699533038584165,
+          "Tm_oxide_C": 2557.6000000000004,
+          "exp_label": "untested"
+        },
+        {
+          "n": 5,
+          "formula": "(ZrHfCeYbLu)O2-d",
+          "family": "ZrHfCe+RE",
+          "n_F": 3,
+          "n_rutile": 0,
+          "reward": 1.6395152734484209,
+          "Score0": 0.7715732925924745,
+          "Tm_oxide_C": 2559.6000000000004,
+          "exp_label": "untested"
+        },
+        {
+          "n": 6,
+          "formula": "(ZrHfCeYYbLu)O2-d",
+          "family": "ZrHfCe+RE",
+          "n_F": 3,
+          "n_rutile": 0,
+          "reward": 1.6393748842434657,
+          "Score0": 0.7715941582895188,
+          "Tm_oxide_C": 2537.1666666666665,
+          "exp_label": "untested"
+        },
+        {
+          "n": 6,
+          "formula": "(ZrHfCeHoTmLu)O2-d",
+          "family": "ZrHfCe+RE",
+          "n_F": 3,
+          "n_rutile": 0,
+          "reward": 1.6389232800238624,
+          "Score0": 0.7701562969493816,
+          "Tm_oxide_C": 2533.833333333333,
+          "exp_label": "single_phase"
+        },
+        {
+          "n": 6,
+          "formula": "(ZrHfCeErTmLu)O2-d",
+          "family": "ZrHfCe+RE",
+          "n_F": 3,
+          "n_rutile": 0,
+          "reward": 1.6386260017210919,
+          "Score0": 0.7718588566617471,
+          "Tm_oxide_C": 2522.0,
+          "exp_label": "single_phase"
+        },
+        {
+          "n": 6,
+          "formula": "(ZrHfCeHoYbLu)O2-d",
+          "family": "ZrHfCe+RE",
+          "n_F": 3,
+          "n_rutile": 0,
+          "reward": 1.6381973927660105,
+          "Score0": 0.7707305686463544,
+          "Tm_oxide_C": 2535.5,
+          "exp_label": "untested"
+        },
+        {
+          "n": 6,
+          "formula": "(ZrHfCeErYbLu)O2-d",
+          "family": "ZrHfCe+RE",
+          "n_F": 3,
+          "n_rutile": 0,
+          "reward": 1.6380142194445846,
+          "Score0": 0.7726233033276275,
+          "Tm_oxide_C": 2523.6666666666665,
+          "exp_label": "untested"
+        },
+        {
+          "n": 6,
+          "formula": "(ZrHfCeYHoLu)O2-d",
+          "family": "ZrHfCe+RE",
+          "n_F": 3,
+          "n_rutile": 0,
+          "reward": 1.6371998109423165,
+          "Score0": 0.7667989703939845,
+          "Tm_oxide_C": 2533.833333333333,
+          "exp_label": "completed_not_listed_single_phase"
+        }
+      ]
+    },
+    "score0": {
+      "name": "score0",
+      "desc": "Score0 only. Known to select RE-only.",
+      "weights": {
+        "w_score0": 1.0
+      },
+      "backbone_beats_RE_only": false,
+      "greedy_path": [
+        "Y",
+        "Ho",
+        "Er",
+        "Tm",
+        "STOP"
+      ],
+      "greedy_n_F": 0,
+      "greedy_n_rutile": 0,
+      "greedy_first3_ZrHfCe": false,
+      "greedy_is_backbone": false,
+      "P_n_F_eq_3": 0.017,
+      "P_RE_only": 0.409,
+      "P_NbMoW": 0.089,
+      "P_first3_ZrHfCe": 0.001,
+      "experiment": {
+        "best_rank": 2400,
+        "worst_rank": 3446,
+        "n_in_top10pct": 0,
+        "all_on_backbone": true
+      },
+      "top1": {
+        "n": 4,
+        "formula": "(YHoErTm)O2-d",
+        "family": "RE_only",
+        "n_F": 0,
+        "n_rutile": 0,
+        "reward": 0.9584107232826895,
+        "Score0": 0.9584107232826895,
+        "Tm_oxide_C": 2402.25,
+        "exp_label": "untested"
+      },
+      "gaps": [
+        {
+          "group": "n_F=0 RE_only",
+          "count": 672,
+          "reward_min": 0.83573614843654,
+          "reward_mean": 0.8946178294620123,
+          "reward_max": 0.9584107232826895,
+          "Score0_max": 0.9584107232826895,
+          "n_exp": 0
+        },
+        {
+          "group": "n_F=1 no rutile",
+          "count": 1746,
+          "reward_min": 0.7332032810992735,
+          "reward_mean": 0.8077494923291964,
+          "reward_max": 0.9233406150222019,
+          "Score0_max": 0.9233406150222019,
+          "n_exp": 0
+        },
+        {
+          "group": "n_F=2 no rutile",
+          "count": 1125,
+          "reward_min": 0.704146235567727,
+          "reward_mean": 0.7615182728668632,
+          "reward_max": 0.8112164959246284,
+          "Score0_max": 0.8112164959246284,
+          "n_exp": 0
+        },
+        {
+          "group": "n_F=3 backbone",
+          "count": 175,
+          "reward_min": 0.7134948089570725,
+          "reward_mean": 0.7478684255118384,
+          "reward_max": 0.7759240637422942,
+          "Score0_max": 0.7759240637422942,
+          "n_exp": 22
+        },
+        {
+          "group": "contains_NbMoW",
+          "count": 10478,
+          "reward_min": 0.4229019175443938,
+          "reward_mean": 0.5844632008723244,
+          "reward_max": 0.7063828757337105,
+          "Score0_max": 0.7063828757337105,
+          "n_exp": 0
+        }
+      ],
+      "top10": [
+        {
+          "n": 4,
+          "formula": "(YHoErTm)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.9584107232826895,
+          "Score0": 0.9584107232826895,
+          "Tm_oxide_C": 2402.25,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(YDyHoEr)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.9579285394894473,
+          "Score0": 0.9579285394894473,
+          "Tm_oxide_C": 2398.0,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(YDyHoTm)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.9561421731129047,
+          "Score0": 0.9561421731129047,
+          "Tm_oxide_C": 2418.25,
+          "exp_label": "untested"
+        },
+        {
+          "n": 5,
+          "formula": "(YDyHoErTm)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.9557789279675031,
+          "Score0": 0.9557789279675031,
+          "Tm_oxide_C": 2403.4,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(ErTmYbLu)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.9551153471132686,
+          "Score0": 0.9551153471132686,
+          "Tm_oxide_C": 2423.5,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(YDyErTm)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.9545983604108882,
+          "Score0": 0.9545983604108882,
+          "Tm_oxide_C": 2400.5,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(YErTmYb)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.953697589825261,
+          "Score0": 0.953697589825261,
+          "Tm_oxide_C": 2407.25,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(YErTmLu)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.9535891177835544,
+          "Score0": 0.9535891177835544,
+          "Tm_oxide_C": 2421.0,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(DyHoErTm)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.9535697425936915,
+          "Score0": 0.9535697425936915,
+          "Tm_oxide_C": 2398.0,
+          "exp_label": "untested"
+        },
+        {
+          "n": 5,
+          "formula": "(YHoErTmYb)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.9532606561197879,
+          "Score0": 0.9532606561197879,
+          "Tm_oxide_C": 2408.8,
+          "exp_label": "untested"
+        }
+      ]
+    },
+    "no_nF": {
+      "name": "no_nF",
+      "desc": "Drop n_F and seq shaping. Keep Tm, oxide, δr, entropy, rutile penalty.",
+      "weights": {
+        "w_T": 0.25,
+        "w_O": 0.2,
+        "w_delta": 0.15,
+        "w_S": 0.2,
+        "w_R": 0.5
+      },
+      "backbone_beats_RE_only": false,
+      "greedy_path": [
+        "Y",
+        "Ho",
+        "Er",
+        "Tm",
+        "Lu",
+        "STOP"
+      ],
+      "greedy_n_F": 0,
+      "greedy_n_rutile": 0,
+      "greedy_first3_ZrHfCe": false,
+      "greedy_is_backbone": false,
+      "P_n_F_eq_3": 0.041,
+      "P_RE_only": 0.2395,
+      "P_NbMoW": 0.001,
+      "P_first3_ZrHfCe": 0.0035,
+      "experiment": {
+        "best_rank": 1681,
+        "worst_rank": 3079,
+        "n_in_top10pct": 0,
+        "all_on_backbone": true
+      },
+      "top1": {
+        "n": 5,
+        "formula": "(YHoErTmLu)O2-d",
+        "family": "RE_only",
+        "n_F": 0,
+        "n_rutile": 0,
+        "reward": 0.7180025592070738,
+        "Score0": 0.9527545815151912,
+        "Tm_oxide_C": 2419.8,
+        "exp_label": "untested"
+      },
+      "gaps": [
+        {
+          "group": "n_F=0 RE_only",
+          "count": 672,
+          "reward_min": 0.622461789650477,
+          "reward_mean": 0.6722954590573925,
+          "reward_max": 0.7180025592070738,
+          "Score0_max": 0.9584107232826895,
+          "n_exp": 0
+        },
+        {
+          "group": "n_F=1 no rutile",
+          "count": 1746,
+          "reward_min": 0.5855033061416617,
+          "reward_mean": 0.6414965926835904,
+          "reward_max": 0.7103866255403797,
+          "Score0_max": 0.9233406150222019,
+          "n_exp": 0
+        },
+        {
+          "group": "n_F=2 no rutile",
+          "count": 1125,
+          "reward_min": 0.5760869517853776,
+          "reward_mean": 0.6250155341939785,
+          "reward_max": 0.6548989295439415,
+          "Score0_max": 0.8112164959246284,
+          "n_exp": 0
+        },
+        {
+          "group": "n_F=3 backbone",
+          "count": 175,
+          "reward_min": 0.5813236230368142,
+          "reward_mean": 0.620598345468507,
+          "reward_max": 0.6416819006634384,
+          "Score0_max": 0.7759240637422942,
+          "n_exp": 22
+        },
+        {
+          "group": "contains_NbMoW",
+          "count": 10478,
+          "reward_min": -1.2554731743749614,
+          "reward_mean": -0.20291412808134285,
+          "reward_max": 0.07865654761333873,
+          "Score0_max": 0.7063828757337105,
+          "n_exp": 0
+        }
+      ],
+      "top10": [
+        {
+          "n": 5,
+          "formula": "(YHoErTmLu)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.7180025592070738,
+          "Score0": 0.9527545815151912,
+          "Tm_oxide_C": 2419.8,
+          "exp_label": "untested"
+        },
+        {
+          "n": 5,
+          "formula": "(YHoTmYbLu)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.7173168645615058,
+          "Score0": 0.9503782077178747,
+          "Tm_oxide_C": 2438.0,
+          "exp_label": "untested"
+        },
+        {
+          "n": 5,
+          "formula": "(YDyHoErTm)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.7172561657656897,
+          "Score0": 0.9557789279675031,
+          "Tm_oxide_C": 2403.4,
+          "exp_label": "untested"
+        },
+        {
+          "n": 5,
+          "formula": "(YErTmYbLu)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.7169173568530378,
+          "Score0": 0.9523499897974745,
+          "Tm_oxide_C": 2423.8,
+          "exp_label": "untested"
+        },
+        {
+          "n": 5,
+          "formula": "(YDyHoTmLu)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.7164252608255697,
+          "Score0": 0.9484210097869668,
+          "Tm_oxide_C": 2432.6000000000004,
+          "exp_label": "untested"
+        },
+        {
+          "n": 6,
+          "formula": "(YHoErTmYbLu)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.7159896443699212,
+          "Score0": 0.9510286753728481,
+          "Tm_oxide_C": 2422.333333333333,
+          "exp_label": "untested"
+        },
+        {
+          "n": 5,
+          "formula": "(YHoErTmYb)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.7154624876344517,
+          "Score0": 0.9532606561197879,
+          "Tm_oxide_C": 2408.8,
+          "exp_label": "untested"
+        },
+        {
+          "n": 5,
+          "formula": "(HoErTmYbLu)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.7154572040670237,
+          "Score0": 0.9512350772038969,
+          "Tm_oxide_C": 2421.8,
+          "exp_label": "untested"
+        },
+        {
+          "n": 6,
+          "formula": "(YDyHoErTmLu)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.7154441380682124,
+          "Score0": 0.94972683844971,
+          "Tm_oxide_C": 2417.833333333333,
+          "exp_label": "untested"
+        },
+        {
+          "n": 5,
+          "formula": "(YDyErTmLu)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.7149160764837852,
+          "Score0": 0.9485433308110387,
+          "Tm_oxide_C": 2418.4,
+          "exp_label": "untested"
+        }
+      ]
+    },
+    "tm_oxide": {
+      "name": "tm_oxide",
+      "desc": "Only Tm + oxide affinity − rutile. No δr, no n_F, no seq.",
+      "weights": {
+        "w_T": 1.0,
+        "w_O": 0.8,
+        "w_R": 0.5
+      },
+      "backbone_beats_RE_only": false,
+      "greedy_path": [
+        "Zr",
+        "Hf",
+        "Y",
+        "Lu",
+        "STOP"
+      ],
+      "greedy_n_F": 2,
+      "greedy_n_rutile": 0,
+      "greedy_first3_ZrHfCe": false,
+      "greedy_is_backbone": false,
+      "P_n_F_eq_3": 0.0565,
+      "P_RE_only": 0.139,
+      "P_NbMoW": 0.001,
+      "P_first3_ZrHfCe": 0.003,
+      "experiment": {
+        "best_rank": 408,
+        "worst_rank": 1368,
+        "n_in_top10pct": 22,
+        "all_on_backbone": true
+      },
+      "top1": {
+        "n": 4,
+        "formula": "(ZrHfYLu)O2-d",
+        "family": "partial_fluorite_2",
+        "n_F": 2,
+        "n_rutile": 0,
+        "reward": 1.5628687361595461,
+        "Score0": 0.7596456040177911,
+        "Tm_oxide_C": 2597.0,
+        "exp_label": "untested"
+      },
+      "gaps": [
+        {
+          "group": "n_F=0 RE_only",
+          "count": 672,
+          "reward_min": 1.4070642329571803,
+          "reward_mean": 1.4595745030697607,
+          "reward_max": 1.5103415525174684,
+          "Score0_max": 0.9584107232826895,
+          "n_exp": 0
+        },
+        {
+          "group": "n_F=1 no rutile",
+          "count": 1746,
+          "reward_min": 1.3710598305331954,
+          "reward_mean": 1.4676016690314206,
+          "reward_max": 1.5480924376433751,
+          "Score0_max": 0.9233406150222019,
+          "n_exp": 0
+        },
+        {
+          "group": "n_F=2 no rutile",
+          "count": 1125,
+          "reward_min": 1.399827118666541,
+          "reward_mean": 1.474928640797267,
+          "reward_max": 1.5628687361595461,
+          "Score0_max": 0.8112164959246284,
+          "n_exp": 0
+        },
+        {
+          "group": "n_F=3 backbone",
+          "count": 175,
+          "reward_min": 1.4468872961779335,
+          "reward_mean": 1.4817041321788,
+          "reward_max": 1.511211276570351,
+          "Score0_max": 0.7759240637422942,
+          "n_exp": 22
+        },
+        {
+          "group": "contains_NbMoW",
+          "count": 10478,
+          "reward_min": -1.3257034927665,
+          "reward_mean": 0.3442438195341771,
+          "reward_max": 0.8388148153059358,
+          "Score0_max": 0.7063828757337105,
+          "n_exp": 0
+        }
+      ],
+      "top10": [
+        {
+          "n": 4,
+          "formula": "(ZrHfYLu)O2-d",
+          "family": "partial_fluorite_2",
+          "n_F": 2,
+          "n_rutile": 0,
+          "reward": 1.5628687361595461,
+          "Score0": 0.7596456040177911,
+          "Tm_oxide_C": 2597.0,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(ZrHfTmLu)O2-d",
+          "family": "partial_fluorite_2",
+          "n_F": 2,
+          "n_rutile": 0,
+          "reward": 1.5600071605691306,
+          "Score0": 0.7669508439374751,
+          "Tm_oxide_C": 2597.0,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(ZrHfHoLu)O2-d",
+          "family": "partial_fluorite_2",
+          "n_F": 2,
+          "n_rutile": 0,
+          "reward": 1.5567050110723595,
+          "Score0": 0.7583416635521579,
+          "Tm_oxide_C": 2594.5,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(ZrHfDyLu)O2-d",
+          "family": "partial_fluorite_2",
+          "n_F": 2,
+          "n_rutile": 0,
+          "reward": 1.5523421359712497,
+          "Score0": 0.7535150205692276,
+          "Tm_oxide_C": 2592.75,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(ZrHfYTm)O2-d",
+          "family": "partial_fluorite_2",
+          "n_F": 2,
+          "n_rutile": 0,
+          "reward": 1.55217876891252,
+          "Score0": 0.7539218434983376,
+          "Tm_oxide_C": 2580.75,
+          "exp_label": "untested"
+        },
+        {
+          "n": 5,
+          "formula": "(ZrHfYTmLu)O2-d",
+          "family": "partial_fluorite_2",
+          "n_F": 2,
+          "n_rutile": 0,
+          "reward": 1.550313420762997,
+          "Score0": 0.7689175561802457,
+          "Tm_oxide_C": 2562.6000000000004,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(ZrHfYbLu)O2-d",
+          "family": "partial_fluorite_2",
+          "n_F": 2,
+          "n_rutile": 0,
+          "reward": 1.5491565777783651,
+          "Score0": 0.7697663406369561,
+          "Tm_oxide_C": 2599.5,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(ZrHfYHo)O2-d",
+          "family": "partial_fluorite_2",
+          "n_F": 2,
+          "n_rutile": 0,
+          "reward": 1.5488766194157488,
+          "Score0": 0.7480572976947426,
+          "Tm_oxide_C": 2578.25,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(HfYTmLu)O2-d",
+          "family": "partial_fluorite_1",
+          "n_F": 1,
+          "n_rutile": 0,
+          "reward": 1.5480924376433751,
+          "Score0": 0.7915117593131692,
+          "Tm_oxide_C": 2524.5,
+          "exp_label": "untested"
+        },
+        {
+          "n": 5,
+          "formula": "(ZrHfYHoLu)O2-d",
+          "family": "partial_fluorite_2",
+          "n_F": 2,
+          "n_rutile": 0,
+          "reward": 1.5476717011655798,
+          "Score0": 0.7639489418529815,
+          "Tm_oxide_C": 2560.6000000000004,
+          "exp_label": "untested"
+        }
+      ]
+    },
+    "tm_only": {
+      "name": "tm_only",
+      "desc": "Only mean oxide Tm − rutile. Strongest physics pull toward Zr/Hf.",
+      "weights": {
+        "w_T": 1.0,
+        "w_R": 0.5
+      },
+      "backbone_beats_RE_only": true,
+      "greedy_path": [
+        "Zr",
+        "Hf",
+        "Yb",
+        "Lu",
+        "STOP"
+      ],
+      "greedy_n_F": 2,
+      "greedy_n_rutile": 0,
+      "greedy_first3_ZrHfCe": false,
+      "greedy_is_backbone": false,
+      "P_n_F_eq_3": 0.0895,
+      "P_RE_only": 0.094,
+      "P_NbMoW": 0.0015,
+      "P_first3_ZrHfCe": 0.003,
+      "experiment": {
+        "best_rank": 86,
+        "worst_rank": 496,
+        "n_in_top10pct": 22,
+        "all_on_backbone": true
+      },
+      "top1": {
+        "n": 4,
+        "formula": "(ZrHfYbLu)O2-d",
+        "family": "partial_fluorite_2",
+        "n_F": 2,
+        "n_rutile": 0,
+        "reward": 0.8457692307692307,
+        "Score0": 0.7697663406369561,
+        "Tm_oxide_C": 2599.5,
+        "exp_label": "untested"
+      },
+      "gaps": [
+        {
+          "group": "n_F=0 RE_only",
+          "count": 672,
+          "reward_min": 0.6542307692307693,
+          "reward_mean": 0.6932307692307692,
+          "reward_max": 0.7259615384615384,
+          "Score0_max": 0.9584107232826895,
+          "n_exp": 0
+        },
+        {
+          "group": "n_F=1 no rutile",
+          "count": 1746,
+          "reward_min": 0.6526923076923077,
+          "reward_mean": 0.7268511763150939,
+          "reward_max": 0.79,
+          "Score0_max": 0.9233406150222019,
+          "n_exp": 0
+        },
+        {
+          "group": "n_F=2 no rutile",
+          "count": 1125,
+          "reward_min": 0.7073076923076923,
+          "reward_mean": 0.7575389401709401,
+          "reward_max": 0.8457692307692307,
+          "Score0_max": 0.8112164959246284,
+          "n_exp": 0
+        },
+        {
+          "group": "n_F=3 backbone",
+          "count": 175,
+          "reward_min": 0.7521794871794869,
+          "reward_mean": 0.7859169230769228,
+          "reward_max": 0.8390384615384615,
+          "Score0_max": 0.7759240637422942,
+          "n_exp": 22
+        },
+        {
+          "group": "contains_NbMoW",
+          "count": 10478,
+          "reward_min": -1.5,
+          "reward_mean": -0.1968577018514984,
+          "reward_max": 0.18397435897435888,
+          "Score0_max": 0.7063828757337105,
+          "n_exp": 0
+        }
+      ],
+      "top10": [
+        {
+          "n": 4,
+          "formula": "(ZrHfYbLu)O2-d",
+          "family": "partial_fluorite_2",
+          "n_F": 2,
+          "n_rutile": 0,
+          "reward": 0.8457692307692307,
+          "Score0": 0.7697663406369561,
+          "Tm_oxide_C": 2599.5,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(ZrHfYLu)O2-d",
+          "family": "partial_fluorite_2",
+          "n_F": 2,
+          "n_rutile": 0,
+          "reward": 0.8438461538461538,
+          "Score0": 0.7596456040177911,
+          "Tm_oxide_C": 2597.0,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(ZrHfTmLu)O2-d",
+          "family": "partial_fluorite_2",
+          "n_F": 2,
+          "n_rutile": 0,
+          "reward": 0.8438461538461538,
+          "Score0": 0.7669508439374751,
+          "Tm_oxide_C": 2597.0,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(ZrHfGdLu)O2-d",
+          "family": "partial_fluorite_2",
+          "n_F": 2,
+          "n_rutile": 0,
+          "reward": 0.8428846153846153,
+          "Score0": 0.7431974695676561,
+          "Tm_oxide_C": 2595.75,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(ZrHfHoLu)O2-d",
+          "family": "partial_fluorite_2",
+          "n_F": 2,
+          "n_rutile": 0,
+          "reward": 0.8419230769230769,
+          "Score0": 0.7583416635521579,
+          "Tm_oxide_C": 2594.5,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(ZrHfDyLu)O2-d",
+          "family": "partial_fluorite_2",
+          "n_F": 2,
+          "n_rutile": 0,
+          "reward": 0.8405769230769231,
+          "Score0": 0.7535150205692276,
+          "Tm_oxide_C": 2592.75,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(ZrHfCeLu)O2-d",
+          "family": "ZrHfCe+RE",
+          "n_F": 3,
+          "n_rutile": 0,
+          "reward": 0.8390384615384615,
+          "Score0": 0.7756008778636974,
+          "Tm_oxide_C": 2590.75,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(ZrHfYYb)O2-d",
+          "family": "partial_fluorite_2",
+          "n_F": 2,
+          "n_rutile": 0,
+          "reward": 0.8332692307692308,
+          "Score0": 0.7549880058113299,
+          "Tm_oxide_C": 2583.25,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(ZrHfTmYb)O2-d",
+          "family": "partial_fluorite_2",
+          "n_F": 2,
+          "n_rutile": 0,
+          "reward": 0.8332692307692308,
+          "Score0": 0.7617868613158579,
+          "Tm_oxide_C": 2583.25,
+          "exp_label": "untested"
+        },
+        {
+          "n": 4,
+          "formula": "(ZrHfGdYb)O2-d",
+          "family": "partial_fluorite_2",
+          "n_F": 2,
+          "n_rutile": 0,
+          "reward": 0.8323076923076923,
+          "Score0": 0.7392533687534615,
+          "Tm_oxide_C": 2582.0,
+          "exp_label": "untested"
+        }
+      ]
+    },
+    "seq_only": {
+      "name": "seq_only",
+      "desc": "Control: n_F=0 but keep seq shaping (still names Zr/Hf/Ce at add time).",
+      "weights": {
+        "w_T": 0.25,
+        "w_O": 0.2,
+        "w_delta": 0.15,
+        "w_S": 0.2,
+        "w_R": 0.5,
+        "w_seq": 0.8
+      },
+      "backbone_beats_RE_only": false,
+      "greedy_path": [
+        "Zr",
+        "Hf",
+        "Ce",
+        "Tm",
+        "Yb",
+        "Lu",
+        "STOP"
+      ],
+      "greedy_n_F": 3,
+      "greedy_n_rutile": 0,
+      "greedy_first3_ZrHfCe": true,
+      "greedy_is_backbone": true,
+      "P_n_F_eq_3": 0.8465,
+      "P_RE_only": 0.0,
+      "P_NbMoW": 0.002,
+      "P_first3_ZrHfCe": 0.3285,
+      "experiment": {
+        "best_rank": 1681,
+        "worst_rank": 3079,
+        "n_in_top10pct": 0,
+        "all_on_backbone": true
+      },
+      "top1": {
+        "n": 5,
+        "formula": "(YHoErTmLu)O2-d",
+        "family": "RE_only",
+        "n_F": 0,
+        "n_rutile": 0,
+        "reward": 0.7180025592070738,
+        "Score0": 0.9527545815151912,
+        "Tm_oxide_C": 2419.8,
+        "exp_label": "untested"
+      },
+      "gaps": [
+        {
+          "group": "n_F=0 RE_only",
+          "count": 672,
+          "reward_min": 0.622461789650477,
+          "reward_mean": 0.6722954590573925,
+          "reward_max": 0.7180025592070738,
+          "Score0_max": 0.9584107232826895,
+          "n_exp": 0
+        },
+        {
+          "group": "n_F=1 no rutile",
+          "count": 1746,
+          "reward_min": 0.5855033061416617,
+          "reward_mean": 0.6414965926835904,
+          "reward_max": 0.7103866255403797,
+          "Score0_max": 0.9233406150222019,
+          "n_exp": 0
+        },
+        {
+          "group": "n_F=2 no rutile",
+          "count": 1125,
+          "reward_min": 0.5760869517853776,
+          "reward_mean": 0.6250155341939785,
+          "reward_max": 0.6548989295439415,
+          "Score0_max": 0.8112164959246284,
+          "n_exp": 0
+        },
+        {
+          "group": "n_F=3 backbone",
+          "count": 175,
+          "reward_min": 0.5813236230368142,
+          "reward_mean": 0.620598345468507,
+          "reward_max": 0.6416819006634384,
+          "Score0_max": 0.7759240637422942,
+          "n_exp": 22
+        },
+        {
+          "group": "contains_NbMoW",
+          "count": 10478,
+          "reward_min": -1.2554731743749614,
+          "reward_mean": -0.20291412808134285,
+          "reward_max": 0.07865654761333873,
+          "Score0_max": 0.7063828757337105,
+          "n_exp": 0
+        }
+      ],
+      "top10": [
+        {
+          "n": 5,
+          "formula": "(YHoErTmLu)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.7180025592070738,
+          "Score0": 0.9527545815151912,
+          "Tm_oxide_C": 2419.8,
+          "exp_label": "untested"
+        },
+        {
+          "n": 5,
+          "formula": "(YHoTmYbLu)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.7173168645615058,
+          "Score0": 0.9503782077178747,
+          "Tm_oxide_C": 2438.0,
+          "exp_label": "untested"
+        },
+        {
+          "n": 5,
+          "formula": "(YDyHoErTm)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.7172561657656897,
+          "Score0": 0.9557789279675031,
+          "Tm_oxide_C": 2403.4,
+          "exp_label": "untested"
+        },
+        {
+          "n": 5,
+          "formula": "(YErTmYbLu)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.7169173568530378,
+          "Score0": 0.9523499897974745,
+          "Tm_oxide_C": 2423.8,
+          "exp_label": "untested"
+        },
+        {
+          "n": 5,
+          "formula": "(YDyHoTmLu)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.7164252608255697,
+          "Score0": 0.9484210097869668,
+          "Tm_oxide_C": 2432.6000000000004,
+          "exp_label": "untested"
+        },
+        {
+          "n": 6,
+          "formula": "(YHoErTmYbLu)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.7159896443699212,
+          "Score0": 0.9510286753728481,
+          "Tm_oxide_C": 2422.333333333333,
+          "exp_label": "untested"
+        },
+        {
+          "n": 5,
+          "formula": "(YHoErTmYb)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.7154624876344517,
+          "Score0": 0.9532606561197879,
+          "Tm_oxide_C": 2408.8,
+          "exp_label": "untested"
+        },
+        {
+          "n": 5,
+          "formula": "(HoErTmYbLu)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.7154572040670237,
+          "Score0": 0.9512350772038969,
+          "Tm_oxide_C": 2421.8,
+          "exp_label": "untested"
+        },
+        {
+          "n": 6,
+          "formula": "(YDyHoErTmLu)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.7154441380682124,
+          "Score0": 0.94972683844971,
+          "Tm_oxide_C": 2417.833333333333,
+          "exp_label": "untested"
+        },
+        {
+          "n": 5,
+          "formula": "(YDyErTmLu)O2-d",
+          "family": "RE_only",
+          "n_F": 0,
+          "n_rutile": 0,
+          "reward": 0.7149160764837852,
+          "Score0": 0.9485433308110387,
+          "Tm_oxide_C": 2418.4,
+          "exp_label": "untested"
+        }
+      ]
+    }
+  }
+}

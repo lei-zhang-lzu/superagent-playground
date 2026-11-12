@@ -1,0 +1,1036 @@
+Expanding the search space of high entropy oxides and predicting synthesizability
+using machine learning interatomic potentials
+Oliver A. Dicks, 1, ∗ Solveig S. Aamlid, 1 Alannah M. Hallas, 1, 2, 3and Joerg Rottler 1, 2
+1Stewart Blusson Quantum Matter Institute, University of British Columbia, Vancouver, British Columbia V6T 1Z4, Canada
+2Department of Physics & Astronomy, University of British Columbia, Vancouver, British Columbia V6T 1Z1, Canada
+3Canadian Institute for Advanced Research (CIF AR), Toronto, ON, M5G 1M1, Canada
+(Dated: September 5, 2025)
+We propose an efficient computational methodology for predicting the synthesizability of high
+entropy oxides (HEOs) in a large space of possible candidate compounds. HEOs are a growing field
+with an enormous potential chemical composition space, and yet the discovery of new HEOs is slow
+and driven by experimental trial-and-error. In this work, we attempt to speed up this process by
+using a machine learned interatomic potential offering DFT-level accuracy. Our methodology starts
+by identifying a set of crystal structures and elements for screening, building a large random unit
+cell of each composition and structure, then relaxing this structure. The most promising candidates
+are distinguished based on the variance of the individual cation energies, which we introduce as
+our entropy descriptor, and the enthalpy of mixing, which is used as the enthalpy descriptor. The
+approach is applied to tetravalent HEOs, and its validity is confirmed by comparison to alternative
+descriptors and DFT calculations for a set of 7 elements. The search is then extended to a set of
+14 elements and three crystal structures, where it successfully identifies the only known stable 4-
+component HEO in the α-PbO2 structure, as well as predicting several new 5-component candidate
+systems. This approach can straightforwardly be applied to new sets of elements and structures,
+allowing for the accelerated discovery of new HEOs.
+I. INTRODUCTION
+High entropy oxides (HEOs) have garnered significant
+interest due to their ability to stabilize multicomponent
+chemistries through configurational entropy [1–6]. This
+class of materials displays emergent and attractive func-
+tionalities for a host of applications, such as enhanced
+cycling stability in reversible energy storage [7], room-
+temperature lithium superionic conductivity [8], cataly-
+sis [9], and low thermal conductivity for thermal barrier
+coatings [10]. The possible compositional space of HEOs
+is enormous; if non-metals and elements with no stable
+isotopes are excluded, there are 65 elements left in the
+periodic table which could play the role of a cation in an
+oxide. Choosing 5 elements out of these 65 can be done
+more than 8 million different ways. For comparison, the
+inorganic crystal structure database contains just short of
+320,000 entries (ICSD release 2025.1 [11]). This chemical
+composition space is even larger if off-equimolar compo-
+sitions or combinations of four or six or more elements
+are considered. There are a limited number of reported
+HEOs, and the parameter space is impossibly large for
+experimental screening, which leaves the field ripe for
+computational high-throughput approaches.
+Despite their promise for applications and the vast-
+ness of the compositional space, accurate computational
+design of synthesizable HEOs remains challenging. The
+primary difficulty arises from the sheer scale of possi-
+ble atomic configurations which have to be evaluated.
+While density functional theory (DFT) has been invalu-
+∗ Corresponding author. Email address: oliver.dicks@ubc.ca
+able for performing structure searches of HEOs, its com-
+putational cost limits the number of compositions and
+structures which can be screened, as well as the super-
+cell size, which must be sufficiently large to model these
+highly disordered systems. Descriptor-based approaches,
+where a proxy quantity is calculated and presumed to
+capture the most important features, are a common route
+to limit computational cost [12–14]. There may be ad-
+ditional kinetic factors or unknown competing phases at
+play, further limiting the number of synthesizable HEOs,
+such that heuristics and perseverance remain the path to
+successful discoveries.
+Recent advances in machine learning interatomic po-
+tentials (MLIPs) provide an avenue to overcome the
+cost limitations of DFT. Calculations of complex sys-
+tems can be performed for a fraction of the computa-
+tional cost without the need for simplifications, while re-
+taining close-to-DFT accuracy. Universal potentials such
+as CHGNet [15] have already been applied to perform-
+ing computational searches for novel high entropy ma-
+terials [16]. The MACE foundation model [17], which
+is used in this work, has demonstrated excellent perfor-
+mance across a range of chemistries without the need for
+task-specific retraining.
+Leveraging the MACE foundation model, we propose
+a set of methods to perform high-throughput structure
+searches of HEOs combined with accurate predictions of
+their synthesizability. Tetravalent HEOs are used as a
+model system, since we have access to previous com-
+putational and experimental data for comparison. The
+proposed approach can be applied to other crystal struc-
+tures and sets of elements to allow us to identify trends
+and heuristics that in combination with experimental ef-
+forts can target synthesizable compositions within the
+arXiv:2508.13389v2  [cond-mat.mtrl-sci]  3 Sep 2025
+2
+vast chemical space of high entropy oxides.
+II. METHODOLOGY
+With the objective of screening thousands of candi-
+dates of 4- and 5-component tetravalent high entropy ox-
+ides, we have adapted and developed a descriptor-based
+methodology similar to previous HEO discovery searches
+[12–14]. Comparable methodologies have previously been
+applied to tetravalent AO2 compounds using DFT [18],
+and for AO compounds using MLIPs [16]. The 14 ele-
+ments Ti, V, Mn, Ge, Zr, Nb, Ru, Rh, Sn, Ce, Hf, Ir,
+Pt, and Pb are chosen due to their existence as tetrava-
+lent cations in AO2 crystal structures, although this is
+not necessarily the most stable oxidation state for these
+elements depending on temperature and oxygen partial
+pressure. The four crystal structures α-PbO2, badde-
+leyite, rutile, and fluorite were selected to encompass the
+most probable tetravalent crystal structures.
+A. Calculating enthalpy of mixing using MACE
+Previous studies calculate descriptors in order to eval-
+uate synthesizability. In all studies we have found [12–
+14, 16], the HEO’s enthalpy of mixing is calculated or
+approximated and used as a descriptor. The prominence
+of this descriptor relies on the assumption that a low en-
+thalpy of mixing can be overcome by the entropy gain
+from the configurational entropy of the target HEO at
+elevated temperatures, over a mixture of alternative com-
+peting phases that can be formed by the constituent el-
+ements.
+Here, we use the MACE-MP-0 foundation model [17]
+to relax and calculate the energies of high entropy oxide
+supercells, E(HEO), and the most stable binary oxide
+system for each cation at 0 K, E(AO2) (described in full
+in section II D). All energies are normalized to one for-
+mula unit. The enthalpy of mixing of the HEO, ∆ HHEO,
+is then calculated in a similar way to Sivak et al. [16],
+∆HHEO = E(HEO) −
+X
+xAE(AO2), (1)
+where xA is the fraction of binary oxide AO2. When the
+mixing enthalpy, ∆HHEO, is calculated using MACE or
+DFT it is denoted ∆ HMACE and ∆HDFT, respectively.
+The HEO supercells are constructed by generating a
+supercell of ∼1000 atoms in a unit cell (see Fig. 1) and
+randomly populating cation sites with the elements in
+the composition of interest in the correct ratios using the
+CLEASE code [19]. This crystal is then relaxed using
+the MACE potential and the Atomic Structure Environ-
+ment’s (ASE) ExpCellFilter with the BFGS optimizer
+[20], which allows relaxation of the cell parameters and
+internal atomic positions.
+A theoretical temperature of formation of the high en-
+tropy oxide from it’s constituent binary oxides can be
+calculated from when the Gibbs free energy is equal to
+zero,
+G = H − T S= 0, (2)
+and thus the temperature of formation can be estimated
+as
+T = ∆HHEO
+∆Smix
+, (3)
+where ∆Smix = kB ln(Ncation) is the ideal mixing entropy
+for an equimolar composition of Ncation cation species.
+This serves as a lower bound for the temperature of for-
+mation, due to the simplistic assumption that the binary
+oxides react to form the HEO which is stabilized by the
+ideal configurational entropy, and does not take into ac-
+count other competing phases or kinetic concerns.
+B. Bond-length descriptor
+The bond-length descriptor proposed by Sivak et al.
+[16] is defined as the standard deviation of the relaxed
+first nearest neighbour cation-oxygen bonds,
+˜σbond =
+r P
+i |ai − a|2
+N , (4)
+where a is the average nearest neighbour distance and ai
+is the distance of each cation-oxygen pair after relaxation.
+This descriptor works well for characterizing rocksalts,
+where the cation-oxygen first nearest neighbors are all
+equidistant, and all cation sites are equivalent. However,
+this is not the case in many crystal structures, includ-
+ing those studied in this paper, where first shell oxygen-
+cation bond distances can be anisotropic, or when unit
+cells have multiple symmetry inequivalent cation sites.
+To enable the descriptor to be used for any crystal struc-
+ture, we introduce a modified method for calculating the
+bond-length descriptor using the radial distribution func-
+tion (RDF). After relaxation of the cell, the crystal’s ini-
+tial δ-function peaks of the cation-oxygen RDF, gA-O(r),
+instead form a broad distribution reflecting disorder (see
+Fig.1). The bond-length descriptor then becomes the
+standard deviation of the first shell bond distances with
+respect to the average distance,
+σbond =
+s R rcut
+0 (r − ¯r)2n(r)drR rcut
+0 n(r)dr , (5)
+where ¯r is the average A-O distance, rcut is the cutoff
+radius defined as the distance of the first minimum after
+the first RDF maximum (typically at approximately 2.5
+˚A) and n(r) is the radial atomic number density. This
+bond descriptor can be applied to HEOs of any crys-
+tal structure with the caveats that inherently anisotropic
+structures have larger baseline σbond values, and that the
+RDF would have to be evaluated separately for crystal
+structures with multiple sublattices.
+3
+FIG. 1. An outline of the methodology for calculating synthesizability of tetravalent HEOs. First, a reasonably sized set of
+candidate structures must be chosen, in this case 14 tetravalent elements and three common crystal structures. Next, an HEO
+supercell with randomly distributed cations is generated and a structural relaxation is performed using the MACE machine
+learning interatomic potential. Finally, descriptors for entropy ( σEi ), mixing enthalpy (∆HHEO), and bond-lengths ( σbond) are
+extracted. These descriptors are used to estimate the synthesizability of the HEOs.
+C. Entropy descriptor
+We take advantage of the specific property of MLIPs
+such as MACE, where the total energy of a system is
+defined as the sum of known individual atom energies,
+Etotal = P
+i Ei, to build a novel entropy descriptor.
+These individual atom energies are a mapping from each
+atom’s local environment and layers of its neighbours,
+and are thus influenced by more complex interaction en-
+ergies and not simply the distances to its nearest neigh-
+bours. This entropy descriptor represents a physically
+motivated approach to approximate the entropy gain
+from a representation of the thermodynamic density of
+states as proposed by Divilov et al. [14].
+The standard deviation of each cation species ( A) in-
+dividual atom energies distribution is
+σA
+Ei =
+s P
+i |EA
+i − EA
+i |2
+NA
+(6)
+where NA is the number of cation A in the system. The
+average of all single-cation σA
+Ei is then taken to calculate
+the entropy descriptor
+σEi =
+P
+A σA
+Ei
+Ncation
+. (7)
+The standard deviation of oxygen energies is not in-
+cluded as their distribution is not comparable between
+different chemical compositions. The distribution of oxy-
+gen atom energies is dominated by the spread of cation-
+oxygen pairs nearest-neighbour average energies (see Fig.
+1).
+D. Oxidation states
+Although all the elements selected have stable tetrava-
+lent states, some are commonly found in other oxidation
+states and this must be considered when calculating the
+mixing enthalpy (see Eq. 1). In order to calculate the
+lowest energy of the tetravalent binary oxide compounds,
+E(AO2) according to the MACE potential, it is necessary
+to consider the binary oxides with different cation-oxygen
+ratios. This is achieved by calculating the relative energy
+of the tetravalent oxide with respect to other oxides with
+different valences and the energy of an oxygen atom (half
+the energy of an O 2 molecule),
+E(AO2) = E(AxOy) + (y − 2x) 1
+2 E(O2) (8)
+where E(O2) is the energy of an isolated O 2 molecule
+calculated using MACE-MP-0 [17], and E(AxOy) is the
+4
+energy of a binary compound with formula AxOy. To
+find the lowest E(AO2) for each element, all binary ox-
+ide compounds for that cation in the Materials Project
+database [21, 22] are calculated.
+III. RESUL TS AND DISCUSSION
+A. Comparison of MACE with DFT methods
+The use of MACE allows us to directly calculate the
+energies of thousands of ∼103 atom HEO systems at sig-
+nificantly reduced computational cost compared to DFT.
+Relaxing a single system of that size with DFT using a
+standard inexpensive functional would typically require
+approximately 1000 CPUs for 24 hours. MACE is capa-
+ble of fully relaxing the same structure in approximately
+1 minute on an NVIDIA Tesla V100. MACE boasts
+DFT-level accuracy [17] but it is not clear whether that
+accuracy translates to enthalpy of formation calculations
+for HEOs. HEOs have much more complex chemical en-
+vironments than the crystals in the training set, but we
+will show that MACE performs well.
+As can be seen in Fig. 2(a), there is a good agree-
+ment between MACE and DFT calculations of the 2-
+component compounds, ( A0.5B0.5)O2. In this case,
+MACE has been used to calculate the energies of all re-
+laxed special quasirandom structure (SQS) cells of all
+pairwise combinations of the 7 elements Ti, Ge, Zr, Sn,
+Ce, Hf, Pb previously calculated using DFT [18], with
+no further relaxation of the SQS cells or binary oxides.
+Despite the DFT parameters not being exactly the same
+as those used to produce the training data which is col-
+lected from the Materials Project [21, 22], the root mean
+square (RMS) error for the mixing enthalpies for differ-
+ent structures is 24-47 meV per formula unit. This is
+comparable to the mean absolute error (MAE) of 18.7
+meV per atom for the total energies of rocksalt HEOs
+calculated previously using CHGNet and DFT [16], or
+for the complete training set for MACE-MP-0 which has
+a MAE of 20 meV per atom, noting the normalization
+per atom rather than per formula unit [17]. Note that
+the data in Fig. 2 is fitted to mixing enthalpies and not
+total energies, and is as such a measure of relative, rather
+than absolute, energies.
+In order to search for tetravalent 4- and 5-component
+HEOs, some of the present authors previously calcu-
+lated an enthalpy descriptor using DFT [18]. This de-
+scriptor, µDFT, is defined as the average of all pairwise,
+or 2-component, compound combinations’ formation en-
+thalpies, rather than a true mixing enthalpy. This was a
+necessary approximation as performing DFT calculations
+for large SQS cells of all possible 4- and 5-component
+HEOs was prohibitively expensive. However, MLIPs now
+allow us to directly calculate the mixing enthalpies of
+these 4- and 5-component structures by calculating the
+energies of large 500-1000 atom cells. To ensure the sta-
+bility of the MACE potential and to ensure that the dis-
+order inherent to HEOs is well sampled, we performed
+relaxations on 10 randomly generated structures of each
+compound and crystal structure and then took the aver-
+age value of the formation enthalpy and entropy descrip-
+tor for the
+ 7
+4
+
+= 35 4-component compounds. Given the
+typical RMS error over the 10 samples of 1-3 meV/f.u.,
+only single structures were used later for the wider struc-
+ture search.
+As can be seen in Fig. 2(b), there is no direct agree-
+ment between the MACE calculated mixing enthalpy
+from Eq. 1, ∆HMACE, and the DFT enthalpy descriptor,
+µDFT, of the 4-component systems, though there is a pos-
+itive correlation, with the line of best fit for rutile having
+a gradient of 1.00, α-PbO2 2.39 and baddeleyite 2.02. It
+should be emphasized that µDFT is a descriptor where
+the average mixing enthalpy of 10 (for the 4-component
+HEOs) or 15 (for the 5-component HEOs) pairwise inter-
+action energies is not directly equivalent to a calculation
+of the full 4-component system. A major effect might
+be that of the volume relaxation, which is done indepen-
+dently for each cation pair DFT calculations, as opposed
+to globally for the whole system in the MACE calcu-
+lations. This could explain why µDFT underestimates
+the enthalpy of mixing compared to the MACE calcu-
+lations. µDFT does, however, correlate with ∆ HMACE,
+suggesting that µDFT can still be suitable for ordering
+of compounds by enthalpy of mixing, although the abso-
+lute value cannot be directly contrasted with the mixing
+entropy as in Eq. 3. The MLIPs include more complex
+interactions than just 2-body terms and have an equiva-
+lent computational cost, allowing for a better description
+of the complete system.
+B. Effectiveness of descriptors for structure
+prediction
+To computationally predict the synthesizability of
+undiscovered HEOs, one would ideally calculate the
+temperature-dependent free energy of the ( Ncation + 1 )-
+dimensional phase diagram of all the component elements
+and their potential structures, following the CALPHAD
+method [23]. Even utilizing MLIPs, this is computation-
+ally expensive to compute for a single HEO, and unfea-
+sible for hundreds of candidate compounds. To limit the
+computational cost, descriptor-based methods as detailed
+in Section II are used. The mixing enthalpy (Eq. 1) is
+the most commonly used descriptor for HEO prediction.
+This descriptor is typically calculated as the relative en-
+thalpy of formation of the disordered HEO with respect
+to the mixture of component binary oxides ( AO2) at 0
+K.
+There are some limitations of ∆ HHEO as a descriptor.
+Firstly, the enthalpy of the binary oxides is temperature
+dependent, due to various factors including the change in
+oxygen chemical potential at higher temperatures and the
+change in volume and bond distances of the constituent
+oxides. This temperature dependence is most notable for
+5
+0 100 200 300 400
+Mixing enthalpy HDFT (meV/f.u.)
+0
+100
+200
+300
+400
+Mixing enthalpy HMACE (meV/f.u.)
+(a) 2-component AO2
+RMS error (meV)
+-PbO2        
+baddeleyite 
+rutile            
+  24
+  26
+  47
+0 100 200 300 400
+Enthalpy descriptor DFT (meV/f.u.)
+0
+100
+200
+300
+400
+Mixing enthalpy HMACE (meV/f.u.)
+(b) 4-component AO2
+-PbO2        
+R2=0.6641
+baddeleyite 
+R2=0.8629
+rutile            
+R2=0.7225
+FIG. 2. (a) Comparison of the mixing enthalpies of 2-component AO2 SQS cells calculated using MACE versus DFT, the
+dashed red line shows ∆ HMACE = ∆ HDFT. (b) Comparison of the mixing enthalpies of 4-component AO2 calculated using
+MACE versus the simplified enthalpy descriptor µDFT suggested in Ref. [18].
+Pb which begins to reduce from PbO2 to PbO at approx-
+imately 300 ◦C under ambient conditions, thus requiring
+a correction to be applied which raises ∆ HHEO. That
+correction is not applied here to be consistent with the
+existing data presented, but it should be noted that when
+the correction is applied, Pb-containing compounds tend
+to become considerably less favorable [18].
+A second limitation of ∆ HHEO as a descriptor is that
+this enthalpy of mixing only considers the binary con-
+stituents, while alternative competing phases (ordered or
+disordered mixtures of the ternary, quaternary etc. ox-
+ides) that may be more energetically favorable are not
+calculated. This partly explains why formation enthalpy
+cutoffs for synthesizability are often stated as being ap-
+proximately 100 meV/f.u. [16, 18] despite furnaces easily
+achieving temperatures of 1500◦C, equivalent to a mixing
+enthalpy of 210 or 244 meV/f.u. for a 4- or 5-component
+HEO, respectively (from Eqn. 3). For screening pur-
+poses, the cutoff enthalpy for synthesizability is lower
+than the ideal theoretical maximum, most likely due to
+the complications of polymorphs, ternary ordered phases,
+or partially disordered phases, that can form at high tem-
+peratures.
+Fig. 3 shows the performance of three different pairs
+of descriptors used to describe the 35 4-component com-
+pounds. Only the data point of the crystal structure with
+the lowest entropy descriptor is shown for each chemi-
+cal composition. The star signifies the known synthesiz-
+able compound, (Hf,Sn,Ti,Zr)O 2, while the squares sig-
+nify Pb-containing compounds to highlight issues with
+Pb reduction. The leftmost panel, Fig. 3(a), summarizes
+the results from [18]. The enthalpy descriptor, µDFT,
+is defined as the average of all the constituents pairwise
+mixing enthalpies, as discussed in Sec. III A. The entropy
+descriptor, σDFT, is the variance of all the constituents
+pairwise mixing enthalpies. If an oxidation penalty on
+Pb is applied the successfully synthesized compound is
+more clearly distinguished, as it has the lowest value of
+both enthalpy and entropy descriptor.
+In Fig. 3(b) the bond length descriptor, ˜σbond, is plot-
+ted against the MACE calculated enthalpy of mixing,
+∆HMACE. Here the crystal phase shown is the same as
+in Fig. 3(c) for easier comparison. If the lowest bond
+descriptor is used to determine the most favorable crys-
+tal phase instead, it predicts all phases, except one, to
+be rutile, including (Hf,Sn,Ti,Zr)O 2. This highlights the
+inability of the bond length descriptor to fairly evaluate
+inherently anisotropic coordination environments, such
+as the one found in the α-PbO2 structure.
+In this work, we introduce a new descriptor, σEi (see
+Eq. 7), that uses the standard deviation of the individ-
+ual atom energies of the constituent cations as a mea-
+sure of entropy. In Fig. 3(c), this new descriptor is
+plotted against the MACE calculated enthalpy of mix-
+ing, ∆ HMACE. The successfully synthesized compound
+is clearly identified in the correct crystal structure, with-
+out additional considerations about Pb. The use of both
+these descriptors predicts more potential compounds in
+the rutile structure over the α-PbO2 structure, but σEi
+correctly predicts (Hf,Sn,Ti,Zr)O2 to form in the α-PbO2
+phase. As none of the other compounds have been suc-
+cessfully synthesized in the lab it could well be that the
+6
+0 50 100 150
+Enthalpy descriptor DFT (meV/f.u.)
+0
+50
+100
+150
+Entropy descriptor DFT (meV)
+(Hf,Sn,Ti,Zr)O2
+(a)
+-PbO2
+baddeleyite
+rutile
+0 100 200 300 400
+Mixing enthalpy HMACE (meV/f.u.)
+0.0
+0.1
+0.2
+Bond descriptor bond (Å)
+(Hf,Sn,Ti,Zr)O2
+(b)
+-PbO2
+baddeleyite
+rutile
+0 100 200 300 400
+Mixing enthalpy HMACE (meV/f.u.)
+0
+20
+40
+60
+80
+Entropy descriptor Ei (meV)
+(Hf,Sn,Ti,Zr)O2
+(c)
+-PbO2
+baddeleyite
+rutile
+FIG. 3. Scatter diagrams of the 35 4-component compounds where only the crystal structure with the lowest entropy descriptor
+(σDFT or σEi ) for each compound is shown. The star indicates the only successfully synthesized compound, (Hf,Sn,Ti,Zr)O 2,
+which all approaches correctly find to prefer the α-PbO2 structure, and all Pb-containing compounds are shown by a square.
+(a) Entropy descriptor, σDFT, plotted against the enthalpy descriptor, µDFT, both calculated previously using DFT [18]. The
+successfully synthesized compound is identified disregarding the Pb-containing compounds. (b) The MACE calculated enthalpy
+of mixing, ∆HMACE, plotted against the bond length descriptor, ˜σbond. By this metric, the successfully synthesized compound
+is not identified as the most promising. (c) The MACE calculated enthalpy of mixing, ∆ HMACE, plotted against the MACE
+calculated Ei entropy descriptor, σEi . The successfully synthesized compound is clearly identified as the most promising
+candidate.
+0 20 40 60 80 100
+Entropy descriptor Ei (meV)
+0.00
+0.05
+0.10
+0.15
+0.20
+Bond descriptor bond (Å)
+4-component AO2
+-PbO2
+baddeleyite
+rutile
+FIG. 4. A comparison between the two descriptors, the
+bond-length descriptor ˜σbond and the individual atom energy
+based entropy descriptor, σEi , from the MACE calculations
+for each 4-component compound and crystal structures.
+rutile structure is the most favourable for many of these
+compounds.
+As can be seen in Fig. 4, our newly introduced de-
+scriptor does correlate with the bond-length descriptor
+previously used in rock-salts to predict synthesizability
+[16]. This suggests that bond-descriptors measure sim-
+ilar characteristics of the relaxed structures to the en-
+tropy descriptor we have proposed. However, while the
+entropy descriptor does broadly correlate with structural
+disorder, if we compare Fig. 3(b) and (c), it becomes
+clear that the entropy descriptor is better able to distin-
+guish the one successfully synthesized tetravalent HEO
+compound, (Hf,Sn,Ti,Zr)O 2, from the other calculated
+compounds. The use of the bond-descriptor would sug-
+gest that there are other synthesizable compounds with
+both lower ∆H and σbond. For the purposes of screening,
+whilst use of σbond would allow us to narrow down the
+number of compositions to attempt in the lab, the en-
+tropy descriptor provides finer resolution, distinguishing
+compounds with similar bond disorder which still have
+unfavorable local environments. Furthermore, the syn-
+thesized compound falls within the low ∆ H and low σEi
+region, indicating its superior utility as a predictor of
+synthesizability.
+C. High-throughput synthesizability search of 4-
+and 5- component compositions
+We applied our methodology to an extensive search
+over 4- and 5-component HEO compositions drawn from
+a 14-element set (Ti, V, Mn, Ge, Zr, Nb, Ru, Rh, Sn, Ce,
+Hf, Ir, Pt, and Pb), requiring the calculation of 3,003
+7
+unique chemical compositions. Each composition was
+evaluated in three candidate structures: α-PbO2, badde-
+leyite, and rutile. Initial calculations of the compounds
+in the fluorite phase had significantly higher enthalpies of
+formation and so were discounted. In total this required
+the full relaxation of approximately 10,000 supercells of
+∼103 atoms.
+With the main objective of this high-throughput
+method being to discover new HEOs, a measure of syn-
+thesizability is required. For a compound to be synthe-
+sizable, both the enthalpy descriptor and the entropy de-
+scriptor have to be sufficiently low. A large enthalpy de-
+scriptor would lead to the formation of competing phases,
+while a large entropy descriptor indicates that certain in-
+teractions are more or less favorable than others, leading
+to formation of ordered phases or clustering. An esti-
+mate of synthesizability based on both these descriptors
+is essentially a closeness to zero criterion, where the im-
+portance given to the enthalpy and entropy descriptors
+can be weighted.
+A couple of synthesizability descriptors have been sug-
+gested in the literature. A mixed enthalpy-entropy de-
+scriptor has been proposed and demonstrated on high en-
+tropy metal carbides [13]. Their enthalpy and entropy de-
+scriptors are normalized based on the search space, which
+works well for rock-salt structured carbides due to the
+prevalence of high entropy compositions in this space, but
+is not as applicable to a search space where discoveries
+are expected to be rarer. A disordered enthalpy–entropy
+descriptor, where one descriptor is divided by the other
+has been applied to carbides, carbonitrides, and diborides
+[14]. However, the boundary between synthesizable and
+not is dependent on the system under investigation.
+We suggest a different estimate of synthesizability
+ρ = 1√
+2
+s σEi
+wσ
+2
++
+ ∆HHEO
+wH
+2
+(9)
+where wσ and wH are scaling factors for the entropy and
+enthalpy descriptor terms respectively. Scaling factors
+are required in order to define the relevant ”distance”
+metric for each descriptor. There are many potential
+ways one could set the scaling factors, either from the
+distribution of the calculated data, or knowledge from
+lab-based synthesis. In this case, as there is only one
+known example of a successfully synthesized compound,
+(Hf,Sn,Ti,Zr)O2, we set its synthesizability to 1.0 by set-
+ting wσ and wH equal to the compound’s calculated en-
+tropy and enthalpy descriptor values. This would then
+suggest anything with a synthesizability lower than 1.0
+has a high probability of being made in the lab, with
+probability decreasing as the synthesizability value in-
+creases.
+Figure 5 displays a scatter plot of σEi vs. ∆ HMACE
+for the crystal phase with the lowest synthesizability de-
+scriptor, ρ, for all (a) 4- and (b) 5-component compounds.
+The rutile structure (green) dominates as the most likely
+crystal phase according to ρ, accounting for 70% and
+0 100 200 300 400 500 600
+Mixing enthalpy HMACE (meV/f.u.)
+0
+20
+40
+60
+80
+100
+120
+Entropy descriptor Ei (meV)
+(Hf,Sn,Ti,Zr)O2
+(a) 4-component AO2
+-PbO2
+baddeleyite
+rutile
+0 100 200 300 400 500 600
+Mixing enthalpy HMACE (meV/f.u.)
+0
+20
+40
+60
+80
+100
+120
+Entropy descriptor Ei (meV)
+(b) 5-component AO2
+Attempted syntheses
+(Hf,Sn,Ti,Zr,Ce)O2
+(Hf,Sn,Ti,Zr,Ge)O2
+(Hf,Sn,Ti,Zr,Pb)O2
+FIG. 5. Scatter plots of all (a) 4- and (b) 5-component
+AO2 HEO compounds showing the entropy descriptor σEi
+versus the enthalpy of mixing ∆ HMACE for the relaxed crys-
+tal phases with the lowest synthesizability descriptor, ρ. All
+compounds containing Pb are shown as smaller squares to
+highlight the lack of applied Pb-penalty. The successfully syn-
+thesized (Hf,Sn,Ti,Zr)O 2 compound is shown as a star (blue
+denoting it is in the α-PbO2 phase), and the unsuccessful syn-
+thesis attempts [18] are shown as crosses.
+8
+75% of predicted 4- and 5-component compounds re-
+spectively. Notably, even in this dramatically expanded
+composition space, the known synthesizable 4-component
+system (Hf,Sn,Ti,Zr)O2 is clearly distinguished in the re-
+gion of low entropy and enthalpy descriptor, and is also
+predicted to be in the correct phase, α-PbO2. Only Pb-
+containing compounds (shown as squares) have values
+near it, as a physically motivated reduction penalty is not
+applied [18]. This supports our hypothesis that synthe-
+sizability correlates with both low energetic disorder and
+thermodynamic stability. It also corroborates the experi-
+mental experience that there may only be a small fraction
+of HEO compositions, when compared to the multitude
+possible, that may be synthesizable or metastable at high
+temperatures.
+The only other compounds with a relatively low ρ that
+do not contain Pb (the full list ordered by ρ is avail-
+able in the Supplementary Material [24]) are predicted
+to be rutile, with the lowest being (Ir,Pt,Rh,Ru)O 2 and
+(Hf,Pt,Sn,Ti)O2. The compound with the second lowest
+synthesizability descriptor predicted to have the α-PbO2
+crystal structure is (Ge,Hf,Ti,Zr)O 2, similar to the only
+successfully synthesized compound with Ge swapped in
+for Sn. However, this compound appears at 50th position
+in the list ranked according to ρ and has a relatively high
+mixing enthalpy of 129 meV/f.u. and entropy descriptor
+of 41 meV/f.u. This shows further evidence of the selec-
+tivity of the descriptor, where it correctly predicts the
+α-PbO2 structure of (Hf,Sn,Ti,Zr)O 2.
+The high-throughput search is extended to 5-
+component systems in Fig. 5(b). The attempted synthe-
+ses from ref. [18] are highlighted, each of which involve
+the same 4 elements as the known synthesizable com-
+pound with the addition of 1 element. These syntheses
+failed, in air, for three different reasons: in the case of
+(Hf,Sn,Ti,Zr,Ce)O2 the mixing enthalpy is too high, in
+the case of (Hf,Sn,Ti,Zr, Pb)O2 a reduction of Pb is ob-
+served, and in the case of (Hf,Sn,Ti,Zr,Ge)O2 an ordered
+zircon-structured phase is formed.
+The broader trend across all compositions suggests
+that these combined descriptors effectively prioritize can-
+didate systems. If we assume that ρ is not an absolute
+cutoff, several new 5-component systems can be tenta-
+tively identified as targets for synthesis, potentially ex-
+tending the known compositional range of tetravalent
+HEOs. However, several compounds that were previ-
+ously found not to be synthesizable via solid state syn-
+thesis are in close proximity to those targets. Only four
+of the calculated 5-component HEOs have a lower ρ
+than (Hf,Sn,Ti,Zr, Ge)O2. Two of them are also addi-
+tions to the successfully synthesized 4-component HEO,
+namely (Hf,Sn,Ti,Zr, Pt)O2 and (Hf,Sn,Ti,Zr, Mn)O2.
+The other two are similar to one of the novel pre-
+dicted 4-component compounds, (Ir,Mn,Pt,Rh,Ru)O 2
+and (Hf,Sn,Ti,Pt,Rh)O 2. These compounds are all pre-
+dicted to be rutile by the synthesizability descriptor.
+Given the thousands of calculated structures, the fact
+that so few compounds are near the synthesizability re-
+gion shows once more the nontrivial nature of the search
+for stable HEOs.
+D. Discussion
+The speed-up that comes from using the MACE foun-
+dation model to screen thousands of compositions and
+structures per day cannot be overstated. The alternative
+is to run far fewer, simplified, DFT calculations, or use
+brute force guided by chemical intuition in a laboratory
+setting to attempt to synthesize new materials from a
+much reduced sampling pool. However, there are some
+limitations and blindspots to the MLIP approach.
+A fundamental limitation of MACE is its lack of ex-
+plicit descriptors for long-range interactions, relying on
+the Atomic Cluster Expansion (ACE) [25] to describe lo-
+cal environments and inference from DFT training data
+for longer-range effects. MACE-MP-0 is trained on the
+Materials Project Trajectory (MPtrj) Dataset [26], which
+contain information on chemical compositions, struc-
+tures, energies, magnetic moments, forces, and stresses.
+While this enables DFT-comparable accuracy, large re-
+gions of chemical and structural space remain sparsely
+represented, occasionally leading to non-converging cal-
+culations or unphysical atomic relaxations.
+Fortunately, the field of universal MLIPs is progressing
+quickly. Additional training data from open sources such
+as the Alexandria dataset [27] and Open Materials 2024
+[28] are now available. MACE-MPA-0, a new version,
+includes the Alexandria dataset and halves the MAE of
+MACE-MP-0. New machine learning models are easy to
+insert into the methodology pipeline, sometimes only re-
+quiring changing one line of code, and any improvements
+in potentials can be quickly taken advantage of.
+There are other promising avenues for improving model
+accuracy without relying on new foundational models
+trained at great expense on large datasets. Fine-tuning
+MACE on targeted data, especially for chemical envi-
+ronments that lie on the fringes of the training distribu-
+tion, has been shown to improve convergence and sta-
+bility in previously problematic systems [29]. Building
+these small, targeted, datasets can be achieved by using
+methods like active learning, which use uncertainty quan-
+tification [30] to select structures in areas of the models
+maximum uncertainty and so limit the number of expen-
+sive DFT calculations necessary.
+Polymorphism, where the same chemical composition
+can exhibit a variety of crystal structures, is a common
+behavior in oxides and poses a challenge for MLIPs. TiO2
+has 12 polymorphs, with enthalpy differences as small as
+a few meV/f.u., meaning DFT struggles to rank phases
+reliably dependent on the functionals and pseudopoten-
+tials used [31]. Similarly, in (Hf,Sn,Ti,Zr)O2 the enthalpy
+difference between the α-PbO2 and rutile structures cal-
+culated with MACE is only ∼ 4 meV/f.u.. Nevertheless,
+if lab synthesis yields an unexpected polymorph, it can
+still be viewed as a predictive success.
+9
+Oxides can exhibit multiple oxidation states depending
+on temperature and oxygen partial pressure. The selec-
+tion of elements explored here contains some noble metals
+(Ru, Rh, Ir, Pt) which will reduce to metals at intermedi-
+ate to high temperatures unless exposed to highly oxidiz-
+ing conditions. Some of these elements are also present
+in compounds with low ρ values. On the contrary, oxides
+of V and Nb will oxidize at intermediate to high temper-
+atures unless they are sealed in a practically oxygen-free
+atmosphere. Mixing elements from these two groups may
+prove difficult, due to the incompatibility of the oxygen
+chemical potentials necessary to keep the oxidation state
+at 4+. A solution to this issue is proposed in using a
+oxygen chemical potential overlap descriptor [32].
+Unlike DFT, MACE has no explicit information about
+charge states and electronic bands; all energetics are in-
+ferred from the local structural and chemical environ-
+ment. However, the charge states are to some extent
+inferred by the neural net from the local environments.
+An attempt to include Sc, which is nominally trivalent,
+in the calculations led to issues where the model pre-
+dicted compounds with unreasonable oxidation states,
+even when correcting for oxidation potentials as outlined
+in Sec. II D. The training data does not have sufficient
+information about nominally tetravalent Sc, and as such
+does not know that it is unfavorable.
+There are additional experimental limitations to syn-
+thesis that the calculations also do not take into account.
+For instance, if the melting point of some of the compo-
+nents is much lower than others, it might be impossible
+to find a suitable temperature for solid state synthesis
+where none of the components are melting, yet all have
+sufficient thermal energy to diffuse and react. Volatiliza-
+tion is also an issue with certain reactants. Such limita-
+tions can partially be overcome by ensuring that there is
+a feedback loop between computational predictions and
+experimental synthesis, so that the results can be filtered
+based on practical know-how of which combinations are
+reasonable. Depending on the specific practical problem,
+alternative synthesis methods might be able to circum-
+vent the issues [33, 34].
+IV. CONCLUSIONS AND OUTLOOK
+The potential chemical composition space for high en-
+tropy oxides is enormous, and yet discovery of synthesiz-
+able compounds are relatively rare and experimentally
+driven. In this work, we have demonstrated a compu-
+tationally efficient and physically grounded method for
+computational prediction of synthesizability in high en-
+tropy oxides, by applying it to a model system comprised
+of tetravalent elements and crystal structures.
+Leveraging the universal MACE machine learning in-
+teratomic potential, we evaluated the enthalpy of mixing,
+local bond disorder, and a novel energy-based entropy de-
+scriptor across thousands of candidate compositions and
+structures. Our comparison with DFT data and prior
+experimental results confirms the validity of MACE pre-
+dictions for multi-component disordered systems. We
+showed that while the enthalpy descriptor provides a gen-
+eral indication of stability, our entropy descriptor cap-
+tures additional effects which are equally critical to syn-
+thesizability.
+This framework provides a blueprint for large-scale
+screening of disordered oxide systems and paves the way
+toward rational design of synthesizable high entropy ma-
+terials. Extending to new search spaces with different
+elements, crystal structures, and even to off-equimolar
+compositions is straightforward. Computational work in
+this field has, up until now, been focused on rationalizing
+and testing existing families of compounds. We hope that
+in the near future we will find true computational predic-
+tions of new high entropy materials using this method.
+V. DA T A A V AILABILITY
+Data and code is available at https://github.com/
+od-qmul/HEO_search.
+ACKNOWLEDGMENTS
+This work was funded by the UKRI Guarantee
+Marie Sk lodowska-Curie grant administered through the
+Engineering and Physical Sciences Research Council
+(EP/X034429/1). We are grateful to our colleagues at
+the Quantum Matter Institute’s “Atomistic approach
+to emergent properties of disordered materials” Grand
+Challenge for insightful conversations on high entropy
+oxides. We would also like to thank Prof. Christoph Or-
+tner and Cheuk Hin Ho for their advice on MLIPs. This
+research was undertaken thanks in part to funding from
+the Natural Sciences and Engineering Research Council
+of Canada (NSERC) and the Canada First Research Ex-
+cellence Fund (CFREF), Quantum Materials and Future
+Technologies Program.
+[1] C. M. Rost, E. Sachet, T. Borman, A. Moballegh, E. C.
+Dickey, D. Hou, J. L. Jones, S. Curtarolo, and J.-P.
+Maria, Entropy-stabilized oxides, Nature Communica-
+tions 6, 8485 (2015).
+[2] R.-Z. Zhang and M. J. Reece, Review of high entropy ce-
+ramics: design, synthesis, structure and properties, Jour-
+nal of Materials Chemistry A 7, 22148 (2019).
+[3] C. Oses, C. Toher, and S. Curtarolo, High-entropy ce-
+ramics, Nature Reviews Materials 5, 295 (2020).
+10
+[4] B. L. Music´ o, D. Gilbert, T. Z. Ward, K. Page, E. George,
+J. Yan, D. Mandrus, and V. Keppens, The emergent field
+of high entropy oxides: Design, prospects, challenges, and
+opportunities for tailoring material properties, APL Ma-
+terials 8, 040912 (2020).
+[5] S. J. McCormack and A. Navrotsky, Thermodynamics of
+high entropy oxides, Acta Materialia 202, 1 (2021).
+[6] S. S. Aamlid, M. Oudah, J. Rottler, and A. M. Hal-
+las, Understanding the Role of Entropy in High Entropy
+Oxides, Journal of the American Chemical Society 145,
+5991 (2023).
+[7] A. Sarkar, L. Velasco, D. Wang, Q. Wang, G. Ta-
+lasila, L. de Biasi, C. K¨ ubel, T. Brezesinski, S. S. Bhat-
+tacharya, H. Hahn, and B. Breitung, High entropy oxides
+for reversible energy storage, Nature Communications 9
+(2018).
+[8] D. B´ erardan, S. Franger, A. K. Meena, and N. Dra-
+goe, Room temperature lithium superionic conductivity
+in high entropy oxides, Journal of Materials Chemistry
+A 4, 9536 (2016).
+[9] Y. Sun and S. Dai, High-entropy materials for catalysis:
+A new frontier, Sci. Adv 7 (2021).
+[10] F. Li, L. Zhou, J. X. Liu, Y. Liang, and G. J. Zhang,
+High-entropy pyrochlores with low thermal conductiv-
+ity for thermal barrier coating materials, Journal of Ad-
+vanced Ceramics 8, 576 (2019).
+[11] D. Zagorac, H. M¨ uller, S. Ruehl, J. Zagorac, and
+S. Rehme, Recent developments in the Inorganic Crystal
+Structure Database: theoretical crystal structure data
+and related features, Journal of Applied Crystallography
+52, 918 (2019).
+[12] K. C. Pitike, S. Kc, M. Eisenbach, C. A. Bridges, and
+V. R. Cooper, Predicting the phase stability of multicom-
+ponent high-entropy compounds, Chemistry of Materials
+32, 7507 (2020).
+[13] D. Dey, L. Liang, and L. Yu, Mixed Enthalpy–Entropy
+Descriptor for the Rational Design of Synthesizable High-
+Entropy Materials Over Vast Chemical Spaces, Journal
+of the American Chemical Society 146, 5142 (2024).
+[14] S. Divilov, H. Eckert, D. Hicks, C. Oses, C. Toher,
+R. Friedrich, M. Esters, M. J. Mehl, A. C. Zettel, Y. Led-
+erer, E. Zurek, J. P. Maria, D. W. Brenner, X. Campi-
+longo, S. Filipovi´ c, W. G. Fahrenholtz, C. J. Ryan, C. M.
+DeSalle, R. J. Crealese, D. E. Wolfe, A. Calzolari, and
+S. Curtarolo, Disordered enthalpy–entropy descriptor for
+high-entropy ceramics discovery, Nature 625, 66 (2024).
+[15] B. Deng, P. Zhong, K. J. Jun, J. Riebesell, K. Han, C. J.
+Bartel, and G. Ceder, Chgnet as a pretrained universal
+neural network potential for charge-informed atomistic
+modelling, Nature Machine Intelligence 5, 1031 (2023).
+[16] J. T. Sivak, S. S. Almishal, M. K. Caucci, Y. Tan,
+D. Srikanth, J. Petruska, M. Furst, L.-Q. Chen, C. M.
+Rost, J.-P. Maria, and S. B. Sinnott, Discovering High-
+Entropy Oxides with a Machine-Learning Interatomic
+Potential, Physical Review Letters 134, 216101 (2025).
+[17] I. Batatia, P. Benner, Y. Chiang, A. M. Elena, D. P.
+Kov´ acs, J. Riebesell, X. R. Advincula, M. Asta, W. J.
+Baldwin, N. Bernstein, A. Bhowmik, S. M. Blau,
+V. C˘ arare, J. P. Darby, S. De, F. D. Pia, V. L. De-
+ringer, R. Elijoˇ sius, Z. El-Machachi, E. Fako, A. C.
+Ferrari, A. Genreith-Schriever, J. George, R. E. A.
+Goodall, C. P. Grey, S. Han, W. Handley, H. H.
+Heenen, K. Hermansson, C. Holm, J. Jaafar, S. Hof-
+mann, K. S. Jakob, H. Jung, V. Kapil, A. D. Ka-
+plan, N. Karimitari, N. Kroupa, J. Kullgren, M. C.
+Kuner, D. Kuryla, G. Liepuoniute, J. T. Margraf, I.-
+B. Magd˘ au, A. Michaelides, J. H. Moore, A. A. Naik,
+S. P. Niblett, S. W. Norwood, N. O’Neill, C. Ortner,
+K. A. Persson, K. Reuter, A. S. Rosen, L. L. Schaaf,
+C. Schran, E. Sivonxay, T. K. Stenczel, V. Svahn, C. Sut-
+ton, C. van der Oord, E. Varga-Umbrich, T. Vegge,
+M. Vondr´ ak, Y. Wang, W. C. Witt, F. Zills, and
+G. Cs´ anyi, A foundation model for atomistic materials
+chemistry (2023), arXiv:2401.00096 [physics.chem-ph].
+[18] S. S. Aamlid, G. H. Johnstone, S. Mugiraneza, M. Oudah,
+J. Rottler, and A. M. Hallas, Phase stability of entropy
+stabilized oxides with the α-PbO2 structure, Communi-
+cations Materials 4 (2023).
+[19] J. H. Chang, D. Kleiven, M. Melander, J. Akola,
+J. M. Garcia-Lastra, and T. Vegge, CLEASE: a versa-
+tile and user-friendly implementation of cluster expan-
+sion method, Journal of Physics: Condensed Matter 31,
+325901 (2019), publisher: Institute of Physics Publishing.
+[20] A. Hjorth Larsen, J. Jørgen Mortensen, J. Blomqvist,
+I. E. Castelli, R. Christensen, M. Du lak, J. Friis,
+M. N. Groves, B. Hammer, C. Hargus, E. D. Hermes,
+P. C. Jennings, P. Bjerre Jensen, J. Kermode, J. R.
+Kitchin, E. Leonhard Kolsbjerg, J. Kubal, K. Kaasb-
+jerg, S. Lysgaard, J. Bergmann Maronsson, T. Max-
+son, T. Olsen, L. Pastewka, A. Peterson, C. Rost-
+gaard, J. Schiøtz, O. Sch¨ utt, M. Strange, K. S. Thyge-
+sen, T. Vegge, L. Vilhelmsen, M. Walter, Z. Zeng,
+and K. W. Jacobsen, The atomic simulation environ-
+ment—a Python library for working with atoms, Journal
+of Physics: Condensed Matter 29, 273002 (2017).
+[21] A. Jain, S. P. Ong, G. Hautier, W. Chen, W. D. Richards,
+S. Dacek, S. Cholia, D. Gunter, D. Skinner, G. Ceder,
+and K. A. Persson, Commentary: The materials project:
+A materials genome approach to accelerating materials
+innovation, APL Materials 1, 011002 (2013).
+[22] M. K. Horton, P. Huck, R. X. Yang, J. M. Munro,
+S. Dwaraknath, A. M. Ganose, R. S. Kingsbury, M. Wen,
+J. X. Shen, T. S. Mathis, A. D. Kaplan, K. Berket,
+J. Riebesell, J. George, A. S. Rosen, E. W. C. Spotte-
+Smith, M. J. McDermott, O. A. Cohen, A. Dunn, M. C.
+Kuner, G.-M. Rignanese, G. Petretto, D. Waroquiers,
+S. M. Griffin, J. B. Neaton, D. C. Chrzan, M. Asta,
+G. Hautier, S. Cholia, G. Ceder, S. P. Ong, A. Jain, and
+K. A. Persson, Accelerated data-driven materials science
+with the materials project, Nature Materials (2025).
+[23] P. J. Spencer, A brief history of CALPHAD, Calphad:
+Computer Coupling of Phase Diagrams and Thermo-
+chemistry 32, 1 (2008).
+[24] https://github.com/od-qmul/HEO search.
+[25] R. Drautz, Atomic cluster expansion for accurate and
+transferable interatomic potentials, Physical Review B
+99, 014104 (2019).
+[26] B. Deng, Materials Project Trajectory (MPtrj) Dataset
+(2023).
+[27] J. Schmidt, N. Hoffmann, H.-C. Wang, P. Borlido, P. J.
+M. A. Carri¸ co, T. F. T. Cerqueira, S. Botti, and M. A. L.
+Marques, Machine-Learning-Assisted Determination of
+the Global Zero-Temperature Phase Diagram of Mate-
+rials, Advanced Materials 35, 2210788 (2023).
+[28] L. Barroso-Luque, M. Shuaibi, X. Fu, B. M. Wood,
+M. Dzamba, M. Gao, A. Rizvi, C. L. Zitnick, and Z. W.
+Ulissi, Open Materials 2024 (OMat24) Inorganic Materi-
+als Dataset and Models (2024), arXiv:2410.12771 [cond-
+11
+mat].
+[29] H. Kaur, F. D. Pia, I. Batatia, X. R. Advincula,
+B. X. Shi, J. Lan, G. Cs´ anyi, A. Michaelides, and
+V. Kapil, Data-efficient fine-tuning of foundational mod-
+els for first-principles quality sublimation enthalpies,
+Faraday Discussions 256, 120 (2025).
+[30] J. A. Bilbrey, J. S. Firoz, M.-S. Lee, and S. Choudhury,
+Uncertainty quantification for neural network potential
+foundation models, npj Computational Materials 11, 109
+(2025).
+[31] M. T. Curnan and J. R. Kitchin, Investigating the ener-
+getic ordering of stable and metastable TiO2 polymorphs
+using DFT+U and hybrid functionals, The Journal of
+Physical Chemistry C 119, 21060 (2015).
+[32] S. S. Almishal, M. Furst, Y. Tan, J. T. Sivak, G. Bejger,
+D. Srikanth, J. Petruska, C. M. Rost, S. B. Sinnott, L.-
+Q. Chen, et al., Thermodynamics-inspired high-entropy
+oxide synthesis, arXiv preprint arXiv:2503.07865 (2025).
+[33] H. Chen, W. Lin, Z. Zhang, K. Jie, D. R. Mullins,
+X. Sang, S.-Z. Yang, C. J. Jafta, C. A. Bridges, X. Hu,
+R. R. Unocic, J. Fu, P. Zhang, and S. Dai, Mechanochem-
+ical synthesis of high entropy oxide materials under ambi-
+ent conditions: Dispersion of catalysts via entropy max-
+imization, ACS Materials Letters 1, 83 (2019).
+[34] M. U. Gonz´ alez-Rivas, S. S. Aamlid, M. R. Rutherford,
+J. Freese, R. Sutarto, N. Chen, E. E. Villalobos-Portillo,
+H. Castillo-Michel, M. Kim, H. Takagi, et al., Impact of
+synthesis method on the structure and function of high
+entropy oxides, Journal of the American Chemical Soci-
+ety 146, 26048 (2024).

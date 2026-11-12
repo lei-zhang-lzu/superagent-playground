@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "generated_at": "2026-11-10T08:37:00.458Z",
+  "request": {
+    "doi": "10.1002/advs.202515766",
+    "title": "Machine Learning Discovery of Record-Low Lattice Thermal Conductivity in Double Perovskites",
+    "si_requested": true
+  },
+  "summary": {
+    "total": 1,
+    "downloaded": 1,
+    "with_si": 1
+  },
+  "results": [
+    {
+      "doi": "10.1002/advs.202515766",
+      "title": "Machine Learning Discovery of Record-Low Lattice Thermal Conductivity in Double Perovskites",
+      "status": "open_access_downloaded",
+      "accessMode": "open_access",
+      "publisher": "Wiley",
+      "journal": "Advanced Science",
+      "year": 2026,
+      "file": "PDFs/Anam_2026_AdvancedScience_Record-Low-LTC.pdf",
+      "bytes": 4805432,
+      "pages": 15,
+      "sha256": "60def647562d111f2349c35090a72e769e6751c5a2c834b0f760715fbae70460",
+      "source": "https://digital.csic.es/bitstream/10261/445122/1/Anam_AdvSci_2026_editorial.pdf",
+      "repository": "https://digital.csic.es/handle/10261/445122",
+      "note": "Publisher pdfdirect returned HTTP 403 from this environment. Saved the CC BY author-deposited published PDF from DIGITAL.CSIC.",
+      "si": {
+        "status": "downloaded",
+        "file": "SupportingInformation/Anam_2026_AdvancedScience_Record-Low-LTC_SI.pdf",
+        "bytes": 810504,
+        "pages": 8,
+        "sha256": "cb77fd184fc656ccb007683553fdcdc61c5040799532e8b7e848a65bb4671b1e",
+        "source": "https://digital.csic.es/bitstream/10261/445122/2/Anam_AdvSci_2026_suppl_editorial.pdf"
+      }
+    }
+  ]
+}

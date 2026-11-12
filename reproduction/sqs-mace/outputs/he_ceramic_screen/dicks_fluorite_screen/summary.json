@@ -1,0 +1,30 @@
+{
+  "pool": [
+    "Ce",
+    "Dy",
+    "Er",
+    "Gd",
+    "Hf",
+    "Ho",
+    "La",
+    "Sm",
+    "Y",
+    "Yb",
+    "Zr"
+  ],
+  "n_pool_pass_gate": 210,
+  "n_with_energy": 210,
+  "n_pass_energy": 78,
+  "n_rho_eligible": 33,
+  "n_pass_energy_missing_sigma": 0,
+  "n_F_pass_energy": {
+    "2": 51,
+    "3": 27
+  },
+  "kT_meV": 109.71157842699908,
+  "w_sigma_meV": 58.0829429587311,
+  "w_note": "w_H = k_B T at 1000 C hold (same as order_unmix). w_σ = median compensating-δ fluorite σ_Ei in the pool. Not fitted to XRD singles. ΔE_threat = max(ΔE_order, ΔE_unmix, 0).",
+  "rank": "Primary rank among pass_energy: radius_SD_A ascending. Secondary table: ρ_F ascending, Yb excluded from ρ rank.",
+  "not_rewriting_pass_gate": true,
+  "xrd_holdout": true
+}

@@ -1,0 +1,6 @@
+stage,must_contain,n_formulas,top1,top1_Score0,top1_delta_r_pct,top1_exp,top1_extras,next_by_Score0,next_is_Y
+unlocked,(none),2002,(YDyHoErTm)O2-d,0.956341804730531,1.1447663360798717,untested,Y-Dy-Ho-Er-Tm,Y,1
+lock_Zr,Zr,715,(ZrErTmYbLu)O2-d,0.8356785443448631,6.320093068055951,untested,Er-Tm-Yb-Lu,Er,0
+lock_Zr_Hf,Zr-Hf,220,(ZrHfCeYbLu)O2-d,0.7955343821258134,7.6012281410270655,untested,Ce-Yb-Lu,Ce,0
+lock_Zr_Hf_Ce,Zr-Hf-Ce,55,(ZrHfCeYbLu)O2-d,0.7955343821258134,7.6012281410270655,untested,Yb-Lu,Yb,0
+lock_Zr_Hf_Ce_Y,Zr-Hf-Ce-Y,10,(ZrHfCeYLu)O2-d,0.7860218458037802,8.324969629431187,untested,Lu,Lu,0

@@ -1,0 +1,3 @@
+metals,gamma_r,gamma_M,gamma_v,n_F,S_diffusion,S_sqs,delta_S,diffusion_S_le_sqs,n_vacancy,schemeC_rho_C,schemeC_pass_C,rho_C_diffusion,cif
+Ce-Y-Ho-Er-Yb,0.00034440364106558263,0.044817179441452026,0.015625,1,15.999999999999996,11.999999999999996,4.0,False,8,0.6713489996138452,True,,outputs/he_ceramic_screen/scheme_c_diffusion/smoke/cifs/CeYHoErYb_diff_init.cif
+Ce-Y-Dy-Ho-Er,0.0003916970454156399,0.04170827195048332,0.015625,1,58.00000000000001,9.999999999999996,48.000000000000014,False,8,1.8609421225959837,False,,outputs/he_ceramic_screen/scheme_c_diffusion/smoke/cifs/CeYDyHoEr_diff_init.cif

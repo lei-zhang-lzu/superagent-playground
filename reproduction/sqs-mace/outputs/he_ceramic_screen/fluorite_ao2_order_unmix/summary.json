@@ -1,0 +1,13 @@
+{
+  "delta_O": 0.0,
+  "kT_meV": 109.71157842699908,
+  "T_K": 1273.15,
+  "n_queue": 21,
+  "n_done": 21,
+  "n_pass": 21,
+  "pass": "dE_order <= kT and dE_unmix <= kT",
+  "ordered": "pyrochlore-like cation order on AO2 fluorite (no vacancies)",
+  "unmix": "x_host host-fluorite + x_RE RE-fluorite, same AO2",
+  "not_rewriting_pass_gate": true,
+  "T_note": "1000 C aerogel hold; pass_ou is dE <= kT, an empirical flag"
+}

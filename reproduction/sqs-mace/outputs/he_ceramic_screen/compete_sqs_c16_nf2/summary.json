@@ -1,0 +1,18 @@
+{
+  "n_formulas": 31,
+  "n_cells": 62,
+  "n_failed": 0,
+  "prototypes": [
+    "fluorite",
+    "ctype"
+  ],
+  "deltas": [
+    0.3
+  ],
+  "relaxed": true,
+  "cell_relax": "fullcell",
+  "mu_O_eV": null,
+  "rank_col_unchanged": "radius_SD_A",
+  "not_a_gate": true,
+  "note": "Oxygen-grid diagnostic: E(delta) fluorite vs C-type at the same O/M. Full-cell relax, not hydrostatic. Not a composition gate. Order/unmix at delta=0.20 is he_ceramic_order_unmix.py. Not E_mix subtraction, not G(T). Yb rows are diagnostic only."
+}

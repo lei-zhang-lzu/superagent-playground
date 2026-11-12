@@ -1,0 +1,24 @@
+{
+  "n_formulas": 8,
+  "n_cells": 80,
+  "n_failed": 0,
+  "n_pairs": 40,
+  "n_fluorite_wins_eligible": 0,
+  "closest_eligible_deltaE_meV": 42.6,
+  "closest_eligible_at": "(ZrHfCeLaSm)O2-d, delta=0.2",
+  "prototypes": [
+    "fluorite",
+    "ctype"
+  ],
+  "deltas": [
+    0.5,
+    0.4,
+    0.3,
+    0.2,
+    0.0
+  ],
+  "relaxed": true,
+  "mu_O_eV": null,
+  "rank_col_unchanged": "radius_SD_A",
+  "note": "E(delta) on fluorite vs C-type at the same oxygen content. Not E_mix subtraction, not G(T). Yb rows are diagnostic only."
+}

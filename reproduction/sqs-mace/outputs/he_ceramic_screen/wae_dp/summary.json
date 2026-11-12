@@ -1,0 +1,66 @@
+{
+  "track": "wae_dp",
+  "start": "empty",
+  "db": "F:\\cursor_project\\cursor_project\\WAE-GAD-TERM-new\\data\\data_base.csv",
+  "pool": [
+    "Zr",
+    "Hf",
+    "Ce",
+    "Y",
+    "Sm",
+    "Gd",
+    "Dy",
+    "Er",
+    "Yb",
+    "Lu",
+    "Tm",
+    "Ho",
+    "Nb",
+    "Mo",
+    "W",
+    "La"
+  ],
+  "n_library": 12376,
+  "n5": 4368,
+  "n6": 8008,
+  "n_min": 5,
+  "n_max": 6,
+  "reward": "Score0 (WAE CSV for n=5; WAE descriptors for n=6)",
+  "labels_in_reward": false,
+  "n_F_in_reward": false,
+  "strict_only": false,
+  "greedy_path": [
+    "Y",
+    "Dy",
+    "Er",
+    "Tm",
+    "Ho",
+    "STOP"
+  ],
+  "greedy_n": 5,
+  "greedy_n_F": 0,
+  "greedy_family": "RE_only",
+  "V_empty": 0.9923610399215091,
+  "q_empty_top3": [
+    {
+      "action": "Y",
+      "Q": 0.9923610399215091
+    },
+    {
+      "action": "Er",
+      "Q": 0.9923610399215091
+    },
+    {
+      "action": "Dy",
+      "Q": 0.9923610399215091
+    }
+  ],
+  "policy_P_n5": 0.1048,
+  "policy_P_n6": 0.8952,
+  "policy_P_n_F_eq_3": 0.028,
+  "policy_P_RE_only": 0.2624,
+  "policy_P_NbMoW": 0.1406,
+  "n_experiments": 22,
+  "top1": "YDyErTmHo",
+  "note": "New track from empty set. STOP only at n=5 or 6. No n_F lock. WAE Score0 prefers RE-only over fluorite."
+}

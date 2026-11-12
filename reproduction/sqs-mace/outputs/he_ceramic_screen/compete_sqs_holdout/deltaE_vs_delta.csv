@@ -1,0 +1,4 @@
+formula,metals,delta_O,e_fluorite_eV_per_cation,e_ctype_eV_per_cation,deltaE_F_minus_C_meV_per_cation,winner,has_Yb,rank_eligible
+(ZrHfCeYLa)O2-d,Zr-Hf-Ce-Y-La,0.2,-25.610308589984946,-25.667510062068875,57.20147208392845,ctype,0,True
+(ZrHfCeYGd)O2-d,Zr-Hf-Ce-Y-Gd,0.2,-27.415536287546853,-27.514146940222894,98.61065267604019,ctype,0,True
+(ZrHfCeGdYb)O2-d,Zr-Hf-Ce-Gd-Yb,0.2,-26.02066496410319,-26.0988959854702,78.2310213670101,ctype,1,False

@@ -1,0 +1,11 @@
+n,formula,family,n_F,n_rutile,reward,Score0,Tm_oxide_C,exp_label
+4,(ZrHfYbLu)O2-d,partial_fluorite_2,2,0,0.8457692307692307,0.7697663406369561,2599.5,untested
+4,(ZrHfYLu)O2-d,partial_fluorite_2,2,0,0.8438461538461538,0.7596456040177911,2597.0,untested
+4,(ZrHfTmLu)O2-d,partial_fluorite_2,2,0,0.8438461538461538,0.7669508439374751,2597.0,untested
+4,(ZrHfGdLu)O2-d,partial_fluorite_2,2,0,0.8428846153846153,0.7431974695676561,2595.75,untested
+4,(ZrHfHoLu)O2-d,partial_fluorite_2,2,0,0.8419230769230769,0.7583416635521579,2594.5,untested
+4,(ZrHfDyLu)O2-d,partial_fluorite_2,2,0,0.8405769230769231,0.7535150205692276,2592.75,untested
+4,(ZrHfCeLu)O2-d,ZrHfCe+RE,3,0,0.8390384615384615,0.7756008778636974,2590.75,untested
+4,(ZrHfYYb)O2-d,partial_fluorite_2,2,0,0.8332692307692308,0.7549880058113299,2583.25,untested
+4,(ZrHfTmYb)O2-d,partial_fluorite_2,2,0,0.8332692307692308,0.7617868613158579,2583.25,untested
+4,(ZrHfGdYb)O2-d,partial_fluorite_2,2,0,0.8323076923076923,0.7392533687534615,2582.0,untested

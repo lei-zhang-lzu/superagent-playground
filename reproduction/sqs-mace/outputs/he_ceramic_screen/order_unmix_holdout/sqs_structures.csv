@@ -1,0 +1,14 @@
+kind,formula,metals,queue_rank,role,exp_label,has_Yb,rank_eligible,cell_name,n_cations,n_oxygen,n_atoms,delta_O,decoration,host_re_unlike_pairs,n_16c_matched,sqs_pair_mismatch,cif_init
+sqs,(ZrHfCeYLa)O2-d,Zr-Hf-Ce-Y-La,1.0,cli,,0,True,ZrHfCeYLa_sqs,20,36,56,0.2,sqs_disordered,,,3.999999999999999,outputs/he_ceramic_screen/order_unmix_holdout/cifs/ZrHfCeYLa_sqs_init.cif
+pyrochlore_like,(ZrHfCeYLa)O2-d,Zr-Hf-Ce-Y-La,1.0,cli,,0,True,ZrHfCeYLa_pyrochlore_like,20,36,56,0.2,pyrochlore_like,32.0,,23.999999999999996,outputs/he_ceramic_screen/order_unmix_holdout/cifs/ZrHfCeYLa_pyrochlore_like_init.cif
+delta_like,(ZrHfCeYLa)O2-d,Zr-Hf-Ce-Y-La,1.0,cli,,0,True,ZrHfCeYLa_delta_like,20,36,56,0.2,delta_like,,10.0,3.999999999999999,outputs/he_ceramic_screen/order_unmix_holdout/cifs/ZrHfCeYLa_delta_like_init.cif
+backbone_fluorite,(ZrHfCe)O2,Zr-Hf-Ce,,backbone,,0,True,ZrHfCe_backbone_fluorite,12,24,36,0.0,backbone_fluorite,,,0.6666666666666673,outputs/he_ceramic_screen/order_unmix_holdout/cifs/ZrHfCe_backbone_fluorite_init.cif
+re_ctype,(YLa)O1.5,Y-La,,unmix_C,,0,True,YLa_re_ctype,32,48,80,0.5,re_ctype,,,0.0,outputs/he_ceramic_screen/order_unmix_holdout/cifs/YLa_re_ctype_init.cif
+sqs,(ZrHfCeYGd)O2-d,Zr-Hf-Ce-Y-Gd,2.0,cli,,0,True,ZrHfCeYGd_sqs,20,36,56,0.2,sqs_disordered,,,5.999999999999998,outputs/he_ceramic_screen/order_unmix_holdout/cifs/ZrHfCeYGd_sqs_init.cif
+pyrochlore_like,(ZrHfCeYGd)O2-d,Zr-Hf-Ce-Y-Gd,2.0,cli,,0,True,ZrHfCeYGd_pyrochlore_like,20,36,56,0.2,pyrochlore_like,34.0,,43.99999999999999,outputs/he_ceramic_screen/order_unmix_holdout/cifs/ZrHfCeYGd_pyrochlore_like_init.cif
+delta_like,(ZrHfCeYGd)O2-d,Zr-Hf-Ce-Y-Gd,2.0,cli,,0,True,ZrHfCeYGd_delta_like,20,36,56,0.2,delta_like,,10.0,5.999999999999998,outputs/he_ceramic_screen/order_unmix_holdout/cifs/ZrHfCeYGd_delta_like_init.cif
+re_ctype,(YGd)O1.5,Y-Gd,,unmix_C,,0,True,YGd_re_ctype,32,48,80,0.5,re_ctype,,,0.0,outputs/he_ceramic_screen/order_unmix_holdout/cifs/YGd_re_ctype_init.cif
+sqs,(ZrHfCeGdYb)O2-d,Zr-Hf-Ce-Gd-Yb,3.0,cli,,1,False,ZrHfCeGdYb_sqs,20,36,56,0.2,sqs_disordered,,,7.9999999999999964,outputs/he_ceramic_screen/order_unmix_holdout/cifs/ZrHfCeGdYb_sqs_init.cif
+pyrochlore_like,(ZrHfCeGdYb)O2-d,Zr-Hf-Ce-Gd-Yb,3.0,cli,,1,False,ZrHfCeGdYb_pyrochlore_like,20,36,56,0.2,pyrochlore_like,32.0,,29.999999999999993,outputs/he_ceramic_screen/order_unmix_holdout/cifs/ZrHfCeGdYb_pyrochlore_like_init.cif
+delta_like,(ZrHfCeGdYb)O2-d,Zr-Hf-Ce-Gd-Yb,3.0,cli,,1,False,ZrHfCeGdYb_delta_like,20,36,56,0.2,delta_like,,10.0,7.9999999999999964,outputs/he_ceramic_screen/order_unmix_holdout/cifs/ZrHfCeGdYb_delta_like_init.cif
+re_ctype,(GdYb)O1.5,Gd-Yb,,unmix_C,,1,False,GdYb_re_ctype,32,48,80,0.5,re_ctype,,,0.0,outputs/he_ceramic_screen/order_unmix_holdout/cifs/GdYb_re_ctype_init.cif

@@ -1,0 +1,78 @@
+{
+  "weights": {
+    "S_config": 0.003166014990631982,
+    "S_delta_r": 0.01584644821017361,
+    "S_valence": 0.35370396516969704,
+    "S_structure": 0.03788008396481504,
+    "S_Tm": 0.36851168107358034,
+    "S_oxide": 0.22089180659110194,
+    "n_F": 1.0260700113249728
+  },
+  "all_starts_hit": true,
+  "mean_n_target": 4.0,
+  "top1": "(ZrHfCeYLu)O2-d",
+  "top1_score": 1.914045752080129,
+  "starts": [
+    {
+      "start": "(empty)",
+      "path": "Zr -> Hf -> Ce -> Y -> Lu",
+      "hit_ZrHfCeY": true,
+      "n_target": 4,
+      "steps": [
+        {
+          "add": "Zr",
+          "best_score": 1.914045752080129,
+          "best_formula": "(ZrHfCeYLu)O2-d"
+        },
+        {
+          "add": "Hf",
+          "best_score": 1.914045752080129,
+          "best_formula": "(ZrHfCeYLu)O2-d"
+        },
+        {
+          "add": "Ce",
+          "best_score": 1.914045752080129,
+          "best_formula": "(ZrHfCeYLu)O2-d"
+        },
+        {
+          "add": "Y",
+          "best_score": 1.914045752080129,
+          "best_formula": "(ZrHfCeYLu)O2-d"
+        },
+        {
+          "add": "Lu",
+          "best_score": 1.914045752080129,
+          "best_formula": "(ZrHfCeYLu)O2-d"
+        }
+      ]
+    },
+    {
+      "start": "Y",
+      "path": "Y -> Zr -> Hf -> Ce -> Lu",
+      "hit_ZrHfCeY": true,
+      "n_target": 4,
+      "steps": [
+        {
+          "add": "Zr",
+          "best_score": 1.914045752080129,
+          "best_formula": "(ZrHfCeYLu)O2-d"
+        },
+        {
+          "add": "Hf",
+          "best_score": 1.914045752080129,
+          "best_formula": "(ZrHfCeYLu)O2-d"
+        },
+        {
+          "add": "Ce",
+          "best_score": 1.914045752080129,
+          "best_formula": "(ZrHfCeYLu)O2-d"
+        },
+        {
+          "add": "Lu",
+          "best_score": 1.914045752080129,
+          "best_formula": "(ZrHfCeYLu)O2-d"
+        }
+      ]
+    }
+  ]
+}

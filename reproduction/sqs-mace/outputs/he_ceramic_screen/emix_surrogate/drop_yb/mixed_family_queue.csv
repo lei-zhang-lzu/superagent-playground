@@ -1,0 +1,14 @@
+queue_rank,role,split,n,formula,metals,n_F,n_rutile,has_Yb,exp_label
+1,greedy_lock,train,6,(ZrHfCeTmYbLu)O2-d,Zr-Hf-Ce-Tm-Yb-Lu,3,0,1,untested
+2,basin_no_Yb,train,5,(ZrHfCeTmLu)O2-d,Zr-Hf-Ce-Tm-Lu,3,0,0,untested
+3,basin_Yb,train,5,(ZrHfCeYbLu)O2-d,Zr-Hf-Ce-Yb-Lu,3,0,1,untested
+4,RE_only,train,5,(YHoErTmYb)O2-d,Y-Ho-Er-Tm-Yb,0,0,1,untested
+5,RE_only,train,5,(YDyHoErTm)O2-d,Y-Dy-Ho-Er-Tm,0,0,0,untested
+6,RE_only_no_Yb,train,5,(YHoErTmLu)O2-d,Y-Ho-Er-Tm-Lu,0,0,0,untested
+7,no_Ce,train,5,(ZrHfTmYbLu)O2-d,Zr-Hf-Tm-Yb-Lu,2,0,1,untested
+8,no_Ce,train,5,(ZrHfYTmLu)O2-d,Zr-Hf-Y-Tm-Lu,2,0,0,untested
+9,contains_Nb,train,5,(ZrHfCeYNb)O2-d,Zr-Hf-Ce-Y-Nb,3,1,0,untested
+10,contains_Nb,train,5,(ZrHfCeLuNb)O2-d,Zr-Hf-Ce-Lu-Nb,3,1,0,untested
+11,single_phase,holdout,6,(ZrHfCeHoTmLu)O2-d,Zr-Hf-Ce-Ho-Tm-Lu,3,0,0,holdout_exp
+12,aimd_single_phase,holdout,5,(ZrHfCeYSm)O2-d,Zr-Hf-Ce-Y-Sm,3,0,0,holdout_exp
+13,single_phase,holdout,6,(ZrHfCeErTmLu)O2-d,Zr-Hf-Ce-Er-Tm-Lu,3,0,0,holdout_exp

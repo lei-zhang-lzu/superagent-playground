@@ -1,0 +1,13 @@
+{
+  "n_queue": 210,
+  "n_cells": 420,
+  "n_paired": 210,
+  "n_winner_energy_fluorite": 0,
+  "n_winner_rho_fluorite": 15,
+  "kT_meV": 109.71157842699908,
+  "w_sigma_meV": 58.0829429587311,
+  "w_note": "w_H = k_B T at 1000 C hold. w_σ = median compensating-δ fluorite σ_Ei in the 11-el pool (scheme A). Not fitted to XRD. ΔE_threat = max(E_self − E_other, 0) per cation. Lattices: same-composition defect fluorite vs C-type at compensating δ. Unmix-to-RE2O3 is not this ρ. Four-lattice Dicks remains in dicks_search/.",
+  "rank": "Primary: radius_SD_A ascending. Secondary: ρ_fluorite, Yb excluded.",
+  "not_rewriting_pass_gate": true,
+  "xrd_holdout": true
+}

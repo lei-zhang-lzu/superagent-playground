@@ -1,0 +1,7 @@
+{
+  "delta_O": 0.0,
+  "reference": "Pitike fluorite AO2 e_fluorite_eV_per_cation",
+  "n_queue": 715,
+  "n_done": 715,
+  "note": "Same-lattice pentanary mix on full-oxygen fluorite. Descriptor only: no E_mix threshold. Not GS E_mix, not vacancy compete/pyro/delta."
+}

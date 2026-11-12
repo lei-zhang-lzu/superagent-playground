@@ -1,0 +1,14 @@
+{
+  "delta_O": null,
+  "delta_rule": "0.5*(n-n_F)/n",
+  "kT_meV": 109.71157842699908,
+  "n_formulas": 715,
+  "n_cells": 1984,
+  "n_pass": 223,
+  "skip_delta_like": true,
+  "rank_col_unchanged": "radius_SD_A",
+  "not_rewriting_pass_gate": true,
+  "note": "Pyrochlore-like cation order with compensating vacancies, and unmix to host fluorite AO2 + C-type RE2O3. Same O/M. Does not rewrite pass_gate.",
+  "T_K": 1273.15,
+  "T_note": "1000 C aerogel hold; pass_ou is dE <= kT, an empirical flag"
+}

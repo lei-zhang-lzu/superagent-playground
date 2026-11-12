@@ -1,0 +1,50 @@
+{
+  "ZrHfCeYLa_fluorite_d0p20|d0.2000|relax=1|fullcell": {
+    "energy_eV": -512.206171799699,
+    "e_per_cation_eV": -25.610308589984946,
+    "e_per_atom_eV": -9.146538782137482,
+    "relaxed": true,
+    "n_atoms_relaxed": 56,
+    "cif_relaxed": "outputs/he_ceramic_screen/compete_sqs_holdout/cifs/ZrHfCeYLa_fluorite_d0p20_relaxed.cif"
+  },
+  "ZrHfCeYLa_ctype_d0p20|d0.2000|relax=1|fullcell": {
+    "energy_eV": -2053.40080496551,
+    "e_per_cation_eV": -25.667510062068875,
+    "e_per_atom_eV": -9.166967879310311,
+    "relaxed": true,
+    "n_atoms_relaxed": 224,
+    "cif_relaxed": "outputs/he_ceramic_screen/compete_sqs_holdout/cifs/ZrHfCeYLa_ctype_d0p20_relaxed.cif"
+  },
+  "ZrHfCeYGd_fluorite_d0p20|d0.2000|relax=1|fullcell": {
+    "energy_eV": -548.3107257509371,
+    "e_per_cation_eV": -27.415536287546853,
+    "e_per_atom_eV": -9.791262959838162,
+    "relaxed": true,
+    "n_atoms_relaxed": 56,
+    "cif_relaxed": "outputs/he_ceramic_screen/compete_sqs_holdout/cifs/ZrHfCeYGd_fluorite_d0p20_relaxed.cif"
+  },
+  "ZrHfCeYGd_ctype_d0p20|d0.2000|relax=1|fullcell": {
+    "energy_eV": -2201.1317552178316,
+    "e_per_cation_eV": -27.514146940222894,
+    "e_per_atom_eV": -9.826481050079606,
+    "relaxed": true,
+    "n_atoms_relaxed": 224,
+    "cif_relaxed": "outputs/he_ceramic_screen/compete_sqs_holdout/cifs/ZrHfCeYGd_ctype_d0p20_relaxed.cif"
+  },
+  "ZrHfCeGdYb_fluorite_d0p20|d0.2000|relax=1|fullcell": {
+    "energy_eV": -520.4132992820638,
+    "e_per_cation_eV": -26.02066496410319,
+    "e_per_atom_eV": -9.293094630036853,
+    "relaxed": true,
+    "n_atoms_relaxed": 56,
+    "cif_relaxed": "outputs/he_ceramic_screen/compete_sqs_holdout/cifs/ZrHfCeGdYb_fluorite_d0p20_relaxed.cif"
+  },
+  "ZrHfCeGdYb_ctype_d0p20|d0.2000|relax=1|fullcell": {
+    "energy_eV": -2087.911678837616,
+    "e_per_cation_eV": -26.0988959854702,
+    "e_per_atom_eV": -9.32103428052507,
+    "relaxed": true,
+    "n_atoms_relaxed": 224,
+    "cif_relaxed": "outputs/he_ceramic_screen/compete_sqs_holdout/cifs/ZrHfCeGdYb_ctype_d0p20_relaxed.cif"
+  }
+}

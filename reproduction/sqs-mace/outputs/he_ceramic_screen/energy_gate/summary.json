@@ -1,0 +1,36 @@
+{
+  "delta_O": null,
+  "delta_rule": "0.5*(n-n_F)/n",
+  "with_unmix": false,
+  "n": 5,
+  "pentanary_only": true,
+  "rank_col_unchanged": "radius_SD_A",
+  "not_rewriting_pass_gate": true,
+  "n_formulas": 1287,
+  "n_pass_energy": 24,
+  "n_by_n_F": {
+    "1": 630,
+    "2": 360,
+    "0": 252,
+    "3": 45
+  },
+  "n_pass_by_n_F": {
+    "3": 16,
+    "2": 8
+  },
+  "n_single_phase": 4,
+  "n_single_phase_pass": 4,
+  "boxes": {
+    "5": {
+      "n": 5,
+      "n_labeled_complete": 4,
+      "pyro_hi_meV": 45.9208550960426,
+      "delta_hi_meV": 18.71059672134833,
+      "compete_hi_meV": 126.47130284421948,
+      "pyro_setter": "YSm",
+      "delta_setter": "YDy",
+      "compete_setter": "YSm"
+    }
+  },
+  "note": "Last filter is the n=5 envelope of labeled XRD singles on same-composition ΔE at the charge-compensating δ (n_F=3 → 0.20, n_F=2 → 0.30). n_F is not a composition gate. Hexanaries are out of scope. Rank passers by compete, pyro, delta (ascending). Does not rewrite pass_gate or radius_SD_A."
+}

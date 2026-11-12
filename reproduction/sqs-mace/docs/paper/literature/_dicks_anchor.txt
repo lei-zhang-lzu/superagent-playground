@@ -1,0 +1,456 @@
+\n##### closeness to zero @ 27028\nlpy descriptor and the entropy de-
+scriptor have to be sufficiently low. A large enthalpy de-
+scriptor would lead to the formation of competing phases,
+while a large entropy descriptor indicates that certain in-
+teractions are more or less favorable than others, leading
+to formation of ordered phases or clustering. An esti-
+mate of synthesizability based on both these descriptors
+is essentially a closeness to zero criterion, where the im-
+portance given to the enthalpy and entropy descriptors
+can be weighted.
+A couple of synthesizability descriptors have been sug-
+gested in the literature. A mixed enthalpy-entropy de-
+scriptor has been proposed and demonstrated on high en-
+tropy metal carbides [13]. Their enthalpy and entropy de-
+scriptors are normalized based on the search space, which
+works well for rock-salt structured carbides due to the
+prevalence of high entropy compositions in this space, but
+is not as applicable to a search space where discoveries
+are expected to be rarer. A disordered enthalpy–entropy
+descriptor, where one descriptor is divided by the other
+has been applied to carbides, carbonitrides, and diborides
+[14]. However, the boundary between synthesizable and
+not is dependent on the system under investigation.
+We suggest a different estimate of synthesizability
+\n##### weighted @ 27133\nuld lead to the formation of competing phases,
+while a large entropy descriptor indicates that certain in-
+teractions are more or less favorable than others, leading
+to formation of ordered phases or clustering. An esti-
+mate of synthesizability based on both these descriptors
+is essentially a closeness to zero criterion, where the im-
+portance given to the enthalpy and entropy descriptors
+can be weighted.
+A couple of synthesizability descriptors have been sug-
+gested in the literature. A mixed enthalpy-entropy de-
+scriptor has been proposed and demonstrated on high en-
+tropy metal carbides [13]. Their enthalpy and entropy de-
+scriptors are normalized based on the search space, which
+works well for rock-salt structured carbides due to the
+prevalence of high entropy compositions in this space, but
+is not as applicable to a search space where discoveries
+are expected to be rarer. A disordered enthalpy–entropy
+descriptor, where one descriptor is divided by the other
+has been applied to carbides, carbonitrides, and diborides
+[14]. However, the boundary between synthesizable and
+not is dependent on the system under investigation.
+We suggest a different estimate of synthesizability
+ρ = 1√
+2
+s σEi
+wσ
+2
++
+ ∆HHEO
+wH
+2
+(9)
+where wσ and wH are scaling factors for the entropy and
+enthalp\n##### (Hf,Sn,Ti,Zr) @ 20921\nres.
+Fig. 3 shows the performance of three different pairs
+of descriptors used to describe the 35 4-component com-
+pounds. Only the data point of the crystal structure with
+the lowest entropy descriptor is shown for each chemi-
+cal composition. The star signifies the known synthesiz-
+able compound, (Hf,Sn,Ti,Zr)O 2, while the squares sig-
+nify Pb-containing compounds to highlight issues with
+Pb reduction. The leftmost panel, Fig. 3(a), summarizes
+the results from [18]. The enthalpy descriptor, µDFT,
+is defined as the average of all the constituents pairwise
+mixing enthalpies, as discussed in Sec. III A. The entropy
+descriptor, σDFT, is the variance of all the constituents
+pairwise mixing enthalpies. If an oxidation penalty on
+Pb is applied the successfully synthesized compound is
+more clearly distinguished, as it has the lowest value of
+both enthalpy and entropy descriptor.
+In Fig. 3(b) the bond length descriptor, ˜σbond, is plot-
+ted against the MACE calculated enthalpy of mixing,
+∆HM\n##### (Hf,Sn,Ti,Zr) @ 21861\nlot-
+ted against the MACE calculated enthalpy of mixing,
+∆HMACE. Here the crystal phase shown is the same as
+in Fig. 3(c) for easier comparison. If the lowest bond
+descriptor is used to determine the most favorable crys-
+tal phase instead, it predicts all phases, except one, to
+be rutile, including (Hf,Sn,Ti,Zr)O 2. This highlights the
+inability of the bond length descriptor to fairly evaluate
+inherently anisotropic coordination environments, such
+as the one found in the α-PbO2 structure.
+In this work, we introduce a new descriptor, σEi (see
+Eq. 7), that uses the standard deviation of the individ-
+ual atom energies of the constituent cations as a mea-
+sure of entropy. In Fig. 3(c), this new descriptor is
+plotted against the MACE calculated enthalpy of mix-
+ing, ∆ HMACE. The successfully synthesized compound
+is clearly identified in the correct crystal structure, with-
+out additional considerations about Pb. The use of both
+these descriptors predicts more potential compounds in
+the ruti\n##### (Hf,Sn,Ti,Zr) @ 22628\ning, ∆ HMACE. The successfully synthesized compound
+is clearly identified in the correct crystal structure, with-
+out additional considerations about Pb. The use of both
+these descriptors predicts more potential compounds in
+the rutile structure over the α-PbO2 structure, but σEi
+correctly predicts (Hf,Sn,Ti,Zr)O2 to form in the α-PbO2
+phase. As none of the other compounds have been suc-
+cessfully synthesized in the lab it could well be that the
+6
+0 50 100 150
+Enthalpy descriptor DFT (meV/f.u.)
+0
+50
+100
+150
+Entropy descriptor DFT (meV)
+(Hf,Sn,Ti,Zr)O2
+(a)
+-PbO2
+baddeleyite
+rutile
+0 100 200 300 400
+Mixing enthalpy HMACE (meV/f.u.)
+0.0
+0.1
+0.2
+Bond descriptor bond (Å)
+(Hf,Sn,Ti,Zr)O2
+(b)
+-PbO2
+baddeleyite
+rutile
+0 100 200 300 400
+Mixing enthalpy HMACE (meV/f.u.)
+0
+20
+40
+60
+80
+Entropy descriptor Ei (meV)
+(Hf,Sn,Ti,Zr)O2
+(c)
+-PbO2
+baddeleyite
+rutile
+FIG. 3. Scatter diagrams of the 35 4-component compounds where only the crystal structure with the lowest entropy descriptor
+(σDFT or σEi ) fo\n##### (Hf,Sn,Ti,Zr) @ 22870\nure over the α-PbO2 structure, but σEi
+correctly predicts (Hf,Sn,Ti,Zr)O2 to form in the α-PbO2
+phase. As none of the other compounds have been suc-
+cessfully synthesized in the lab it could well be that the
+6
+0 50 100 150
+Enthalpy descriptor DFT (meV/f.u.)
+0
+50
+100
+150
+Entropy descriptor DFT (meV)
+(Hf,Sn,Ti,Zr)O2
+(a)
+-PbO2
+baddeleyite
+rutile
+0 100 200 300 400
+Mixing enthalpy HMACE (meV/f.u.)
+0.0
+0.1
+0.2
+Bond descriptor bond (Å)
+(Hf,Sn,Ti,Zr)O2
+(b)
+-PbO2
+baddeleyite
+rutile
+0 100 200 300 400
+Mixing enthalpy HMACE (meV/f.u.)
+0
+20
+40
+60
+80
+Entropy descriptor Ei (meV)
+(Hf,Sn,Ti,Zr)O2
+(c)
+-PbO2
+baddeleyite
+rutile
+FIG. 3. Scatter diagrams of the 35 4-component compounds where only the crystal structure with the lowest entropy descriptor
+(σDFT or σEi ) for each compound is shown. The star indicates the only successfully synthesized compound, (Hf,Sn,Ti,Zr)O 2,
+which all approaches correctly find to prefer the α-PbO2 structure, and all Pb-containing compounds are shown by a square.
+(a) Entropy \n##### (Hf,Sn,Ti,Zr) @ 23003\n have been suc-
+cessfully synthesized in the lab it could well be that the
+6
+0 50 100 150
+Enthalpy descriptor DFT (meV/f.u.)
+0
+50
+100
+150
+Entropy descriptor DFT (meV)
+(Hf,Sn,Ti,Zr)O2
+(a)
+-PbO2
+baddeleyite
+rutile
+0 100 200 300 400
+Mixing enthalpy HMACE (meV/f.u.)
+0.0
+0.1
+0.2
+Bond descriptor bond (Å)
+(Hf,Sn,Ti,Zr)O2
+(b)
+-PbO2
+baddeleyite
+rutile
+0 100 200 300 400
+Mixing enthalpy HMACE (meV/f.u.)
+0
+20
+40
+60
+80
+Entropy descriptor Ei (meV)
+(Hf,Sn,Ti,Zr)O2
+(c)
+-PbO2
+baddeleyite
+rutile
+FIG. 3. Scatter diagrams of the 35 4-component compounds where only the crystal structure with the lowest entropy descriptor
+(σDFT or σEi ) for each compound is shown. The star indicates the only successfully synthesized compound, (Hf,Sn,Ti,Zr)O 2,
+which all approaches correctly find to prefer the α-PbO2 structure, and all Pb-containing compounds are shown by a square.
+(a) Entropy descriptor, σDFT, plotted against the enthalpy descriptor, µDFT, both calculated previously using DFT [18]. The
+successfully synthesi\n##### (Hf,Sn,Ti,Zr) @ 23141\nEntropy descriptor DFT (meV)
+(Hf,Sn,Ti,Zr)O2
+(a)
+-PbO2
+baddeleyite
+rutile
+0 100 200 300 400
+Mixing enthalpy HMACE (meV/f.u.)
+0.0
+0.1
+0.2
+Bond descriptor bond (Å)
+(Hf,Sn,Ti,Zr)O2
+(b)
+-PbO2
+baddeleyite
+rutile
+0 100 200 300 400
+Mixing enthalpy HMACE (meV/f.u.)
+0
+20
+40
+60
+80
+Entropy descriptor Ei (meV)
+(Hf,Sn,Ti,Zr)O2
+(c)
+-PbO2
+baddeleyite
+rutile
+FIG. 3. Scatter diagrams of the 35 4-component compounds where only the crystal structure with the lowest entropy descriptor
+(σDFT or σEi ) for each compound is shown. The star indicates the only successfully synthesized compound, (Hf,Sn,Ti,Zr)O 2,
+which all approaches correctly find to prefer the α-PbO2 structure, and all Pb-containing compounds are shown by a square.
+(a) Entropy descriptor, σDFT, plotted against the enthalpy descriptor, µDFT, both calculated previously using DFT [18]. The
+successfully synthesized compound is identified disregarding the Pb-containing compounds. (b) The MACE calculated enthalpy
+of mixing, ∆HMACE, plotted against t\n##### (Hf,Sn,Ti,Zr) @ 23417\nopy descriptor Ei (meV)
+(Hf,Sn,Ti,Zr)O2
+(c)
+-PbO2
+baddeleyite
+rutile
+FIG. 3. Scatter diagrams of the 35 4-component compounds where only the crystal structure with the lowest entropy descriptor
+(σDFT or σEi ) for each compound is shown. The star indicates the only successfully synthesized compound, (Hf,Sn,Ti,Zr)O 2,
+which all approaches correctly find to prefer the α-PbO2 structure, and all Pb-containing compounds are shown by a square.
+(a) Entropy descriptor, σDFT, plotted against the enthalpy descriptor, µDFT, both calculated previously using DFT [18]. The
+successfully synthesized compound is identified disregarding the Pb-containing compounds. (b) The MACE calculated enthalpy
+of mixing, ∆HMACE, plotted against the bond length descriptor, ˜σbond. By this metric, the successfully synthesized compound
+is not identified as the most promising. (c) The MACE calculated enthalpy of mixing, ∆ HMACE, plotted against the MACE
+calculated Ei entropy descriptor, σEi . The successfully synthesized\n##### (Hf,Sn,Ti,Zr) @ 25185\n the en-
+tropy descriptor we have proposed. However, while the
+entropy descriptor does broadly correlate with structural
+disorder, if we compare Fig. 3(b) and (c), it becomes
+clear that the entropy descriptor is better able to distin-
+guish the one successfully synthesized tetravalent HEO
+compound, (Hf,Sn,Ti,Zr)O 2, from the other calculated
+compounds. The use of the bond-descriptor would sug-
+gest that there are other synthesizable compounds with
+both lower ∆H and σbond. For the purposes of screening,
+whilst use of σbond would allow us to narrow down the
+number of compositions to attempt in the lab, the en-
+tropy descriptor provides finer resolution, distinguishing
+compounds with similar bond disorder which still have
+unfavorable local environments. Furthermore, the syn-
+thesized compound falls within the low ∆ H and low σEi
+region, indicating its superior utility as a predictor of
+synthesizability.
+C. High-throughput synthesizability search of 4-
+and 5- component compositions
+We appl\n##### (Hf,Sn,Ti,Zr) @ 28412\ne the relevant ”distance”
+metric for each descriptor. There are many potential
+ways one could set the scaling factors, either from the
+distribution of the calculated data, or knowledge from
+lab-based synthesis. In this case, as there is only one
+known example of a successfully synthesized compound,
+(Hf,Sn,Ti,Zr)O2, we set its synthesizability to 1.0 by set-
+ting wσ and wH equal to the compound’s calculated en-
+tropy and enthalpy descriptor values. This would then
+suggest anything with a synthesizability lower than 1.0
+has a high probability of being made in the lab, with
+probability decreasing as the synthesizability value in-
+creases.
+Figure 5 displays a scatter plot of σEi vs. ∆ HMACE
+for the crystal phase with the lowest synthesizability de-
+scriptor, ρ, for all (a) 4- and (b) 5-component compounds.
+The rutile structure (green) dominates as the most likely
+crystal phase according to ρ, accounting for 70% and
+0 100 200 300 400 500 600
+Mixing enthalpy HMACE (meV/f.u.)
+0
+20
+40
+60
+80
+10\n##### (Hf,Sn,Ti,Zr) @ 29146\nsynthesizability de-
+scriptor, ρ, for all (a) 4- and (b) 5-component compounds.
+The rutile structure (green) dominates as the most likely
+crystal phase according to ρ, accounting for 70% and
+0 100 200 300 400 500 600
+Mixing enthalpy HMACE (meV/f.u.)
+0
+20
+40
+60
+80
+100
+120
+Entropy descriptor Ei (meV)
+(Hf,Sn,Ti,Zr)O2
+(a) 4-component AO2
+-PbO2
+baddeleyite
+rutile
+0 100 200 300 400 500 600
+Mixing enthalpy HMACE (meV/f.u.)
+0
+20
+40
+60
+80
+100
+120
+Entropy descriptor Ei (meV)
+(b) 5-component AO2
+Attempted syntheses
+(Hf,Sn,Ti,Zr,Ce)O2
+(Hf,Sn,Ti,Zr,Ge)O2
+(Hf,Sn,Ti,Zr,Pb)O2
+FIG. 5. Scatter plots of all (a) 4- and (b) 5-component
+AO2 HEO compounds showing the entropy descriptor σEi
+versus the enthalpy of mixing ∆ HMACE for the relaxed crys-
+tal phases with the lowest synthesizability descriptor, ρ. All
+compounds containing Pb are shown as smaller squares to
+highlight the lack of applied Pb-penalty. The successfully syn-
+thesized (Hf,Sn,Ti,Zr)O 2 compound is shown as a star (blue
+denoting it is in the\n##### (Hf,Sn,Ti,Zr) @ 29774\nEO compounds showing the entropy descriptor σEi
+versus the enthalpy of mixing ∆ HMACE for the relaxed crys-
+tal phases with the lowest synthesizability descriptor, ρ. All
+compounds containing Pb are shown as smaller squares to
+highlight the lack of applied Pb-penalty. The successfully syn-
+thesized (Hf,Sn,Ti,Zr)O 2 compound is shown as a star (blue
+denoting it is in the α-PbO2 phase), and the unsuccessful syn-
+thesis attempts [18] are shown as crosses.
+8
+75% of predicted 4- and 5-component compounds re-
+spectively. Notably, even in this dramatically expanded
+composition space, the known synthesizable 4-component
+system (Hf,Sn,Ti,Zr)O2 is clearly distinguished in the re-
+gion of low entropy and enthalpy descriptor, and is also
+predicted to be in the correct phase, α-PbO2. Only Pb-
+containing compounds (shown as squares) have values
+near it, as a physically motivated reduction penalty is not
+applied [18]. This supports our hypothesis that synthe-
+sizability correlates with both low energ\n##### (Hf,Sn,Ti,Zr) @ 30101\ns shown as a star (blue
+denoting it is in the α-PbO2 phase), and the unsuccessful syn-
+thesis attempts [18] are shown as crosses.
+8
+75% of predicted 4- and 5-component compounds re-
+spectively. Notably, even in this dramatically expanded
+composition space, the known synthesizable 4-component
+system (Hf,Sn,Ti,Zr)O2 is clearly distinguished in the re-
+gion of low entropy and enthalpy descriptor, and is also
+predicted to be in the correct phase, α-PbO2. Only Pb-
+containing compounds (shown as squares) have values
+near it, as a physically motivated reduction penalty is not
+applied [18]. This supports our hypothesis that synthe-
+sizability correlates with both low energetic disorder and
+thermodynamic stability. It also corroborates the experi-
+mental experience that there may only be a small fraction
+of HEO compositions, when compared to the multitude
+possible, that may be synthesizable or metastable at high
+temperatures.
+The only other compounds with a relatively low ρ that
+do not contain \n##### (Hf,Sn,Ti,Zr) @ 31482\n. However, this compound appears at 50th position
+in the list ranked according to ρ and has a relatively high
+mixing enthalpy of 129 meV/f.u. and entropy descriptor
+of 41 meV/f.u. This shows further evidence of the selec-
+tivity of the descriptor, where it correctly predicts the
+α-PbO2 structure of (Hf,Sn,Ti,Zr)O 2.
+The high-throughput search is extended to 5-
+component systems in Fig. 5(b). The attempted synthe-
+ses from ref. [18] are highlighted, each of which involve
+the same 4 elements as the known synthesizable com-
+pound with the addition of 1 element. These syntheses
+failed, in air, for three different reasons: in the case of
+(Hf,Sn,Ti,Zr,Ce)O2 the mixing enthalpy is too high, in
+the case of (Hf,Sn,Ti,Zr, Pb)O2 a reduction of Pb is ob-
+served, and in the case of (Hf,Sn,Ti,Zr,Ge)O2 an ordered
+zircon-structured phase is formed.
+The broader trend across all compositions suggests
+that these combined descriptors effectively prioritize can-
+didate systems. If we assume that ρ is not a\n##### (Hf,Sn,Ti,Zr) @ 35719\nt a variety of crystal structures, is a common
+behavior in oxides and poses a challenge for MLIPs. TiO2
+has 12 polymorphs, with enthalpy differences as small as
+a few meV/f.u., meaning DFT struggles to rank phases
+reliably dependent on the functionals and pseudopoten-
+tials used [31]. Similarly, in (Hf,Sn,Ti,Zr)O2 the enthalpy
+difference between the α-PbO2 and rutile structures cal-
+culated with MACE is only ∼ 4 meV/f.u.. Nevertheless,
+if lab synthesis yields an unexpected polymorph, it can
+still be viewed as a predictive success.
+9
+Oxides can exhibit multiple oxidation states depending
+on temperature and oxygen partial pressure. The selec-
+tion of elements explored here contains some noble metals
+(Ru, Rh, Ir, Pt) which will reduce to metals at intermedi-
+ate to high temperatures unless exposed to highly oxidiz-
+ing conditions. Some of these elements are also present
+in compounds with low ρ values. On the contrary, oxides
+of V and Nb will oxidize at intermediate to high temper-
+atures \n##### quaternary @ 19974\n correction is applied, Pb-containing compounds tend
+to become considerably less favorable [18].
+A second limitation of ∆ HHEO as a descriptor is that
+this enthalpy of mixing only considers the binary con-
+stituents, while alternative competing phases (ordered or
+disordered mixtures of the ternary, quaternary etc. ox-
+ides) that may be more energetically favorable are not
+calculated. This partly explains why formation enthalpy
+cutoffs for synthesizability are often stated as being ap-
+proximately 100 meV/f.u. [16, 18] despite furnaces easily
+achieving temperatures of 1500◦C, equivalent to a mixing
+enthalpy of 210 or 244 meV/f.u. for a 4- or 5-component
+HEO, respectively (from Eqn. 3). For screening pur-
+poses, the cutoff enthalpy for synthesizability is lower
+than the ideal theoretical maximum, most likely due to
+the complications of polymorphs, ternary ordered phases,
+or partially disordered phases, that can form at high tem-
+peratures.
+Fig. 3 shows the performance of three different 

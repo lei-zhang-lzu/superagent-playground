@@ -1,7 +1,0 @@
-numpy
-pandas
-pymatgen
-# 扩散臂
-torch
-transformers
-scipy

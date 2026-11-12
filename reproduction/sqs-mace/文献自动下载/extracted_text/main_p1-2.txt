@@ -1,0 +1,178 @@
+
+
+===== PAGE 1 =====
+Advanced Science 
+www.advancedscience.com
+RESEARCH ARTICLE
+Machine Learning Discovery of Record-Low Lattice 
+Thermal Conductivity in Double Perovskites 
+Md Zaibul Anam1 Alejandro Rodriguez1 Riccardo Rurali2 Ming Hu1 
+1 Department of Mechanical Engineering, University of South Carolina, Columbia, South Carolina, USA 2 Institut De Ciència de Materials de Barcelona, 
+ICMAB–CSIC, Campus UAB, Bellaterra, Spain 
+Correspondence: Ming Hu ( hu@sc.edu) 
+Received: 15 August 2025 Revised: 1 January 2026 Accepted: 11 January 2026 
+Keywords: double perovskites | high-throughput DFT | machine learning | phonon Boltzmann transport | record-low lattice thermal conductivity 
+ABSTRACT 
+Double perovskites (ABC2 D6 ) are versatile materials with applications in photovoltaics, optoelectronics, and thermoelectrics, 
+where phonon-mediated thermal transport is critical. However, high-throughput phonon calculations by density functional theory 
+(DFT) are computationally prohibitive due to the large supercells required. We develop a deep learning interatomic potential, 
+Elemental-SDNNFF, trained directly on DFT-calculated forces within an active learning framework, enabling efficient prediction 
+of phonon properties across thousands of double perovskites. Using this model, we screened 9709 cubic double perovskite 
+structures, identifying 1597 dynamically stable candidates. Their lattice thermal conductivities (LTCs) were predicted by coupling 
+Elemental-SDNNFF with the Boltzmann Transport Equation, including off-diagonal contributions. For the most promising 
+compounds, DFT validation and four-phonon scattering calculations revealed ultralow LTCs ( < 0.1 Wm− 1 K− 1 ). Remarkably, 
+Cs2 HgPtCl6 was found to possess a bandgap of 0.35 eV and an LTC of 0.071 Wm− 1 K− 1 at room temperature—the lowest ever reported 
+for isotropic bulk materials, comparable to air. The result was independently confirmed by molecular dynamics simulations with a 
+DeePMD potential and phonon lifetime extraction using DynaPhoPy. This work establishes an efficient machine learning-assisted 
+framework for fast screening of dynamic stability and accurate prediction of phonon transport in complex materials, highlighting 
+double perovskites as Double Perovskites, High-Throughput DFT, Machine Learning, Phonon Boltzmann Transport, Record-Low 
+Lattice Thermal Conductivity promising candidates for thermoelectric and thermal insulation applications. 
+1 Introduction 
+The pursuit of novel materials with desired functionalities has 
+become a significant field of study in recent years. Demands 
+across different sectors such as energy, electronics, catalysis, and 
+others have made material scientists look for suitable materials 
+for a defined use case. Perovskites materials have gained signifi- 
+cant attention in solar cells, light-emitting diodes, photodetectors, 
+and sensors fields [ 1–4 ]. Single perovskites having generic for- 
+mula of ABX3 are the prime candidates for these kinds of material 
+properties [ 5, 6 ]. Despite having significant advantages, these 
+perovskites pose a threat to the environment associated with lead- 
+based perovskites [ 7 ]. Additionally, single perovskites often suffer 
+from stability issues, particularly under environmental stressors 
+like moisture and heat, leading to degradation of their optoelec- 
+tronic properties [ 8, 9 ]. Double perovskites are the best alternative 
+to address these concerns [ 7 ]. Chen et al. showed that double 
+perovskites have improved thermal stability and efficiency [ 10 ]. 
+Double perovskites have a generic formula of ABC2 D6 , where 
+A, B and C sites are cations, and D sites are anions. In double 
+perovskite structures, A and B sites have a sixfold coordination, C 
+site has a 12-fold coordination [ 11 ]. The extraordinary tunability 
+of double perovskites arises from the combinatorial possibilities 
+of cation substitution at the A and B sites and their sensitivity to 
+This is an open access article under the terms of the Creative Commons Attribution License,whichpermitsuse,distributionandreproduction  in any medium, provided the original work is properly 
+cited. 
+©2026 The Author(s). Advanced Science published by Wiley-VCH GmbH 
+Advanced Science , 2026; 13:e15766 
+https://doi.org/10.1002/advs.202515766
+1of15
+
+
+===== PAGE 2 =====
+lattice distortions, octahedral tilting, and electronic interactions 
+[ 12, 13 ]. These have made double perovskites a great candidate 
+and a rich platform for applications in energy conversion and 
+storage such as photovoltaics, optoelectronics, thermoelectrics, 
+fuel cells, lithium batteries, and others [ 14–16 ]. 
+For any material used in a practical application, material sta- 
+bilities are always a concern. Lattice dynamic stability is one 
+of them and refers to stability under small perturbations by 
+vibrations of atoms within a crystal structure. A dynamically 
+stable crystal’s potential energy will increase with any small 
+atomic displacement, and for a structure to be dynamically stable, 
+all phonon frequencies throughout the Brillouin zone must be 
+real and positive [ 17 ]. The absence of imaginary frequencies 
+implies that the structure will not collapse, indefinitely departing 
+from the static equilibrium point, under small perturbation of the 
+atoms. Positive phonon dispersion serves as a predictive tool to 
+design stable compounds, such as double perovskites, reducing 
+the need for experimental testing. Investigation of properties of 
+double perovskites demands dynamic stability check beforehand, 
+as witnessed by several prior studies [ 18–20 ]. 
+Moreover, to use double perovskites in energy conversion field 
+such as thermoelectric applications [ 20–24 ], the dimensionless 
+figure-of-merit, namely ZT = S2 σT / κtotal is usually used to evalu- 
+ate the energy conversion performance of thermoelectrics, where 
+S is the Seeback coefficient, σis the electrical conductivity, κtotal 
+is the total thermal conductivity which includes two components 
+namely electronic ( κel ) and phononic ( κp ) thermal conductivity, 
+and T is the absolute temperature. From this definition, it is 
+evident that an excellent thermoelectric device should have high 
+σ and S , but low κ [ 25 ]. There are many factors that can affect 
+ZT coefficient such as carrier concentrations, band structure, 
+phonon behavior, and others [ 26 ]. Among these parameters, the 
+phononic (lattice) thermal conductivity is the only parameter that 
+does not depend significantly on the electronic structure of a 
+thermoelectric material. Many studies have showed that double 
+perovskites possess ultralow lattice thermal conductivity (LTC), 
+which provides the strong motivation to further pursue these 
+materials in thermoelectric applications [ 27–31 ]. Considering 
+large composition space of combinations for double perovskite 
+formula ABC2 D6 , quickly predicting phononic ( κp ) thermal con- 
+ductivity of a large number of potential double perovskites is 
+necessary. 
+In this study, a high-throughput prediction of comprehensive 
+phonon properties of 9709 double perovskite materials has been 
+conducted to screen dynamically stable structures and ultralow 
+thermal conductivity. Density functional theory (DFT) calcu- 
+lated atomic forces are utilized to train our recently developed 
+elemental spatial density neural network force field dubbed 
+as “Elemental-SDNNFF” model. The newly trained Elemental- 
+SDNNFF model has demonstrated a competitive performance 
+compared to the recently reported universal interatomic poten- 
+tials [ 32 ]. In addition, based on the fact that this model previously 
+has made a very competitive prediction for thermal conduc- 
+tivities [ 33 ], the phonon Boltzmann Transport Equation (BTE) 
+approach was then employed to calculate the lattice thermal 
+conductivities of the filtered 1597 dynamically stable double 
+perovskites. Coherence phonon transport stemming from wave 
+tunneling effect has also been included to get more accurate 
+results of overall lattice thermal conductivity. Furthermore, four- 
+phonon scattering in the BTE calculation of selected materials has 
+been conducted and the results show that adding higher order 
+phonon scattering mechanism results in significant reduction 
+in the overall thermal conductivity, leading to several extremely 
+low thermal conductivity less than 0.1 Wm− 1 K− 1 . Afterwards, 
+Cs2 HgPtCl6 structure, which has a non-zero bandgap, has been 
+selected for further validation of the result. Deep Potential Molec- 
+ular Dynamics (DeePMD) [ 34 ], a neural network potential, has 
+showed DFT level accuracy in several studies [ 35–37 ]. Therefore, 
+to evaluate the thermal conductivity results, at first, a DeePMD 
+potential was trained using structural DFT data of Cs2 HgPtCl6 . 
+This potential is then employed in Molecular Dynamics (MD) 
+simulation to generate atomic trajectories, which subsequently 
+analyzed using DynaPhoPy [ 38 ] to extract the material’s total 
+thermal conductivity. This result shows strong agreement with 
+the results calculated using BTE, further validating the reliability 
+of the results. 
+2 Results and Discussion 
+The high-fidelity Elemental-SDNNFF model is trained on two 
+sets of datasets, namely initial pool and active learning pool. 
+The double perovskites dataset includes 9709 cubic structures 
+(material symmetry 𝐹𝑚̄3 𝑚and space group no. 225) covering 61 
+elements in total across periodic table, with detailed distribution 
+of number of structures composed of different elements shown in 
+Figure S1 , and detailed statistics of A, B, C, and D sites is provided 
+in Figure S2 . In a typical ABC2 D6 type double perovskites, A and 
+B are small cations, and C is larger compared to A and B [ 39 ]. 
+According to the dataset statistics shown in Figure S2a , the A 
+and B site is mostly occupied by small alkali materials like Li and 
+Na, along with many transitional materials Sc, Cu, Ni and other 
+elements. In contrast, C site elements reside in the center of the 
+cubooctahedral cage [ 40 ], and it is largely filled by large monova- 
+lent and divalent cations such as Cs, Rb, K, and Ba, as illustrated 
+in Figure S2b . This diverse set of elements at C site gives the 
+freedom to choose A and B site cations with oxidation states 
+ranging from one to seven, contributing to the wide chemical 
+diversity of A and B site elements across the periodic table [ 39 ]. As 
+shown in Figure S2c , the D site is normally dominated by halides 
+and other nonmetallic elements such as O, H, S, and others [ 41–
+43 ]. This distribution reflects that most double perovskites used 
+in this study are composed of halides and chalcogenides. These 
+are ideal ionic species to form octahedra where voids are filled by 
+C site cations. This octahedra can expand or contract depending 
+on the size and charge of neighboring A and B site cations [ 39 ]. 
+After collecting an initial pool of 9709 double perovskites in 
+cubic phases, 16 396 displaced atomic configurations from their 
+optimized position with their corresponding forces are used as 
+initial training dataset, which was accumulated in our recent 
+studies. [ 44–48 ] Another 4037 displaced atomic configuration 
+from their optimized position with their corresponding forces are 
+incorporated in five active learning rounds, resulting in a total 
+of 20 433 atomic configurations used in training for the finalized 
+deep learning model for production run. The details about dataset 
+creation and active learning process are given in the methodology 
+section. After one initial training round, and five active learning 
+rounds, making in total of six training rounds, the Elemental- 
+2of15 AdvancedScience,2026
+ 21983844, 2026, 18, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202515766 by Csic Organización Central Om (Oficialia Mayor) (Urici), Wiley Online Library on [23/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

@@ -1,0 +1,12 @@
+{
+  "n_rows": 1459,
+  "n_by_source": {
+    "ao2_fluorite": 741,
+    "delta_fluorite": 718
+  },
+  "median_sigma_Ei_meV": {
+    "ao2_fluorite": 43.40434163235083,
+    "delta_fluorite": 70.37392755942976
+  },
+  "note": "Post-process only: MACE-MPA-0 single point on already-relaxed fluorite SQS. σ_Ei is Dicks' cation local-energy SD. Not a gate. XRD labels are hold-out."
+}

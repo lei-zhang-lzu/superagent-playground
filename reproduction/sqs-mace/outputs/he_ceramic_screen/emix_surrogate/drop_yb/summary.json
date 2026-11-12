@@ -1,0 +1,123 @@
+{
+  "drop_yb": true,
+  "n_mace_labels": 13,
+  "n_train": 6,
+  "n_train_dropped_yb": 4,
+  "dropped_yb_formulas": [
+    "(ZrHfCeTmYbLu)O2-d",
+    "(ZrHfCeYbLu)O2-d",
+    "(ZrHfTmYbLu)O2-d",
+    "(YHoErTmYb)O2-d"
+  ],
+  "n_holdout": 3,
+  "features": [
+    "n",
+    "n_F",
+    "n_rutile",
+    "has_Y",
+    "delta_r_pct",
+    "S_Tm",
+    "S_oxide",
+    "Score0",
+    "VEC"
+  ],
+  "ridge_alpha": 8.0,
+  "ridge_coef_standardized": {
+    "intercept": 218.13235918112457,
+    "n": 0.0,
+    "n_F": -26.83497071903022,
+    "n_rutile": -3.3458869755836624,
+    "has_Y": 9.792378394325986,
+    "delta_r_pct": -26.479257451008053,
+    "S_Tm": -20.888368532632107,
+    "S_oxide": 15.344428640651529,
+    "Score0": 23.77132426206901,
+    "VEC": -19.02107027440604
+  },
+  "train_mae_meV_atom": 44.68176694420769,
+  "train_loo_mae_meV_atom": 77.4995228889009,
+  "holdout_mae_meV_atom": 65.68168440153995,
+  "holdout_spearman": 1.0,
+  "dropped_yb_mean_actual_meV_atom": 93.35837126407624,
+  "dropped_yb_mean_hat_meV_atom": 208.95644787199717,
+  "dropped_yb_mean_residual_actual_minus_hat": -115.59807660792092,
+  "yb_endmember_delta_eV_per_cation": 6.405876540027123,
+  "yb_endmember_source": "mp_api",
+  "yb_bias_ok": false,
+  "holdout_ok": true,
+  "allow_differentiable_policy": false,
+  "differentiable_policy_trained": false,
+  "gate_note": "Differentiable policy stays gated: dropping Yb labels does not fix MACE \u03b5_Yb (|\u0394\u03b5|\u22641.5 eV/cation still required).",
+  "mdp": {
+    "greedy_path": [
+      "Zr",
+      "Hf",
+      "Ce",
+      "La",
+      "W",
+      "STOP"
+    ],
+    "greedy_n_F": 3,
+    "greedy_has_Yb": false,
+    "P_n_F_eq_3": 0.7508,
+    "P_RE_only": 0.0,
+    "P_NbMoW": 1.0,
+    "P_has_Yb": 0.0504,
+    "n_library": 14196,
+    "n_pool": 16,
+    "family_mean_E_mix_hat": {
+      "ZrHfCe+RE": 138.77021737030728,
+      "contains_NbMoW": 163.8695270656508,
+      "partial_fluorite_2": 189.7735751804544,
+      "partial_fluorite_1": 255.4646899261155,
+      "RE_only": 338.99350917121484
+    }
+  },
+  "mdp_no_yb_pool": {
+    "greedy_path": [
+      "Zr",
+      "Hf",
+      "Ce",
+      "La",
+      "W",
+      "STOP"
+    ],
+    "greedy_n_F": 3,
+    "greedy_has_Yb": false,
+    "P_n_F_eq_3": 0.7676,
+    "P_RE_only": 0.0,
+    "P_NbMoW": 1.0,
+    "P_has_Yb": 0.0,
+    "n_library": 9373,
+    "n_pool": 15,
+    "family_mean_E_mix_hat": {
+      "ZrHfCe+RE": 137.70238061723842,
+      "contains_NbMoW": 159.52294534766898,
+      "partial_fluorite_2": 188.73067918690953,
+      "partial_fluorite_1": 255.21061677565146,
+      "RE_only": 341.33017521158615
+    }
+  },
+  "family_mean_E_mix_hat": {
+    "ZrHfCe+RE": 138.77021737030728,
+    "contains_NbMoW": 163.8695270656508,
+    "partial_fluorite_2": 189.7735751804544,
+    "partial_fluorite_1": 255.4646899261155,
+    "RE_only": 338.99350917121484
+  },
+  "vs_baseline": {
+    "baseline_n_train": 10,
+    "baseline_holdout_mae": 24.01105807892915,
+    "baseline_greedy": [
+      "Zr",
+      "Hf",
+      "Ce",
+      "La",
+      "Yb",
+      "W",
+      "STOP"
+    ],
+    "baseline_P_n_F_eq_3": 0.8184,
+    "baseline_P_NbMoW": 0.996
+  }
+}

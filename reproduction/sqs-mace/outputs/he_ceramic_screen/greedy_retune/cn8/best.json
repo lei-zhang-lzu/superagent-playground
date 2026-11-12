@@ -1,0 +1,77 @@
+{
+  "weights": {
+    "S_config": 0.4080840577389517,
+    "S_delta_r": 0.07745889362251797,
+    "S_valence": 0.03017096403764242,
+    "S_structure": 0.027442665764750417,
+    "S_Tm": 0.45449506470904116,
+    "S_oxide": 0.0023483541270963187
+  },
+  "all_starts_hit": false,
+  "mean_n_target": 3.0,
+  "top1": "(ZrHfCeYbLu)O2-d",
+  "top1_score": 0.8739257337267532,
+  "starts": [
+    {
+      "start": "(empty)",
+      "path": "Zr -> Hf -> Ce -> Yb -> Lu",
+      "hit_ZrHfCeY": false,
+      "n_target": 3,
+      "steps": [
+        {
+          "add": "Zr",
+          "best_score": 0.8739257337267532,
+          "best_formula": "(ZrHfCeYbLu)O2-d"
+        },
+        {
+          "add": "Hf",
+          "best_score": 0.8739257337267532,
+          "best_formula": "(ZrHfCeYbLu)O2-d"
+        },
+        {
+          "add": "Ce",
+          "best_score": 0.8739257337267532,
+          "best_formula": "(ZrHfCeYbLu)O2-d"
+        },
+        {
+          "add": "Yb",
+          "best_score": 0.8739257337267532,
+          "best_formula": "(ZrHfCeYbLu)O2-d"
+        },
+        {
+          "add": "Lu",
+          "best_score": 0.8739257337267532,
+          "best_formula": "(ZrHfCeYbLu)O2-d"
+        }
+      ]
+    },
+    {
+      "start": "Y",
+      "path": "Y -> Zr -> Hf -> Yb -> Lu",
+      "hit_ZrHfCeY": false,
+      "n_target": 3,
+      "steps": [
+        {
+          "add": "Zr",
+          "best_score": 0.8714622849132808,
+          "best_formula": "(ZrHfYYbLu)O2-d"
+        },
+        {
+          "add": "Hf",
+          "best_score": 0.8714622849132808,
+          "best_formula": "(ZrHfYYbLu)O2-d"
+        },
+        {
+          "add": "Yb",
+          "best_score": 0.8714622849132808,
+          "best_formula": "(ZrHfYYbLu)O2-d"
+        },
+        {
+          "add": "Lu",
+          "best_score": 0.8714622849132808,
+          "best_formula": "(ZrHfYYbLu)O2-d"
+        }
+      ]
+    }
+  ]
+}

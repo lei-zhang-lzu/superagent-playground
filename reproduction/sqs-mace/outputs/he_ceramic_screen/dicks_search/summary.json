@@ -1,0 +1,16 @@
+{
+  "n_formulas": 12,
+  "n_rows": 48,
+  "lattices": [
+    "fluorite",
+    "rutile",
+    "baddeleyite",
+    "alpha_pbo2"
+  ],
+  "rho_note": "ρ scaled so (Hf,Sn,Ti,Zr)O2 on α-PbO2 has ρ=1 if that cell finished. XRD singles are hold-out labels, not w_σ / w_H.",
+  "w_sigma_eV": 0.031885863315948976,
+  "w_H_eV_per_fu": 0.12083781496981771,
+  "w_source": "Hf-Sn-Ti-Zr|alpha_pbo2",
+  "n_fluorite_best": 0,
+  "n_done_formulas": 12
+}

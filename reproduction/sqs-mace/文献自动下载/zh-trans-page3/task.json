@@ -1,0 +1,59 @@
+{
+  "version": 2,
+  "task_id": "ed5fc975-f7ff-45fb-953b-4aa9fdf2fde3",
+  "created_at": "2026-11-10T09:18:29.644053+00:00",
+  "source": {
+    "path": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\PDFs\\Anam_2026_AdvancedScience_Record-Low-LTC.pdf",
+    "sha256": "60def647562d111f2349c35090a72e769e6751c5a2c834b0f760715fbae70460",
+    "page_count": 15
+  },
+  "dpi": 240,
+  "selected_pages": [
+    3
+  ],
+  "pages": {
+    "3": {
+      "attempts": 1,
+      "attempt_records": [
+        {
+          "attempt_id": "5319c599-272f-4f61-969e-1e341ac232db",
+          "attempt_number": 1,
+          "purpose": "initial",
+          "state": "recorded",
+          "reserved_at": "2026-11-10T09:18:39.517616+00:00",
+          "prompt": "prompts/5319c599-272f-4f61-969e-1e341ac232db.md",
+          "prompt_sha256": "858343e37f141239a2b0cd7b618dd62f6564755cb3c3db0f136f56a23933eb58",
+          "prompt_source": "F:\\cursor_project\\cursor_project\\SQS_MACE\\文献自动下载\\zh-trans-page3\\generation-prompt.md",
+          "output": "output/page-0003-attempt-1.png",
+          "recorded_at": "2026-11-10T09:21:31.802443+00:00",
+          "output_sha256": "f2666ef568cd1bf64f329710a40dcb1e920ab86c1eeee25d8a2646e88f09c696",
+          "output_dimensions": [
+            864,
+            1152
+          ],
+          "generated_source": "C:\\Users\\lzu\\.cursor\\projects\\f-cursor-project-cursor-project-SQS-MACE\\assets\\page-0003-zh.jpg"
+        }
+      ],
+      "input": "input/page-0003.png",
+      "selected_attempt_id": "5319c599-272f-4f61-969e-1e341ac232db",
+      "selection_confirmed": true,
+      "source_page_size": [
+        595.2760009765625,
+        782.3619995117188
+      ],
+      "input_sha256": "29e18ec1c66bfcb3d98de4a0dbf2f8df1e5326da8d5bf190a6fbf3b16c086d23",
+      "input_dimensions": [
+        1985,
+        2608
+      ]
+    }
+  },
+  "assemblies": [],
+  "policy": {
+    "max_in_flight": 10,
+    "max_attempts_per_page": 1
+  },
+  "legacy_review_exempt": false,
+  "authorization": "用户要求补上缺失的原文第3页",
+  "updated_at": "2026-11-10T09:21:31.802471+00:00"
+}

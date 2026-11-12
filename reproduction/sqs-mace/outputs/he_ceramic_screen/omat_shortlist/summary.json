@@ -1,0 +1,12 @@
+{
+  "production_model": "medium-mpa-0",
+  "check_model": "medium-omat-0",
+  "license_note": "MACE-OMAT-0 is ASL; this folder is a check, not a replacement table.",
+  "kT_meV": 152.78531873783086,
+  "n_formulas": 19,
+  "n_endmembers": 14,
+  "n_done": 19,
+  "nb_omat_median_meV": -450.05604193484174,
+  "noNb_omat_median_meV": 73.08197482857395,
+  "note": "Same init CIFs as MPA production. Φ^F and SQS re-relaxed on OMAT. Does not overwrite ranked_emix.csv. Yb still not used for ranking."
+}

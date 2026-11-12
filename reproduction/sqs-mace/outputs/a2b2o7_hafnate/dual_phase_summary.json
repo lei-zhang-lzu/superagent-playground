@@ -1,0 +1,56 @@
+{
+  "pipeline": "a2b2o7_hafnate_dual",
+  "n_parents": 9,
+  "n_splits": 18,
+  "n_unique_cells": 47,
+  "n_done_splits": 18,
+  "n_split_favored": 2,
+  "best_per_parent": [
+    {
+      "parent": "SmDyHoErYb",
+      "split": "3+2",
+      "dE_PF_meV": 34.19748888025609
+    },
+    {
+      "parent": "YLaHoYbLu",
+      "split": "3+2",
+      "dE_PF_meV": 24.136674255377244
+    },
+    {
+      "parent": "LaSmGdHoEr",
+      "split": "2+3",
+      "dE_PF_meV": -20.17120490731017
+    },
+    {
+      "parent": "LaSmTmYbLu",
+      "split": "3+2",
+      "dE_PF_meV": -22.716588292837514
+    },
+    {
+      "parent": "LaSmGdYLu",
+      "split": "2+3",
+      "dE_PF_meV": -24.62740301478661
+    },
+    {
+      "parent": "YLaSmErYb",
+      "split": "2+3",
+      "dE_PF_meV": -69.72705187300221
+    },
+    {
+      "parent": "YHoErYbLu",
+      "split": "3+2",
+      "dE_PF_meV": -153.1560923466806
+    },
+    {
+      "parent": "DyHoErTmLu",
+      "split": "2+3",
+      "dE_PF_meV": -252.21410874572925
+    },
+    {
+      "parent": "YDyHoErTm",
+      "split": "2+3",
+      "dE_PF_meV": -345.6235938641825
+    }
+  ],
+  "note": "\u0394E_PF = min(E_F,E_P) \u2212 [x E_P(large)+ (1\u2212x) E_F(small)]. Positive = enthalpy drive to P+F. Not an XRD classifier. No kT gate."
+}

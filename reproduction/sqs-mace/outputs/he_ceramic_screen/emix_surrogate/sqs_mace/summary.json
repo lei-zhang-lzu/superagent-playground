@@ -1,0 +1,17 @@
+{
+  "model": "mace-mpa-0-medium",
+  "relaxed": true,
+  "endmember_source": "mp_ctype",
+  "n_recipes": 13,
+  "reference": "MP-20 binaries + C-type RE2O3",
+  "yb_endmember_warning": "Yb end-member (c_type_bixbyite) is 6.4 eV/cation from the median RE.",
+  "note": "Negative E_mix means the SQS is below the composition-weighted fluorite end-members. This ranks disordered candidates inside an already-locked basin; it does not replace n_F or XRD. Electronic/vacancy transport still needs HEO DFT or AIMD.",
+  "lowest_Emix": {
+    "formula": "(ZrHfCeTmYbLu)O2-d",
+    "E_mix_meV_per_atom": 5.946139758334952
+  },
+  "lowest_Emix_no_Yb": {
+    "formula": "(ZrHfCeYSm)O2-d",
+    "E_mix_meV_per_atom": 63.60697232988396
+  }
+}

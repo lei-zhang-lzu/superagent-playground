@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Nb2O5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.88652822
+_cell_length_b   4.04746879
+_cell_length_c   6.83260438
+_cell_angle_alpha   90.80432527
+_cell_angle_beta   106.52361590
+_cell_angle_gamma   89.99999501
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Nb2O5
+_chemical_formula_sum   'Nb2 O5'
+_cell_volume   103.03124526
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nb  Nb0  1  0.14624949  0.06845533  0.29249859  1
+  Nb  Nb1  1  0.85375051  0.93154467  0.70750141  1
+  O  O2  1  0.14669513  0.51311595  0.29339005  1
+  O  O3  1  0.85330487  0.48688405  0.70660995  1
+  O  O4  1  0.00000000  -0.00000000  -0.00000000  1
+  O  O5  1  0.31412478  0.99164662  0.62824863  1
+  O  O6  1  0.68587522  0.00835338  0.37175137  1

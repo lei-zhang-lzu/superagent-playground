@@ -1,0 +1,110 @@
+{
+  "Ce_mp_ctype": {
+    "energy_eV": -26.192770914158416,
+    "n_cations": 1,
+    "n_atoms": 3,
+    "e_per_cation_eV": -26.192770914158416,
+    "relaxed": true,
+    "valence": 4,
+    "source": "mp_api"
+  },
+  "Dy_mp_ctype": {
+    "energy_eV": -336.28582529018684,
+    "n_cations": 16,
+    "n_atoms": 40,
+    "e_per_cation_eV": -21.017864080636677,
+    "relaxed": true,
+    "valence": 3,
+    "source": "mp_api"
+  },
+  "Er_mp_ctype": {
+    "energy_eV": -337.7958454540317,
+    "n_cations": 16,
+    "n_atoms": 40,
+    "e_per_cation_eV": -21.11224034087698,
+    "relaxed": true,
+    "valence": 3,
+    "source": "mp_api"
+  },
+  "Hf_mp_ctype": {
+    "energy_eV": -122.12205405837418,
+    "n_cations": 4,
+    "n_atoms": 12,
+    "e_per_cation_eV": -30.530513514593544,
+    "relaxed": true,
+    "valence": 4,
+    "source": "mp_api"
+  },
+  "Ho_mp_ctype": {
+    "energy_eV": -337.0353248684932,
+    "n_cations": 16,
+    "n_atoms": 40,
+    "e_per_cation_eV": -21.064707804280825,
+    "relaxed": true,
+    "valence": 3,
+    "source": "mp_api"
+  },
+  "Lu_mp_ctype": {
+    "energy_eV": -339.5416636395,
+    "n_cations": 16,
+    "n_atoms": 40,
+    "e_per_cation_eV": -21.22135397746875,
+    "relaxed": true,
+    "valence": 3,
+    "source": "mp_api"
+  },
+  "Nb_mp_ctype": {
+    "energy_eV": -62.77736192767857,
+    "n_cations": 2,
+    "n_atoms": 7,
+    "e_per_cation_eV": -31.388680963839285,
+    "relaxed": true,
+    "valence": 5,
+    "source": "mp_api"
+  },
+  "Sm_mp_ctype": {
+    "energy_eV": -332.23703847803154,
+    "n_cations": 16,
+    "n_atoms": 40,
+    "e_per_cation_eV": -20.76481490487697,
+    "relaxed": true,
+    "valence": 3,
+    "source": "mp_api"
+  },
+  "Tm_mp_ctype": {
+    "energy_eV": -337.67667147809635,
+    "n_cations": 16,
+    "n_atoms": 40,
+    "e_per_cation_eV": -21.104791967381022,
+    "relaxed": true,
+    "valence": 3,
+    "source": "mp_api"
+  },
+  "Y_mp_ctype": {
+    "energy_eV": -364.4788345579679,
+    "n_cations": 16,
+    "n_atoms": 40,
+    "e_per_cation_eV": -22.779927159872994,
+    "relaxed": true,
+    "valence": 3,
+    "source": "mp_api"
+  },
+  "Yb_mp_ctype": {
+    "energy_eV": -234.86197353286082,
+    "n_cations": 16,
+    "n_atoms": 40,
+    "e_per_cation_eV": -14.678873345803801,
+    "relaxed": true,
+    "valence": 3,
+    "source": "mp_api"
+  },
+  "Zr_mp_ctype": {
+    "energy_eV": -114.00202426030542,
+    "n_cations": 4,
+    "n_atoms": 12,
+    "e_per_cation_eV": -28.500506065076355,
+    "relaxed": true,
+    "valence": 4,
+    "source": "mp_api"
+  }
+}

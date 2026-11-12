@@ -1,0 +1,352 @@
+{
+  "rule": "Tshitoyan 2019: one target word, cosine to the composition vector. Marwitz 2026 Fig. 4: title+abstract mean of in-vocabulary tokens when the concept is not one verbatim word. mat2vec is static, so a verbatim token is that word vector. s_doc is the mean cosine and is not fused with rho_C or Gamma_M.",
+  "n_evidence": 49,
+  "n_with_abstract": 14,
+  "n_doc_input": 43,
+  "records": [
+    {
+      "title": "A new class of high-entropy fluorite oxides with tunable expansion coefficients, low thermal conductivity and exceptional sintering resistance",
+      "doi": "10.1016/j.jeurceramsoc.2021.05.043",
+      "year": 2021,
+      "n_tokens": 16,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "A novel approach for the composition design of high-entropy fluorite oxides with low thermal conductivity",
+      "doi": "10.26599/jac.2024.9220942",
+      "year": 2024,
+      "n_tokens": 156,
+      "has_abstract": true,
+      "role": "openalex"
+    },
+    {
+      "title": "High-entropy fluorite oxides",
+      "doi": "10.1016/j.jeurceramsoc.2018.04.010",
+      "year": 2018,
+      "n_tokens": 4,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "Compositional engineering of high-entropy A2B2O7 oxides: tuning fluorite–pyrochlore transition for low thermal conductivity and enhanced mechanical properties",
+      "doi": "10.2139/ssrn.6556799",
+      "year": 2026,
+      "n_tokens": 16,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "From high-entropy ceramics to compositionally-complex ceramics: A case study of fluorite oxides",
+      "doi": "10.1016/j.jeurceramsoc.2020.01.015",
+      "year": 2020,
+      "n_tokens": 14,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "A five-component entropy-stabilized fluorite oxide",
+      "doi": "10.1016/j.jeurceramsoc.2018.04.063",
+      "year": 2018,
+      "n_tokens": 7,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "High-entropy fluorite oxides: Atomic stabiliser effects on thermal-mechanical properties",
+      "doi": "10.1016/j.jeurceramsoc.2022.07.026",
+      "year": 2022,
+      "n_tokens": 10,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "Single-phase duodenary high-entropy fluorite/pyrochlore oxides with an order-disorder transition",
+      "doi": "10.1016/j.actamat.2021.116858",
+      "year": 2021,
+      "n_tokens": 12,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "Reinforced High-Entropy Fluorite Oxide Ceramic Composites for Thermal Barrier Coating Application",
+      "doi": "10.1021/acs.inorgchem.4c03942",
+      "year": 2025,
+      "n_tokens": 179,
+      "has_abstract": true,
+      "role": "openalex"
+    },
+    {
+      "title": "Fluorite-Structured Oxides and High-Entropy Fluorites",
+      "doi": "10.1201/9781003346807-8",
+      "year": 2024,
+      "n_tokens": 156,
+      "has_abstract": true,
+      "role": "openalex"
+    },
+    {
+      "title": "Phase stability and thermal properties of dual-phase high-entropy fluorite-pyrochlore oxides",
+      "doi": "10.1016/j.ceramint.2025.01.138",
+      "year": 2025,
+      "n_tokens": 13,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "Blocking of radiative thermal conduction in Zn2+-Incorporated high-entropy A2B2O7 fluorite oxides",
+      "doi": "10.1016/j.ceramint.2021.08.263",
+      "year": 2021,
+      "n_tokens": 12,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "Optimizing thermal insulation in thermal barrier coatings with defect-fluorite-structured high-entropy oxides",
+      "doi": "10.1016/j.ceramint.2025.11.177",
+      "year": 2025,
+      "n_tokens": 11,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "Synthesis and Fabrication of High Entropy Diborides, Fluorite Oxides, and Silicides",
+      "doi": "",
+      "year": 2019,
+      "n_tokens": 166,
+      "has_abstract": true,
+      "role": "openalex"
+    },
+    {
+      "title": "Phase-reassembled high-entropy fluorites for advanced thermal barrier materials",
+      "doi": "10.1016/j.jmrt.2023.01.170",
+      "year": 2023,
+      "n_tokens": 128,
+      "has_abstract": true,
+      "role": "openalex"
+    },
+    {
+      "title": "Size disorder as a descriptor for predicting reduced thermal conductivity in medium- and high-entropy pyrochlore oxides",
+      "doi": "10.1016/j.scriptamat.2020.02.011",
+      "year": 2020,
+      "n_tokens": 16,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "Entropy-stabilized single-atom Pd catalysts via high-entropy fluorite oxide supports",
+      "doi": "10.1038/s41467-020-17738-9",
+      "year": 2020,
+      "n_tokens": 154,
+      "has_abstract": true,
+      "role": "openalex"
+    },
+    {
+      "title": "Design and preparation of high-entropy fluorite oxides based on R‾-S diagram",
+      "doi": "10.1016/j.ceramint.2023.03.128",
+      "year": 2023,
+      "n_tokens": 13,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "Thermal barrier coatings with high-entropy oxide as a top coat",
+      "doi": "10.1016/j.ceramint.2021.09.219",
+      "year": 2021,
+      "n_tokens": 9,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "Investigation of (La0.2Gd0.2Zr0.2Ce0.2Ho0.2)O2-δ Fluorite-Structured High-Entropy Oxide as a Promising Thermal Barrier Coating Material",
+      "doi": "10.1007/s11665-025-10946-8",
+      "year": 2025,
+      "n_tokens": 16,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "Fluorite-pyrochlore structured high-entropy oxides: Tuning the ratio of B-site cations for resistance to CMAS corrosion",
+      "doi": "10.1016/j.corsci.2023.111199",
+      "year": 2023,
+      "n_tokens": 17,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "Preparation and entropy regulation study of low thermal conductivity and high strength (ZrHfCeYLaX)O oxides",
+      "doi": "10.1016/j.jeurceramsoc.2024.01.098",
+      "year": 2024,
+      "n_tokens": 13,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "YSZ fiber-reinforced high-entropy fluorite oxide ceramic composites with improved mechanical properties and thermal shock resistance",
+      "doi": "10.1016/j.ceramint.2025.07.430",
+      "year": 2025,
+      "n_tokens": 12,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "Resonant ultrasound spectroscopy studies of high-entropy fluorites",
+      "doi": "10.1121/10.0015786",
+      "year": 2022,
+      "n_tokens": 129,
+      "has_abstract": true,
+      "role": "openalex"
+    },
+    {
+      "title": "Thermal and mechanical properties of high- and medium-entropy fluorite oxide Hf(1-2x)/3Zr(1-2x)/3Ce(1-2x)/3GdxCaxO2-δ",
+      "doi": "10.1016/j.materresbull.2026.114287",
+      "year": 2026,
+      "n_tokens": 17,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "New class of high-entropy defect fluorite oxides RE2(Ce0.2Zr0.2Hf0.2Sn0.2Ti0.2)2O7 (RE = Y, Ho, Er, or Yb) as promising thermal barrier coatings",
+      "doi": "10.1016/j.jeurceramsoc.2021.05.044",
+      "year": 2021,
+      "n_tokens": 18,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "Revealing the Thermophysical Behavior of Fluorite-Type High-Entropy Ceramics for Advanced Thermal Barrier Coating Applications",
+      "doi": "10.3390/coatings16010079",
+      "year": 2026,
+      "n_tokens": 139,
+      "has_abstract": true,
+      "role": "openalex"
+    },
+    {
+      "title": "Synergistic optimization of thermal and mechanical properties in Ce–Sc Co-doped high-entropy fluorite zirconates for advanced thermal barrier coatings",
+      "doi": "10.1016/j.ceramint.2026.02.216",
+      "year": 2026,
+      "n_tokens": 19,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "The high-temperature CMAS corrosion behavior of high-entropy (La0.2Nd0.2Sm0.2Eu0.2Gd0.2)2Hf2O7 hafnate thermal barrier coating material with fluorite structure",
+      "doi": "10.1016/j.jeurceramsoc.2023.10.066",
+      "year": 2023,
+      "n_tokens": 16,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "Novel high-entropy fluorite oxides with superior phase stability up to 1723 K: Promising candidates for advanced thermal barrier coatings",
+      "doi": "10.1016/j.ceramint.2026.03.132",
+      "year": 2026,
+      "n_tokens": 17,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "High-entropy rare-earth zirconate ceramics with low thermal conductivity for advanced thermal-barrier coatings",
+      "doi": "10.1007/s40145-022-0589-z",
+      "year": 2022,
+      "n_tokens": 148,
+      "has_abstract": true,
+      "role": "openalex"
+    },
+    {
+      "title": "High-entropy pyrochlores with low thermal conductivity for thermal barrier coating materials",
+      "doi": "10.1007/s40145-019-0342-4",
+      "year": 2019,
+      "n_tokens": 157,
+      "has_abstract": true,
+      "role": "openalex"
+    },
+    {
+      "title": "High-entropy (Y0.2Gd0.2Dy0.2Er0.2Yb0.2)2Hf2O7 ceramic: A promising thermal barrier coating material",
+      "doi": "10.1016/j.jmst.2021.05.054",
+      "year": 2021,
+      "n_tokens": 10,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "High entropy defective fluorite structured rare-earth niobates and tantalates for thermal barrier applications",
+      "doi": "10.1007/s40145-020-0368-7",
+      "year": 2020,
+      "n_tokens": 127,
+      "has_abstract": true,
+      "role": "openalex"
+    },
+    {
+      "title": "High-entropy thermal barrier coating of rare-earth zirconate: A case study on (La0.2Nd0.2Sm0.2Eu0.2Gd0.2)2Zr2O7 prepared by atmospheric plasma spraying",
+      "doi": "10.1016/j.jeurceramsoc.2020.07.061",
+      "year": 2020,
+      "n_tokens": 16,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "Novel (Sm0.2Lu0.2Yb0.2Y0.2Dy0.2)3TaO7 high-entropy ceramic for thermal barrier coatings",
+      "doi": "10.1016/j.ceramint.2022.11.061",
+      "year": 2022,
+      "n_tokens": 9,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "High-entropy perovskite RETa3O9 ceramics for high-temperature environmental/thermal barrier coatings",
+      "doi": "10.1007/s40145-021-0556-0",
+      "year": 2022,
+      "n_tokens": 148,
+      "has_abstract": true,
+      "role": "openalex"
+    },
+    {
+      "title": "High-entropy (La0.2Nd0.2Sm0.2Eu0.2Gd0.2)2Ce2O7: A potential thermal barrier material with improved thermo-physical properties",
+      "doi": "10.1007/s40145-021-0563-1",
+      "year": 2022,
+      "n_tokens": 163,
+      "has_abstract": true,
+      "role": "openalex"
+    },
+    {
+      "title": "Ultrafast high-temperature sintering of (Y0.2Dy0.2Er0.2Tm0.2Yb0.2)4Hf3O12 high-entropy ceramics with defective fluorite structure",
+      "doi": "10.1016/j.jeurceramsoc.2022.04.023",
+      "year": 2022,
+      "n_tokens": 13,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "A novel (Ho0.2Er0.2Tm0.2Yb0.2Lu0.2)2Zr2O7 high-entropy ceramic with excellent CMAS corrosion resistance for thermal barrier coatings",
+      "doi": "10.1016/j.corsci.2025.112904",
+      "year": 2025,
+      "n_tokens": 12,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "Ultrafast high-temperature sintering of high-entropy (La0.2Nd0.2Sm0.2Eu0.2Gd0.2)2Hf2O7 ceramics with fluorite structure",
+      "doi": "10.1016/j.ceramint.2022.09.041",
+      "year": 2022,
+      "n_tokens": 13,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "Progress update on extending the durability of air plasma sprayed thermal barrier coatings",
+      "doi": "10.1016/j.ceramint.2022.04.044",
+      "year": 2022,
+      "n_tokens": 10,
+      "has_abstract": false,
+      "role": "openalex"
+    },
+    {
+      "title": "High-temperature elemental segregation induced structure degradation in high-entropy fluorite oxide",
+      "doi": "10.26599/jac.2024.9220854",
+      "year": 2024,
+      "n_tokens": 165,
+      "has_abstract": true,
+      "role": "openalex"
+    }
+  ]
+}

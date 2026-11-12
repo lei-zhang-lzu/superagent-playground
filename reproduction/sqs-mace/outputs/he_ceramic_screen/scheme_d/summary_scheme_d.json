@@ -1,0 +1,100 @@
+{
+  "scheme": "D",
+  "stages": [
+    "L1_retrieve_literature",
+    "L2_evaluate_candidates",
+    "L3_rerank_parallel"
+  ],
+  "n_pass_C": 129,
+  "mat2vec": "F:\\cursor_project\\cursor_project\\Matterchat\\MatterChat_code\\data_sample\\mat2vec\\pretrained_embeddings",
+  "query_resolved": {
+    "thermal_barrier": "thermal_barrier",
+    "yttria_stabilized_zirconia": "yttria_stabilized_zirconia",
+    "fluorite": "fluorite",
+    "thermal_conductivity": "thermal_conductivity",
+    "thermoelectric": "thermoelectric"
+  },
+  "missing_endmembers": [],
+  "openalex": [
+    "Reused evidence pool F:\\cursor_project\\cursor_project\\SQS_MACE\\outputs\\he_ceramic_screen\\scheme_d\\evidence_pool.json n=45."
+  ],
+  "hold_out": "Zr-Hf-Ce-Y-Gd",
+  "primary_query": "thermal_barrier",
+  "control_query": "thermal_conductivity",
+  "compare": {
+    "top_k": 10,
+    "jaccard_lit_vs_gamma_M": 0.5384615384615384,
+    "jaccard_doc_vs_gamma_M": 0.25,
+    "jaccard_doc_vs_lit": 0.17647058823529413,
+    "jaccard_control_thermal_conductivity_vs_gamma_M": 0.17647058823529413,
+    "control_jaccard_should_be_lower": true,
+    "spearman_gamma_M_vs_s_barrier": 0.8714445438282649,
+    "lit_top": [
+      "Zr-Ce-Y-Dy-Yb",
+      "Zr-Ce-Y-Er-Yb",
+      "Zr-Ce-Y-Gd-Yb",
+      "Zr-Ce-Y-Ho-Yb",
+      "Zr-Ce-Y-La-Yb",
+      "Zr-Hf-Ce-Er-Yb",
+      "Zr-Hf-Ce-Y-Dy",
+      "Zr-Hf-Ce-Y-Er",
+      "Zr-Hf-Ce-Y-Ho",
+      "Zr-Hf-Ce-Y-Yb"
+    ],
+    "gamma_M_top": [
+      "Zr-Ce-Y-Dy-Yb",
+      "Zr-Ce-Y-Er-Yb",
+      "Zr-Ce-Y-Ho-Yb",
+      "Zr-Hf-Ce-Y-Dy",
+      "Zr-Hf-Ce-Y-Er",
+      "Zr-Hf-Ce-Y-Gd",
+      "Zr-Hf-Ce-Y-Ho",
+      "Zr-Hf-Ce-Y-La",
+      "Zr-Hf-Ce-Y-Sm",
+      "Zr-Hf-Ce-Y-Yb"
+    ],
+    "control_top": [
+      "Zr-Ce-Gd-Er-Yb",
+      "Zr-Ce-La-Er-Yb",
+      "Zr-Ce-Y-Er-Yb",
+      "Zr-Ce-Y-Gd-Yb",
+      "Zr-Ce-Y-La-Yb",
+      "Zr-Ce-Y-Sm-Yb",
+      "Zr-Hf-Ce-Er-Yb",
+      "Zr-Hf-Ce-Gd-Yb",
+      "Zr-Hf-Ce-Y-Er",
+      "Zr-Hf-Ce-Y-Yb"
+    ],
+    "doc_top": [
+      "Zr-Hf-Ce-Dy-Er",
+      "Zr-Hf-Ce-Ho-Er",
+      "Zr-Hf-Ce-La-Er",
+      "Zr-Hf-Ce-La-Ho",
+      "Zr-Hf-Ce-Sm-Er",
+      "Zr-Hf-Ce-Sm-Ho",
+      "Zr-Hf-Ce-Y-Dy",
+      "Zr-Hf-Ce-Y-Er",
+      "Zr-Hf-Ce-Y-Ho",
+      "Zr-Hf-Ce-Y-Sm"
+    ],
+    "n_doc_input": 43,
+    "n_with_abstract": 14,
+    "YGd_hold_out_rank_lit_doc": 42,
+    "YGd_hold_out_rank_lit": 12,
+    "YGd_in_lit_top": false,
+    "n_support": 60,
+    "n_weak_support": 57,
+    "n_conflict": 0,
+    "n_ignorance": 12,
+    "not_score0": true,
+    "not_rewriting_pass_C": true
+  },
+  "outputs": {
+    "ranked": "F:\\cursor_project\\cursor_project\\SQS_MACE\\outputs\\he_ceramic_screen\\scheme_d\\ranked_scheme_d.csv",
+    "lit": "F:\\cursor_project\\cursor_project\\SQS_MACE\\outputs\\he_ceramic_screen\\scheme_d\\ranked_lit.csv",
+    "evaluation": "F:\\cursor_project\\cursor_project\\SQS_MACE\\outputs\\he_ceramic_screen\\scheme_d\\evaluation.csv",
+    "evidence": "F:\\cursor_project\\cursor_project\\SQS_MACE\\outputs\\he_ceramic_screen\\scheme_d\\evidence_pool.json",
+    "literature_input": "F:\\cursor_project\\cursor_project\\SQS_MACE\\outputs\\he_ceramic_screen\\scheme_d\\literature_input.json"
+  },
+  "note": "Scheme D ranks the 129 Scheme C passers only. rank_lit is parallel to rank_kappa; no Score0; rho_C unchanged. Composition vectors are equimolar end-member oxide averages, not pentanary tokens. s_doc is the Marwitz-style mean over domain title+abstract vectors and stays parallel."
+}
