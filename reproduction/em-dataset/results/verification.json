@@ -1,0 +1,196 @@
+{
+  "n": 619,
+  "keys": [
+    "XC",
+    "bibtex",
+    "crystal_class",
+    "formula",
+    "jid",
+    "space_group",
+    "structure_fin",
+    "structure_ini",
+    "sys_name",
+    "target"
+  ],
+  "missing_readme_keys": [],
+  "n_formulas": 435,
+  "n_crystal_classes": 36,
+  "crystal_classes": {
+    "LAYERED": 98,
+    "SPINEL CHALCOGENIDES": 62,
+    "OXIDES": 51,
+    "PHOSPHATES": 50,
+    "NASICON": 38,
+    "SPINEL": 36,
+    "TAVORITE": 34,
+    "ORTHOSILICATE": 32,
+    "WEBERITE": 29,
+    "OLIVINE": 22,
+    "BORATES": 16,
+    "THIOSULPHATE": 15,
+    "SULPHIDES": 15,
+    "ELECTROLYTES": 13,
+    "RUTILE": 11,
+    "ANTI-PEROVSKITE": 9,
+    "POST-SPINELS": 8,
+    "SILICATES": 8,
+    "PYROPHOSPHATE": 7,
+    "OXYFLUROIDES": 6,
+    "PEROVSKITE": 6,
+    "NITRIDES": 6,
+    "MARICITE": 6,
+    "CARBONATES": 5,
+    "CUBIC": 5,
+    "GARNETS": 5,
+    "SPINELS": 4,
+    "CHEVREL": 4,
+    "PRUSSIAN BLUE ANALOGS": 3,
+    "ORTHORHOMBIC": 3,
+    "POST-SPINEL(CF)": 3,
+    "THIOPHOSPHATE": 2,
+    "CARBONOPHOSPHATES": 2,
+    "POST-SPINEL(MAROKITE- CM)": 2,
+    "ALLUADITE": 2,
+    "TETRASULPHIDE": 1
+  },
+  "n_space_group_symbols": 67,
+  "n_space_group_numbers": 53,
+  "n_unparsed_space_groups": 22,
+  "space_group_numbers_top": [
+    [
+      227,
+      95
+    ],
+    [
+      62,
+      84
+    ],
+    [
+      2,
+      38
+    ],
+    [
+      1,
+      31
+    ],
+    [
+      166,
+      30
+    ],
+    [
+      74,
+      30
+    ],
+    [
+      12,
+      28
+    ],
+    [
+      11,
+      20
+    ]
+  ],
+  "raw_space_groups_top": [
+    [
+      "Fd-3m",
+      95
+    ],
+    [
+      "Pnma",
+      64
+    ],
+    [
+      "P-1",
+      38
+    ],
+    [
+      "P1",
+      31
+    ],
+    [
+      "R-3m",
+      30
+    ],
+    [
+      "Imma",
+      30
+    ],
+    [
+      "C2/m",
+      28
+    ],
+    [
+      "Pbnm",
+      20
+    ]
+  ],
+  "raw_singleton_space_groups": 18,
+  "crystal_systems": {
+    "triclinic": 72,
+    "cubic": 117,
+    "monoclinic": 95,
+    "orthorhombic": 206,
+    "trigonal": 55,
+    "tetragonal": 52,
+    "hexagonal": 6
+  },
+  "xc": {
+    "GGA": 545,
+    "GGA+U": 45,
+    "SCAN": 19,
+    "LDA": 10
+  },
+  "xc_pct": {
+    "GGA": 88.05,
+    "GGA+U": 7.27,
+    "SCAN": 3.07,
+    "LDA": 1.62
+  },
+  "target_min": 0.0035,
+  "target_max": 8.77,
+  "target_mean": 0.8490090468497575,
+  "target_std_population": 0.8259660127190118,
+  "frac_below_1eV": 72.85945072697899,
+  "frac_1_to_2eV": 19.87075928917609,
+  "frac_above_2eV": 7.269789983844911,
+  "ions": {
+    "Li": 175,
+    "Mg": 106,
+    "Na": 109,
+    "Ca": 153,
+    "K": 36,
+    "Zn": 23,
+    "Rb": 8,
+    "Al": 7,
+    "Sr": 2
+  },
+  "li_pct": 28.27,
+  "layered": 98,
+  "multi_formula_systems": 100,
+  "multi_formula_entries": 284,
+  "lowest": {
+    "sys_name": "b-Li3PS4_9",
+    "formula": "Li47 P16 S64",
+    "space_group": "Pnma",
+    "crystal_class": "THIOSULPHATE",
+    "target": 0.0035
+  },
+  "quoted_floor_0p03": {
+    "sys_name": "TiO2_Li",
+    "formula": "Li1 Ti32 O64",
+    "space_group": "P42/mnm",
+    "crystal_class": "RUTILE",
+    "target": 0.03
+  },
+  "highest": {
+    "sys_name": "LiRuO2_1",
+    "formula": "Li23 Ru24 O48",
+    "space_group": "Pnnm",
+    "crystal_class": "RUTILE",
+    "target": 8.77
+  },
+  "fd3m_raw": 95,
+  "fd3m_number": 95,
+  "pnma_family_raw": 92,
+  "p1_raw": 31
+}
