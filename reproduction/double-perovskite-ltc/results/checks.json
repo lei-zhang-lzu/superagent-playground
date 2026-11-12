@@ -1,0 +1,42 @@
+[
+  {
+    "name": "kappa_p + kappa_c equals the reported total",
+    "ok": true,
+    "detail": "0.018 + 0.053 = 0.071; paper total 0.071"
+  },
+  {
+    "name": "off-diagonal share is about 70 percent",
+    "ok": true,
+    "detail": "0.053 / 0.071 = 74.6% (paper: approximately 70% at 300 K)"
+  },
+  {
+    "name": "300 K total is about three times dry air",
+    "ok": true,
+    "detail": "0.071 / 0.026 = 2.73 (paper: just 3 times air)"
+  },
+  {
+    "name": "DynaPhoPy total matches the ShengBTE total",
+    "ok": true,
+    "detail": "|0.072 - 0.071| = 0.001 W m^-1 K^-1"
+  },
+  {
+    "name": "6x6x6 primitive supercell has 2160 atoms",
+    "ok": true,
+    "detail": "6^3 x 10 = 2160"
+  },
+  {
+    "name": "700 K total is below the paper's air value",
+    "ok": true,
+    "detail": "0.035 < 0.05 W m^-1 K^-1"
+  },
+  {
+    "name": "Cs2HgPtCl6 is strictly the lowest quoted 4-phonon total",
+    "ok": false,
+    "detail": "Cs2HgPtCl6 0.071 vs Cs2AgOsBr6 0.063"
+  },
+  {
+    "name": "printed DynaPhoPy kappa_c is 70 percent of the printed total",
+    "ok": false,
+    "detail": "paper prints kappa_c ~ 0.5 and ~70% of the total; 70% of 0.072 is 0.050"
+  }
+]
