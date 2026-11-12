@@ -1,0 +1,118 @@
+{
+  "rank_metric": "gamma_M",
+  "rank_direction": "descending (higher scatter → lower κ)",
+  "rank_col_unchanged": "radius_SD_A",
+  "not_rewriting_pass_gate": true,
+  "from_pass_C": true,
+  "not_using_gamma_r": "identical rank to radius_SD_A; fights cubic window",
+  "vacancy": "off the screen; AO2 only",
+  "cn": 8,
+  "n_by_n_F": {
+    "n5_nf1": {
+      "n_pass": 24,
+      "top5": [
+        {
+          "rank_kappa": 42,
+          "re_tag": "YHoErYb",
+          "gamma_M": 0.04481717799404611,
+          "exp_label": "untested"
+        },
+        {
+          "rank_kappa": 46,
+          "re_tag": "YLaErYb",
+          "gamma_M": 0.04419231654917064,
+          "exp_label": "untested"
+        },
+        {
+          "rank_kappa": 48,
+          "re_tag": "YDyHoYb",
+          "gamma_M": 0.043749059075109245,
+          "exp_label": "untested"
+        },
+        {
+          "rank_kappa": 50,
+          "re_tag": "YGdErYb",
+          "gamma_M": 0.04358638617708931,
+          "exp_label": "untested"
+        },
+        {
+          "rank_kappa": 57,
+          "re_tag": "YLaDyYb",
+          "gamma_M": 0.04251224861736555,
+          "exp_label": "untested"
+        }
+      ]
+    },
+    "n5_nf2": {
+      "n_pass": 78,
+      "top5": [
+        {
+          "rank_kappa": 5,
+          "re_tag": "YErYb",
+          "gamma_M": 0.0746401261785766,
+          "exp_label": "untested"
+        },
+        {
+          "rank_kappa": 7,
+          "re_tag": "YHoYb",
+          "gamma_M": 0.07333005362340307,
+          "exp_label": "untested"
+        },
+        {
+          "rank_kappa": 8,
+          "re_tag": "YDyYb",
+          "gamma_M": 0.07204847521090273,
+          "exp_label": "untested"
+        },
+        {
+          "rank_kappa": 11,
+          "re_tag": "YGdYb",
+          "gamma_M": 0.06958849878260424,
+          "exp_label": "untested"
+        },
+        {
+          "rank_kappa": 12,
+          "re_tag": "YDyEr",
+          "gamma_M": 0.06791762398300892,
+          "exp_label": "untested"
+        }
+      ]
+    },
+    "n5_nf3": {
+      "n_pass": 27,
+      "top5": [
+        {
+          "rank_kappa": 1,
+          "re_tag": "YYb",
+          "gamma_M": 0.0820306343738197,
+          "exp_label": "single_phase"
+        },
+        {
+          "rank_kappa": 2,
+          "re_tag": "YEr",
+          "gamma_M": 0.07871718592347175,
+          "exp_label": "single_phase"
+        },
+        {
+          "rank_kappa": 3,
+          "re_tag": "YHo",
+          "gamma_M": 0.07751905608204616,
+          "exp_label": "untested"
+        },
+        {
+          "rank_kappa": 4,
+          "re_tag": "YDy",
+          "gamma_M": 0.07635431681610565,
+          "exp_label": "single_phase"
+        },
+        {
+          "rank_kappa": 6,
+          "re_tag": "YGd",
+          "gamma_M": 0.07414663956883405,
+          "exp_label": "multi_phase"
+        }
+      ]
+    }
+  },
+  "note": "Γ_M ranked once over Scheme C passers. n_F is a label. Klemens mass-disorder proxy, not Cahill/Clarke κ_min. Pentanary only. Does not rewrite pass_C or pass_gate."
+}
